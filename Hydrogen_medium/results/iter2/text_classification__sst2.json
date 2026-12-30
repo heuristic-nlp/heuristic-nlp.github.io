@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=0.5)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 82.79817
+  },
+  "elapsed_sec": 147.08
+}

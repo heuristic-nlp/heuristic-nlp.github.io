@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Diagonal EM word alignment, consistent phrase counts and monotone bigram beam decoder with internal BLEU calibration",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 16.23407496331645
+  },
+  "elapsed_sec": 37.886
+}

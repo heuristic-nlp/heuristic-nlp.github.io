@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Linear least-squares (ridge, closed-form Cholesky) span ranker over hashed question-type x span/context features, top-3 sentences",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 7.0694,
+    "exact_match": 2.83333
+  },
+  "elapsed_sec": 99.6
+}

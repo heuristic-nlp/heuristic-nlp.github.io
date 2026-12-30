@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "BM25 + char-3gram soft match + boundary-aware ExtraTrees/RF/Ridge span ranker",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 31.39642,
+    "em": 10.30274
+  },
+  "elapsed_sec": 648.83
+}

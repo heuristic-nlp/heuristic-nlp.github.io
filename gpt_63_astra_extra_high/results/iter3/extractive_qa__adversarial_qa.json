@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Four-sentence retrieval, start ranking and conditional end selection by expected token F1",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 11.78197524596167,
+    "em": 6.9
+  },
+  "elapsed_sec": 108.594
+}

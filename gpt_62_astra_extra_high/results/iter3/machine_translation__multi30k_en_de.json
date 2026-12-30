@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Phrase beam search with a target bigram LM and a high-similarity translation memory, selected by train-held-out corpus BLEU",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 30.455483397217705,
+    "chrf": 60.0312945131249
+  },
+  "elapsed_sec": 10.22
+}

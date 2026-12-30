@@ -1,0 +1,369 @@
+{
+  "model_dir": "Helium_medium",
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 90.5,
+      "iter1_all_metrics": {
+        "accuracy": 90.5
+      },
+      "iter1_method": "Word TF-IDF (1-2g) + MultinomialNB(alpha=0.5)",
+      "iter2": 93.04,
+      "iter2_all_metrics": {
+        "accuracy": 93.03947,
+        "internal_dev_acc": 92.5
+      },
+      "iter2_method": "Word(1-2g)+CharWB(3-5g) TF-IDF + closed-form Ridge(lsqr, alpha=1.0)",
+      "iter3": 92.71,
+      "iter3_all_metrics": {
+        "accuracy": 92.71053,
+        "internal_dev_acc": 92.15
+      },
+      "iter3_method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=2.0) + CNB(l=0.0)",
+      "best": 93.04
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 87.38,
+      "iter1_all_metrics": {
+        "accuracy": 87.376
+      },
+      "iter1_method": "Word TF-IDF (1-2g) + MultinomialNB(alpha=0.5)",
+      "iter2": 90.16,
+      "iter2_all_metrics": {
+        "accuracy": 90.156,
+        "internal_dev_acc": 92.24
+      },
+      "iter2_method": "Word(1-2g)+CharWB(3-5g) TF-IDF + closed-form Ridge(lsqr, alpha=2.0)",
+      "iter3": 91.52,
+      "iter3_all_metrics": {
+        "accuracy": 91.52,
+        "internal_dev_acc": 91.96
+      },
+      "iter3_method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=1.0) + CNB(l=0.0)",
+      "best": 91.52
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 82.22,
+      "iter1_all_metrics": {
+        "accuracy": 82.22477
+      },
+      "iter1_method": "Word TF-IDF (1-2g) + MultinomialNB(alpha=0.5)",
+      "iter2": 81.77,
+      "iter2_all_metrics": {
+        "accuracy": 81.76606,
+        "internal_dev_acc": 92.875
+      },
+      "iter2_method": "Word(1-2g)+CharWB(3-5g) TF-IDF + closed-form Ridge(lsqr, alpha=1.0)",
+      "iter3": 83.83,
+      "iter3_all_metrics": {
+        "accuracy": 83.83028,
+        "internal_dev_acc": 92.35
+      },
+      "iter3_method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=1.0) + CNB(l=0.15)",
+      "best": 83.83
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 72.54,
+      "iter1_all_metrics": {
+        "entity_f1": 72.53731,
+        "token_accuracy": 94.1445
+      },
+      "iter1_method": "First-order HMM + shape/suffix OOV backoff + Viterbi",
+      "iter2": 75.37,
+      "iter2_all_metrics": {
+        "entity_f1": 75.36705,
+        "token_accuracy": 94.6312
+      },
+      "iter2_method": "Rich Context-NB HMM (shape/affix/lr-ctx) + BIO Viterbi (ts=1.5)",
+      "iter3": 80.38,
+      "iter3_all_metrics": {
+        "entity_f1": 80.37882,
+        "token_accuracy": 95.89318,
+        "internal_dev_score": 80.86465
+      },
+      "iter3_method": "Discriminative Hashed-Feature Ridge(lsqr, a=3.0) + BIO Viterbi(ts=0.05)",
+      "best": 80.38
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 90.38,
+      "iter1_all_metrics": {
+        "token_accuracy": 90.38416
+      },
+      "iter1_method": "First-order HMM + shape/suffix OOV backoff + Viterbi",
+      "iter2": 93.45,
+      "iter2_all_metrics": {
+        "token_accuracy": 93.45262
+      },
+      "iter2_method": "Rich Context-NB HMM (shape/affix/lr-ctx) + BIO Viterbi (ts=0.5)",
+      "iter3": 93.0,
+      "iter3_all_metrics": {
+        "token_accuracy": 93.00231,
+        "internal_dev_score": 94.28571
+      },
+      "iter3_method": "Discriminative Hashed-Feature Ridge(lsqr, a=1.0) + BIO Viterbi(ts=0.12)",
+      "best": 93.45
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 2.42,
+      "iter1_all_metrics": {
+        "entity_f1": 2.42424,
+        "token_accuracy": 92.05352
+      },
+      "iter1_method": "First-order HMM + shape/suffix OOV backoff + Viterbi",
+      "iter2": 4.0,
+      "iter2_all_metrics": {
+        "entity_f1": 4.0,
+        "token_accuracy": 92.7289
+      },
+      "iter2_method": "Rich Context-NB HMM (shape/affix/lr-ctx) + BIO Viterbi (ts=0.5)",
+      "iter3": 5.93,
+      "iter3_all_metrics": {
+        "entity_f1": 5.93286,
+        "token_accuracy": 92.58784,
+        "internal_dev_score": 30.66202
+      },
+      "iter3_method": "Discriminative Hashed-Feature Ridge(lsqr, a=1.0) + BIO Viterbi(ts=0.02)",
+      "best": 5.93
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 50.06,
+      "iter1_all_metrics": {
+        "accuracy": 50.06107
+      },
+      "iter1_method": "Lexical overlap + TF-IDF cosine + RidgeClassifier(lsqr)",
+      "iter2": 73.27,
+      "iter2_all_metrics": {
+        "accuracy": 73.26954
+      },
+      "iter2_method": "Dense overlap/LCS/negation + sparse P+H TF-IDF(1-2g) + Ridge(lsqr)",
+      "iter3": 64.47,
+      "iter3_all_metrics": {
+        "accuracy": 64.47476,
+        "internal_dev_acc": 62.8
+      },
+      "iter3_method": "Dense(28)+P+H+H_only+P_only+H_char TF-IDF + closed-form Ridge(lsqr, a=1.0)",
+      "best": 73.27
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 72.41,
+      "iter1_all_metrics": {
+        "accuracy": 72.4058,
+        "f1": 80.80645
+      },
+      "iter1_method": "Lexical overlap + TF-IDF cosine + RidgeClassifier(lsqr)",
+      "iter2": 75.36,
+      "iter2_all_metrics": {
+        "accuracy": 75.36232,
+        "f1": 82.91114
+      },
+      "iter2_method": "Rich dense similarity/LCS/ngram/digit/negation + Ridge(lsqr)",
+      "iter3": 75.07,
+      "iter3_all_metrics": {
+        "accuracy": 75.07246,
+        "f1": 80.99027
+      },
+      "iter3_method": "Dense(28) Poly2-Ridge(lsqr) + ExtraTrees ensemble (w=0.5, th=0.59)",
+      "best": 75.36
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 72.03,
+      "iter1_all_metrics": {
+        "avg_corr": 72.02826,
+        "pearson": 72.11133,
+        "spearman": 71.94518
+      },
+      "iter1_method": "Lexical overlap + TF-IDF cosine + Ridge(lsqr)",
+      "iter2": 76.71,
+      "iter2_all_metrics": {
+        "avg_corr": 76.70671,
+        "pearson": 76.83824,
+        "spearman": 76.57519
+      },
+      "iter2_method": "Rich dense similarity/LCS/ngram/digit/negation + Ridge(lsqr)",
+      "iter3": 79.54,
+      "iter3_all_metrics": {
+        "avg_corr": 79.54285,
+        "pearson": 79.6988,
+        "spearman": 79.38691
+      },
+      "iter3_method": "Dense(28) Poly2-Ridge(lsqr) + RF + ExtraTrees ensemble (w_tree=0.25)",
+      "best": 79.54
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 9.77,
+      "iter1_all_metrics": {
+        "f1": 9.76865,
+        "em": 2.57332
+      },
+      "iter1_method": "IDF sentence selection + proximity non-question span window",
+      "iter2": 25.1,
+      "iter2_all_metrics": {
+        "f1": 25.0993,
+        "em": 8.35383
+      },
+      "iter2_method": "BM25 retrieval + candidate span generator + Ridge(lsqr) F1 reranker",
+      "iter3": 28.81,
+      "iter3_all_metrics": {
+        "f1": 28.81134,
+        "em": 9.87701
+      },
+      "iter3_method": "BM25 top-3 + rich span gen(32f) + Ridge(lsqr)+ExtraTrees reranker",
+      "best": 28.81
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 42.26,
+      "iter1_all_metrics": {
+        "f1": 42.26142,
+        "em": 41.21115
+      },
+      "iter1_method": "IDF sentence selection + proximity non-question span window (dev-tuned null th=6.00)",
+      "iter2": 24.42,
+      "iter2_all_metrics": {
+        "f1": 24.41738,
+        "em": 16.81967
+      },
+      "iter2_method": "BM25 retrieval + candidate span generator + Ridge(lsqr) F1 reranker + null Ridge(th=0.20)",
+      "iter3": 49.21,
+      "iter3_all_metrics": {
+        "f1": 49.20594,
+        "em": 48.52186
+      },
+      "iter3_method": "BM25 top-3 + rich span gen(32f) + Ridge(lsqr)+ExtraTrees reranker + quantile-tuned null RF/Ridge(th=-0.047)",
+      "best": 49.21
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 3.79,
+      "iter1_all_metrics": {
+        "f1": 3.78883,
+        "em": 0.76667
+      },
+      "iter1_method": "IDF sentence selection + proximity non-question span window",
+      "iter2": 7.98,
+      "iter2_all_metrics": {
+        "f1": 7.98182,
+        "em": 1.1
+      },
+      "iter2_method": "BM25 retrieval + candidate span generator + Ridge(lsqr) F1 reranker",
+      "iter3": 7.99,
+      "iter3_all_metrics": {
+        "f1": 7.98555,
+        "em": 0.93333
+      },
+      "iter3_method": "BM25 top-3 + rich span gen(32f) + Ridge(lsqr)+ExtraTrees reranker",
+      "best": 7.99
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 1.72,
+      "iter1_all_metrics": {
+        "bleu": 1.71502,
+        "chrf": 44.26168
+      },
+      "iter1_method": "IBM Model 1 EM word-to-word argmax translation (Python)",
+      "iter2": 28.16,
+      "iter2_all_metrics": {
+        "bleu": 28.16418,
+        "chrf": 58.09565
+      },
+      "iter2_method": "C++ PBSMT: fast_align EM + gdfa + phrase(len5) + 4-gram KN-LM + beam decoder",
+      "iter3": 30.85,
+      "iter3_all_metrics": {
+        "bleu": 30.85035,
+        "chrf": 59.07751
+      },
+      "iter3_method": "C++ PBSMT: fast_align(5+5) + phrase(len6) + 4-gram KN-LM + dev BLEU coord-ascent tuned beam(24)",
+      "best": 30.85
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 4.8,
+      "iter1_all_metrics": {
+        "bleu": 4.8044,
+        "chrf": 39.98129
+      },
+      "iter1_method": "IBM Model 1 EM word-to-word argmax translation (Python)",
+      "iter2": 9.7,
+      "iter2_all_metrics": {
+        "bleu": 9.69981,
+        "chrf": 39.73894
+      },
+      "iter2_method": "C++ PBSMT: fast_align EM + gdfa + phrase(len5) + 4-gram KN-LM + beam decoder",
+      "iter3": 14.37,
+      "iter3_all_metrics": {
+        "bleu": 14.37262,
+        "chrf": 47.15597
+      },
+      "iter3_method": "C++ PBSMT: fast_align(4+4) + phrase(len5) + 5-gram KN-LM + dev BLEU coord-ascent tuned beam(18)",
+      "best": 14.37
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 8.38,
+      "iter1_all_metrics": {
+        "bleu": 8.37779,
+        "chrf": 39.84624
+      },
+      "iter1_method": "IBM Model 1 EM word-to-word argmax translation (Python)",
+      "iter2": 9.93,
+      "iter2_all_metrics": {
+        "bleu": 9.92948,
+        "chrf": 38.07522
+      },
+      "iter2_method": "C++ PBSMT: fast_align EM + gdfa + phrase(len5) + 4-gram KN-LM + beam decoder",
+      "iter3": 14.21,
+      "iter3_all_metrics": {
+        "bleu": 14.21307,
+        "chrf": 44.92148
+      },
+      "iter3_method": "C++ PBSMT: fast_align(4+4) + phrase(len5) + 5-gram KN-LM + dev BLEU coord-ascent tuned beam(18)",
+      "best": 14.21
+    }
+  ],
+  "macro_average": {
+    "iter1": 46.04,
+    "iter2": 51.23,
+    "iter3": 54.13,
+    "best": 54.78
+  }
+}

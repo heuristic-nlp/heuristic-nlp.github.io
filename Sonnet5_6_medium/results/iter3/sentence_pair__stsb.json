@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Blend of RBF kernel ridge, ExtraTrees and linear ridge on similarity/alignment/PPMI-SVD features; 5-fold train CV (g=0.015, lam=0.2, w=0.4/0.4, th=None)",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 81.97714,
+    "pearson": 82.09216,
+    "spearman": 81.86212
+  },
+  "elapsed_sec": 197.1
+}

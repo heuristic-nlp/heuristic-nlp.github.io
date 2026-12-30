@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "First-Order BIO-Constrained HMM + Viterbi Decoding with Orthographic Suffix/Shape Smoothing",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 6.44172,
+    "token_accuracy": 92.45961
+  },
+  "elapsed_sec": 1.858
+}

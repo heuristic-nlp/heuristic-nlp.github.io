@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Rich dense similarity/LCS/ngram/digit/negation + Ridge(lsqr)",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 76.70671,
+    "pearson": 76.83824,
+    "spearman": 76.57519
+  },
+  "elapsed_sec": 7.673
+}

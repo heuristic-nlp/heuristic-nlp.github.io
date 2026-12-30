@@ -1,0 +1,71 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Expanded ordered lexical ridge/count ensemble",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 79.40757328990227
+  },
+  "elapsed_sec": 509.435,
+  "internal_validation": {
+    "grid": [
+      {
+        "accuracy": 76.64462107881803,
+        "ridge_alpha": 0.5,
+        "nb_weight": 0.0
+      },
+      {
+        "accuracy": 76.47108791942236,
+        "ridge_alpha": 0.5,
+        "nb_weight": 0.15
+      },
+      {
+        "accuracy": 75.75389842849341,
+        "ridge_alpha": 0.5,
+        "nb_weight": 0.3
+      },
+      {
+        "accuracy": 73.09265214489412,
+        "ridge_alpha": 0.5,
+        "nb_weight": 0.5
+      },
+      {
+        "accuracy": 68.6633092652145,
+        "ridge_alpha": 0.5,
+        "nb_weight": 1.0
+      },
+      {
+        "accuracy": 77.51228687579638,
+        "ridge_alpha": 3.0,
+        "nb_weight": 0.0
+      },
+      {
+        "accuracy": 76.79752442206177,
+        "ridge_alpha": 3.0,
+        "nb_weight": 0.15
+      },
+      {
+        "accuracy": 75.61434378981858,
+        "ridge_alpha": 3.0,
+        "nb_weight": 0.3
+      },
+      {
+        "accuracy": 72.80747527455858,
+        "ridge_alpha": 3.0,
+        "nb_weight": 0.5
+      },
+      {
+        "accuracy": 68.6633092652145,
+        "ridge_alpha": 3.0,
+        "nb_weight": 1.0
+      }
+    ],
+    "chosen_alpha": 3.0,
+    "chosen_nb_weight": 0.0,
+    "num_dev": 82405,
+    "seed": 42
+  }
+}

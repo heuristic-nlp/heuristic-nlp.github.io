@@ -1,0 +1,12 @@
+{
+  "category": "text_classification",
+  "dataset": "imdb",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 0.9616
+  },
+  "elapsed_sec": 2342.4
+}

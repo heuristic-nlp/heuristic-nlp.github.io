@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Token NB + span search; span bias b=0.0, max length=5, no null prediction; hyperparameters selected on 30 internal train dev examples (dev F1=0.1325)",
+  "eval_split": "validation",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "f1": 0.09372,
+    "em": 0.00667
+  },
+  "elapsed_sec": 0.6
+}

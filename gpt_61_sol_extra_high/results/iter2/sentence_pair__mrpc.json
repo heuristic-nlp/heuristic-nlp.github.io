@@ -1,0 +1,29 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Extra-trees on training-only word/character TF-IDF similarity and alignment features",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 76.1159420289855,
+    "f1": 83.15617334423548
+  },
+  "elapsed_sec": 11.408,
+  "internal_validation": {
+    "leaf_grid": [
+      4,
+      12,
+      30
+    ],
+    "scores": [
+      0.775,
+      0.775,
+      0.7727272727272727
+    ],
+    "chosen_leaf": 4,
+    "num_dev": 440,
+    "seed": 42
+  }
+}

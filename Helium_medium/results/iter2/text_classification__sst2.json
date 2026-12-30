@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word(1-2g)+CharWB(3-5g) TF-IDF + closed-form Ridge(lsqr, alpha=1.0)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 81.76606,
+    "internal_dev_acc": 92.875
+  },
+  "elapsed_sec": 9.017
+}

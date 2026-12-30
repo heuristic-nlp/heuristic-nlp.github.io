@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Extremely randomized trees over directional word, bigram and numeric overlap",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 51.80171009771987
+  },
+  "elapsed_sec": 83.498
+}

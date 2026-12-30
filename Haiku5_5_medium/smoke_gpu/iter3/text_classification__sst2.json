@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Binary unigram+bigram features (min_df=2) + multinomial NB; alpha=0.1 selected on 10% internal train dev (dev acc=0.6333)",
+  "eval_split": "validation",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "accuracy": 0.58333
+  },
+  "elapsed_sec": 0.2
+}

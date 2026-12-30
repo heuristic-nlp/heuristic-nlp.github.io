@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Exact kernel ridge, NB-scaled word 1-3-gram + char 3-5-gram views, linear+quadratic kernel",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 93.5
+  },
+  "elapsed_sec": 362.7
+}

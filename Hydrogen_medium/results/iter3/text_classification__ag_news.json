@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Negation-tagged Word(1-3)+CharWB(2-5) TF-IDF + LinearSVC + NB-SVM + Ridge + ComplementNB ensemble (C=0.25)",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 93.09211
+  },
+  "elapsed_sec": 225.71
+}

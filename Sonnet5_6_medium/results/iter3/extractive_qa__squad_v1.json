@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Richer ridge span ranker with train-only PPMI-SVD word classes (train-dev alpha=36.0), ExtraTrees re-ranker on top-20",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 51.06108,
+    "exact_match": 39.45128
+  },
+  "elapsed_sec": 1182.2
+}

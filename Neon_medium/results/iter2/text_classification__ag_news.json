@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Negation + Word(1-3)+Char(3-5) TF-IDF + NB-Ratio + Ridge",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 0.92842
+  },
+  "elapsed_sec": 134.52,
+  "notes": ""
+}

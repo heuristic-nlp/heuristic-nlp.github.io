@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Span forest with hard-negative second round, word-association features, MBR span choice",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 56.16243,
+    "em": 38.6755
+  },
+  "elapsed_sec": 225.4
+}

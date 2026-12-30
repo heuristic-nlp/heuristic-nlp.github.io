@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Abbreviation-Aware Contiguous Passage Stream + Fuzzy Char4/Stem BM25 + 65k Lexicalized-Conjunction Closed-Form Ridge + Top-24 ExtraTrees Span Reranker",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 44.49475,
+    "em": 31.28666
+  },
+  "elapsed_sec": 863.326
+}

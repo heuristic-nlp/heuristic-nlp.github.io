@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "LSA(64) + Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + LinearSVC/Ridge/ExtraTrees ensemble",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 75.53623,
+    "f1": 82.48963
+  },
+  "elapsed_sec": 33.89
+}

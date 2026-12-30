@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "2-Stage Stacked Ridge (OOF Tag-Ctx) + Train Gazetteer + Dev-Tuned BIO-Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 0.03704,
+    "token_accuracy": 0.92725
+  },
+  "elapsed_sec": 51.28,
+  "notes": "dev_tw=0.02, dev_sc=0.2844"
+}

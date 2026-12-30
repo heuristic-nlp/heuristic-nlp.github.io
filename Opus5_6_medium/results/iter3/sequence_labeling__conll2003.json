@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Stacked linear ridge + quadratic-kernel ridge with train-derived word clusters + Viterbi",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 83.69352,
+    "token_accuracy": 96.67277
+  },
+  "elapsed_sec": 584.7
+}

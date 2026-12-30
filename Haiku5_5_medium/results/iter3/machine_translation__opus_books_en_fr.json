@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 top-3 options + absolute-discount bigram LM (lambda=0.2), monotone beam search (beam=20); settings selected on 300 internal train pairs (dev BLEU=0.1137)",
+  "eval_split": "test",
+  "num_train": 114076,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 0.10992,
+    "chrf": 0.39827
+  },
+  "elapsed_sec": 339.1
+}

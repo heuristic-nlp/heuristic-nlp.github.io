@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Multi-Granular IDF/PMI/Stem/LCS Alignment + Degree-2 Polynomial + Sparse Diff/Hadamard Closed-Form Ridge",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 81.02679,
+    "pearson": 81.08526,
+    "spearman": 80.96833
+  },
+  "elapsed_sec": 73.223
+}

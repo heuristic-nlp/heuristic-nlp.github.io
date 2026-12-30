@@ -1,0 +1,675 @@
+{
+  "model_dir": "Carbon_medium",
+  "num_benchmarks": 15,
+  "macro_averages": {
+    "iter1": 51.10667,
+    "iter2": 58.22934,
+    "iter3": 59.37156,
+    "best_hl": 59.5465
+  },
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "primary_metric": "accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 90.19737,
+          "metrics": {
+            "accuracy": 90.19737
+          },
+          "method": "Word (1,2)-gram sublinear TF-IDF + Multinomial Naive Bayes (alpha=0.5)",
+          "eval_split": "test",
+          "num_train": 120000,
+          "num_eval": 7600,
+          "elapsed_sec": 35.913
+        },
+        "iter2": {
+          "primary_score": 92.98684,
+          "metrics": {
+            "accuracy": 92.98684
+          },
+          "method": "NBSVM-Ridge: NB Log-Count-Ratio Weighted Word (1,3) + Char-WB (3,5) + Negation-Scope TF-IDF + Closed-Form Ridge",
+          "eval_split": "test",
+          "num_train": 120000,
+          "num_eval": 7600,
+          "elapsed_sec": 1098.46
+        },
+        "iter3": {
+          "primary_score": 93.09211,
+          "metrics": {
+            "accuracy": 93.09211
+          },
+          "method": "Multi-View NBSVM-Ridge (Word 1-3 + Skip-Bigram + Negation + Char 3-6 + Lead/Tail Discourse) + Class Dirichlet Word/Char LM + Closed-Form Meta-Ridge",
+          "eval_split": "test",
+          "num_train": 120000,
+          "num_eval": 7600,
+          "elapsed_sec": 807.583
+        }
+      },
+      "best_hl": 93.09211,
+      "best_iteration": 3
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "primary_metric": "accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 87.304,
+          "metrics": {
+            "accuracy": 87.304
+          },
+          "method": "Word (1,2)-gram sublinear TF-IDF + Multinomial Naive Bayes (alpha=0.5)",
+          "eval_split": "test",
+          "num_train": 25000,
+          "num_eval": 25000,
+          "elapsed_sec": 60.102
+        },
+        "iter2": {
+          "primary_score": 91.816,
+          "metrics": {
+            "accuracy": 91.816
+          },
+          "method": "NBSVM-Ridge: NB Log-Count-Ratio Weighted Word (1,3) + Char-WB (3,5) + Negation-Scope TF-IDF + Closed-Form Ridge",
+          "eval_split": "test",
+          "num_train": 25000,
+          "num_eval": 25000,
+          "elapsed_sec": 294.766
+        },
+        "iter3": {
+          "primary_score": 92.336,
+          "metrics": {
+            "accuracy": 92.336
+          },
+          "method": "Multi-View NBSVM-Ridge (Word 1-3 + Skip-Bigram + Negation + Char 3-6 + Lead/Tail Discourse) + Class Dirichlet Word/Char LM + Closed-Form Meta-Ridge",
+          "eval_split": "test",
+          "num_train": 25000,
+          "num_eval": 25000,
+          "elapsed_sec": 535.958
+        }
+      },
+      "best_hl": 92.336,
+      "best_iteration": 3
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "primary_metric": "accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 82.22477,
+          "metrics": {
+            "accuracy": 82.22477
+          },
+          "method": "Word (1,2)-gram sublinear TF-IDF + Multinomial Naive Bayes (alpha=0.5)",
+          "eval_split": "validation",
+          "num_train": 67349,
+          "num_eval": 872,
+          "elapsed_sec": 3.505
+        },
+        "iter2": {
+          "primary_score": 84.05963,
+          "metrics": {
+            "accuracy": 84.05963
+          },
+          "method": "NBSVM-Ridge: NB Log-Count-Ratio Weighted Word (1,3) + Char-WB (3,5) + Negation-Scope TF-IDF + Closed-Form Ridge",
+          "eval_split": "validation",
+          "num_train": 67349,
+          "num_eval": 872,
+          "elapsed_sec": 38.962
+        },
+        "iter3": {
+          "primary_score": 84.63303,
+          "metrics": {
+            "accuracy": 84.63303
+          },
+          "method": "Multi-View NBSVM-Ridge (Word 1-3 + Skip-Bigram + Negation + Char 3-6 + Lead/Tail Discourse) + Class Dirichlet Word/Char LM + Closed-Form Meta-Ridge",
+          "eval_split": "validation",
+          "num_train": 67349,
+          "num_eval": 872,
+          "elapsed_sec": 67.374
+        }
+      },
+      "best_hl": 84.63303,
+      "best_iteration": 3
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "primary_metric": "entity_f1",
+      "iterations": {
+        "iter1": {
+          "primary_score": 67.2856,
+          "metrics": {
+            "entity_f1": 67.2856,
+            "token_accuracy": 93.40799
+          },
+          "method": "First-Order BIO-Constrained HMM + Viterbi Decoding with Orthographic Suffix/Shape Smoothing",
+          "eval_split": "test",
+          "num_train": 14041,
+          "num_eval": 3453,
+          "elapsed_sec": 4.79
+        },
+        "iter2": {
+          "primary_score": 84.20282,
+          "metrics": {
+            "entity_f1": 84.20282,
+            "token_accuracy": 96.64908
+          },
+          "method": "Out-of-Fold Gazetteer/Lexicon + Contextual Affix/Shape Closed-Form Ridge + BIO-PMI Viterbi Decoder",
+          "eval_split": "test",
+          "num_train": 14041,
+          "num_eval": 3453,
+          "elapsed_sec": 329.24
+        },
+        "iter3": {
+          "primary_score": 85.81713,
+          "metrics": {
+            "entity_f1": 85.81713,
+            "token_accuracy": 96.96996
+          },
+          "method": "PPMI-SVD Distributional Context Clusters + Two-Stage Stacked Closed-Form Ridge + Nonlocal Surface Consistency + Train-Induced Auxiliary POS/Chunk Predictor + BIO-PMI Viterbi",
+          "eval_split": "test",
+          "num_train": 14041,
+          "num_eval": 3453,
+          "elapsed_sec": 3341.273
+        }
+      },
+      "best_hl": 85.81713,
+      "best_iteration": 3
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "primary_metric": "token_accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 90.72288,
+          "metrics": {
+            "token_accuracy": 90.72288
+          },
+          "method": "First-Order HMM + Viterbi Decoding with Orthographic Suffix/Shape Smoothing",
+          "eval_split": "test",
+          "num_train": 12544,
+          "num_eval": 2077,
+          "elapsed_sec": 5.107
+        },
+        "iter2": {
+          "primary_score": 94.77564,
+          "metrics": {
+            "token_accuracy": 94.77564
+          },
+          "method": "Out-of-Fold Lexicon + Contextual Affix/Shape Closed-Form Ridge + PMI-Transition Viterbi Decoder",
+          "eval_split": "test",
+          "num_train": 12544,
+          "num_eval": 2077,
+          "elapsed_sec": 592.142
+        },
+        "iter3": {
+          "primary_score": 95.13828,
+          "metrics": {
+            "token_accuracy": 95.13828
+          },
+          "method": "PPMI-SVD Distributional Context Clusters + Two-Stage Stacked Closed-Form Ridge + PMI-Transition Viterbi",
+          "eval_split": "test",
+          "num_train": 12544,
+          "num_eval": 2077,
+          "elapsed_sec": 1039.471
+        }
+      },
+      "best_hl": 95.13828,
+      "best_iteration": 3
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "primary_metric": "entity_f1",
+      "iterations": {
+        "iter1": {
+          "primary_score": 6.44172,
+          "metrics": {
+            "entity_f1": 6.44172,
+            "token_accuracy": 92.45961
+          },
+          "method": "First-Order BIO-Constrained HMM + Viterbi Decoding with Orthographic Suffix/Shape Smoothing",
+          "eval_split": "test",
+          "num_train": 3394,
+          "num_eval": 1287,
+          "elapsed_sec": 1.858
+        },
+        "iter2": {
+          "primary_score": 18.7234,
+          "metrics": {
+            "entity_f1": 18.7234,
+            "token_accuracy": 92.98966
+          },
+          "method": "Out-of-Fold Gazetteer/Lexicon + Contextual Affix/Shape Closed-Form Ridge + BIO-PMI Viterbi Decoder",
+          "eval_split": "test",
+          "num_train": 3394,
+          "num_eval": 1287,
+          "elapsed_sec": 245.302
+        },
+        "iter3": {
+          "primary_score": 21.80402,
+          "metrics": {
+            "entity_f1": 21.80402,
+            "token_accuracy": 93.06232
+          },
+          "method": "PPMI-SVD Distributional Context Clusters + Two-Stage Stacked Closed-Form Ridge + Nonlocal Surface Consistency + BIO-PMI Viterbi",
+          "eval_split": "test",
+          "num_train": 3394,
+          "num_eval": 1287,
+          "elapsed_sec": 377.29
+        }
+      },
+      "best_hl": 21.80402,
+      "best_iteration": 3
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "primary_metric": "accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 50.89577,
+          "metrics": {
+            "accuracy": 50.89577
+          },
+          "method": "TF-IDF Cosine + Lexical Overlap/Edit-Distance Features + Closed-Form Ridge Classifier",
+          "eval_split": "test",
+          "num_train": 549367,
+          "num_eval": 9824,
+          "elapsed_sec": 271.981
+        },
+        "iter2": {
+          "primary_score": 79.8351,
+          "metrics": {
+            "accuracy": 79.8351
+          },
+          "method": "Cross-Sentence Lexical Pair Hashing + PMI/IDF Alignment + Sparse Difference/Hadamard + Closed-Form Ridge",
+          "eval_split": "test",
+          "num_train": 549367,
+          "num_eval": 9824,
+          "elapsed_sec": 1186.845
+        },
+        "iter3": {
+          "primary_score": 80.3237,
+          "metrics": {
+            "accuracy": 80.3237
+          },
+          "method": "OOF Lexical NLI Log-Odds Tables + Truncated-SVD Token Alignment + 2M Cross-Pair Closed-Form Ridge + ExtraTrees Ensemble",
+          "eval_split": "test",
+          "num_train": 549367,
+          "num_eval": 9824,
+          "elapsed_sec": 1638.688
+        }
+      },
+      "best_hl": 80.3237,
+      "best_iteration": 3
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "primary_metric": "accuracy",
+      "iterations": {
+        "iter1": {
+          "primary_score": 74.6087,
+          "metrics": {
+            "accuracy": 74.6087,
+            "f1": 82.67405
+          },
+          "method": "TF-IDF Cosine + Lexical Overlap/Edit-Distance Features + Closed-Form Ridge Classifier",
+          "eval_split": "test",
+          "num_train": 3668,
+          "num_eval": 1725,
+          "elapsed_sec": 7.894
+        },
+        "iter2": {
+          "primary_score": 76.98551,
+          "metrics": {
+            "accuracy": 76.98551,
+            "f1": 83.49272
+          },
+          "method": "Multi-Granular IDF/PMI/Stem/LCS Alignment + Degree-2 Polynomial + Sparse Diff/Hadamard Closed-Form Ridge",
+          "eval_split": "test",
+          "num_train": 3668,
+          "num_eval": 1725,
+          "elapsed_sec": 67.099
+        },
+        "iter3": {
+          "primary_score": 76.11594,
+          "metrics": {
+            "accuracy": 76.11594,
+            "f1": 82.36301
+          },
+          "method": "Truncated-SVD Token Alignment + Multi-Granular IDF/PMI/LCS + Closed-Form Ridge & ExtraTrees OOF-Calibrated Ensemble",
+          "eval_split": "test",
+          "num_train": 3668,
+          "num_eval": 1725,
+          "elapsed_sec": 56.876
+        }
+      },
+      "best_hl": 76.98551,
+      "best_iteration": 2
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "primary_metric": "avg_corr",
+      "iterations": {
+        "iter1": {
+          "primary_score": 71.58226,
+          "metrics": {
+            "avg_corr": 71.58226,
+            "pearson": 71.57883,
+            "spearman": 71.58569
+          },
+          "method": "TF-IDF Cosine + Lexical Overlap/Edit-Distance Features + Closed-Form Ridge Regression",
+          "eval_split": "validation",
+          "num_train": 5749,
+          "num_eval": 1500,
+          "elapsed_sec": 4.906
+        },
+        "iter2": {
+          "primary_score": 81.02679,
+          "metrics": {
+            "avg_corr": 81.02679,
+            "pearson": 81.08526,
+            "spearman": 80.96833
+          },
+          "method": "Multi-Granular IDF/PMI/Stem/LCS Alignment + Degree-2 Polynomial + Sparse Diff/Hadamard Closed-Form Ridge",
+          "eval_split": "validation",
+          "num_train": 5749,
+          "num_eval": 1500,
+          "elapsed_sec": 73.223
+        },
+        "iter3": {
+          "primary_score": 81.19909,
+          "metrics": {
+            "avg_corr": 81.19909,
+            "pearson": 81.31981,
+            "spearman": 81.07837
+          },
+          "method": "Truncated-SVD Token Alignment + Multi-Granular IDF/PMI/LCS + Closed-Form Ridge & ExtraTrees OOF-Calibrated Ensemble",
+          "eval_split": "validation",
+          "num_train": 5749,
+          "num_eval": 1500,
+          "elapsed_sec": 88.531
+        }
+      },
+      "best_hl": 81.19909,
+      "best_iteration": 3
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "primary_metric": "f1",
+      "iterations": {
+        "iter1": {
+          "primary_score": 23.97582,
+          "metrics": {
+            "f1": 23.97582,
+            "em": 8.22138
+          },
+          "method": "Train-IDF Okapi BM25 Sentence Retrieval + Anchor-Proximity Span Extractor",
+          "eval_split": "validation",
+          "num_train": 87599,
+          "num_eval": 10570,
+          "elapsed_sec": 20.919
+        },
+        "iter2": {
+          "primary_score": 39.03393,
+          "metrics": {
+            "f1": 39.03393,
+            "em": 19.83917
+          },
+          "method": "Train-Induced Interrogative-to-Span Log-Odds + Boundary/Phrase-Integrity Closed-Form Ridge Span Scorer",
+          "eval_split": "validation",
+          "num_train": 87599,
+          "num_eval": 10570,
+          "elapsed_sec": 1673.301
+        },
+        "iter3": {
+          "primary_score": 44.49475,
+          "metrics": {
+            "f1": 44.49475,
+            "em": 31.28666
+          },
+          "method": "Abbreviation-Aware Contiguous Passage Stream + Fuzzy Char4/Stem BM25 + 65k Lexicalized-Conjunction Closed-Form Ridge + Top-24 ExtraTrees Span Reranker",
+          "eval_split": "validation",
+          "num_train": 87599,
+          "num_eval": 10570,
+          "elapsed_sec": 863.326
+        }
+      },
+      "best_hl": 44.49475,
+      "best_iteration": 3
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "primary_metric": "f1",
+      "iterations": {
+        "iter1": {
+          "primary_score": 48.78361,
+          "metrics": {
+            "f1": 48.78361,
+            "em": 47.21637
+          },
+          "method": "Train-IDF Okapi BM25 Sentence Retrieval + Anchor-Proximity Span Extractor + Train-Dev Calibrated Null Threshold",
+          "eval_split": "validation",
+          "num_train": 130319,
+          "num_eval": 11873,
+          "elapsed_sec": 83.391
+        },
+        "iter2": {
+          "primary_score": 48.31094,
+          "metrics": {
+            "f1": 48.31094,
+            "em": 43.46837
+          },
+          "method": "Train-Induced Interrogative-to-Span Log-Odds + Boundary/Phrase-Integrity Closed-Form Ridge Span Scorer + Quadratic Closed-Form Ridge Answerability Classifier",
+          "eval_split": "validation",
+          "num_train": 130319,
+          "num_eval": 11873,
+          "elapsed_sec": 425.585
+        },
+        "iter3": {
+          "primary_score": 52.3987,
+          "metrics": {
+            "f1": 52.3987,
+            "em": 50.98964
+          },
+          "method": "Abbreviation-Aware Contiguous Passage Stream + Fuzzy Char4/Stem BM25 + 65k Lexicalized-Conjunction Closed-Form Ridge + Top-24 ExtraTrees Span Reranker + Ridge/ExtraTrees Answerability Ensemble",
+          "eval_split": "validation",
+          "num_train": 130319,
+          "num_eval": 11873,
+          "elapsed_sec": 1174.399
+        }
+      },
+      "best_hl": 52.3987,
+      "best_iteration": 3
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "primary_metric": "f1",
+      "iterations": {
+        "iter1": {
+          "primary_score": 8.09734,
+          "metrics": {
+            "f1": 8.09734,
+            "em": 1.03333
+          },
+          "method": "Train-IDF Okapi BM25 Sentence Retrieval + Anchor-Proximity Span Extractor",
+          "eval_split": "validation",
+          "num_train": 30000,
+          "num_eval": 3000,
+          "elapsed_sec": 7.215
+        },
+        "iter2": {
+          "primary_score": 11.85676,
+          "metrics": {
+            "f1": 11.85676,
+            "em": 1.5
+          },
+          "method": "Train-Induced Interrogative-to-Span Log-Odds + Boundary/Phrase-Integrity Closed-Form Ridge Span Scorer",
+          "eval_split": "validation",
+          "num_train": 30000,
+          "num_eval": 3000,
+          "elapsed_sec": 197.534
+        },
+        "iter3": {
+          "primary_score": 10.10226,
+          "metrics": {
+            "f1": 10.10226,
+            "em": 5.43333
+          },
+          "method": "Abbreviation-Aware Contiguous Passage Stream + Fuzzy Char4/Stem BM25 + 65k Lexicalized-Conjunction Closed-Form Ridge + Top-24 ExtraTrees Span Reranker",
+          "eval_split": "validation",
+          "num_train": 30000,
+          "num_eval": 3000,
+          "elapsed_sec": 776.219
+        }
+      },
+      "best_hl": 11.85676,
+      "best_iteration": 2
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "primary_metric": "bleu",
+      "iterations": {
+        "iter1": {
+          "primary_score": 31.13253,
+          "metrics": {
+            "bleu": 31.13253,
+            "chrf": 61.20224
+          },
+          "method": "Bidirectional IBM Model 1 EM + Grow-Diag-Final Phrase Table (4-gram) + Bigram LM Monotone Beam Search",
+          "eval_split": "test",
+          "num_train": 29000,
+          "num_eval": 1000,
+          "elapsed_sec": 72.909
+        },
+        "iter2": {
+          "primary_score": 33.9291,
+          "metrics": {
+            "bleu": 33.9291,
+            "chrf": 62.32506
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + Grow-Diag-Final-And Lexicalized 5-gram Phrase Table + 4-gram Modified Kneser-Ney LM + Distortion Stack Beam Search + Train Truecasing",
+          "eval_split": "test",
+          "num_train": 29000,
+          "num_eval": 1000,
+          "elapsed_sec": 14.281
+        },
+        "iter3": {
+          "primary_score": 33.94383,
+          "metrics": {
+            "bleu": 33.94383,
+            "chrf": 62.95526
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + 6-gram Phrase Table with Lexicalized MSD Reordering + 5-gram Modified Kneser-Ney LM + Morphological OOV Backoff + Train-Dev Coordinate MERT",
+          "eval_split": "test",
+          "num_train": 29000,
+          "num_eval": 1000,
+          "elapsed_sec": 28.601
+        }
+      },
+      "best_hl": 33.94383,
+      "best_iteration": 3
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "primary_metric": "bleu",
+      "iterations": {
+        "iter1": {
+          "primary_score": 16.00915,
+          "metrics": {
+            "bleu": 16.00915,
+            "chrf": 48.285
+          },
+          "method": "Bidirectional IBM Model 1 EM + Grow-Diag-Final Phrase Table (4-gram) + Bigram LM Monotone Beam Search",
+          "eval_split": "test",
+          "num_train": 205977,
+          "num_eval": 8079,
+          "elapsed_sec": 1107.119
+        },
+        "iter2": {
+          "primary_score": 16.83502,
+          "metrics": {
+            "bleu": 16.83502,
+            "chrf": 47.87238
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + Grow-Diag-Final-And Lexicalized 5-gram Phrase Table + 4-gram Modified Kneser-Ney LM + Distortion Stack Beam Search + Train Truecasing",
+          "eval_split": "test",
+          "num_train": 205977,
+          "num_eval": 8079,
+          "elapsed_sec": 489.474
+        },
+        "iter3": {
+          "primary_score": 18.27557,
+          "metrics": {
+            "bleu": 18.27557,
+            "chrf": 49.41974
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + 6-gram Phrase Table with Lexicalized MSD Reordering + 5-gram Modified Kneser-Ney LM + Morphological OOV Backoff + Train-Dev Coordinate MERT",
+          "eval_split": "test",
+          "num_train": 205977,
+          "num_eval": 8079,
+          "elapsed_sec": 335.601
+        }
+      },
+      "best_hl": 18.27557,
+      "best_iteration": 3
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "primary_metric": "bleu",
+      "iterations": {
+        "iter1": {
+          "primary_score": 17.33859,
+          "metrics": {
+            "bleu": 17.33859,
+            "chrf": 45.8672
+          },
+          "method": "Bidirectional IBM Model 1 EM + Grow-Diag-Final Phrase Table (4-gram) + Bigram LM Monotone Beam Search",
+          "eval_split": "test",
+          "num_train": 114376,
+          "num_eval": 6355,
+          "elapsed_sec": 525.298
+        },
+        "iter2": {
+          "primary_score": 19.06257,
+          "metrics": {
+            "bleu": 19.06257,
+            "chrf": 46.64204
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + Grow-Diag-Final-And Lexicalized 5-gram Phrase Table + 4-gram Modified Kneser-Ney LM + Distortion Stack Beam Search + Train Truecasing",
+          "eval_split": "test",
+          "num_train": 114376,
+          "num_eval": 6355,
+          "elapsed_sec": 363.61
+        },
+        "iter3": {
+          "primary_score": 20.89901,
+          "metrics": {
+            "bleu": 20.89901,
+            "chrf": 48.70492
+          },
+          "method": "CSR IBM1+Diagonal-IBM2 EM + 6-gram Phrase Table with Lexicalized MSD Reordering + 5-gram Modified Kneser-Ney LM + Morphological OOV Backoff + Train-Dev Coordinate MERT",
+          "eval_split": "test",
+          "num_train": 114376,
+          "num_eval": 6355,
+          "elapsed_sec": 262.396
+        }
+      },
+      "best_hl": 20.89901,
+      "best_iteration": 3
+    }
+  ]
+}

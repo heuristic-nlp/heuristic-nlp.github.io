@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Phrase-based SMT from scratch: bidirectional EM alignment (grow-diag-final-and), 4-gram Kneser-Ney LM, beam stack decoder, fixed weights",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 33.2172,
+    "chrf": 60.84512
+  },
+  "elapsed_sec": 23.7
+}

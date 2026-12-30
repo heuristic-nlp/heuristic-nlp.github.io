@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Cross-fitted lexical, character and training-gazetteer evidence calibrated by randomized trees and decoded with Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 93.08797127468581,
+    "entity_f1": 24.895771292435974
+  },
+  "elapsed_sec": 88.66
+}

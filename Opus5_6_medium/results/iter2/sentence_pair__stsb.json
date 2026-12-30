@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Extra-trees + RBF kernel ridge on overlap/alignment/SVD similarity features",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 82.07126,
+    "pearson": 82.08297,
+    "spearman": 82.05955
+  },
+  "elapsed_sec": 20.3
+}

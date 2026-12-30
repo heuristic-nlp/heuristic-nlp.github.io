@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Poly2 Soft-Align + Cross-WordPairs + Multi-Scale TF-IDF + Dev-Tuned Ridge",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 0.76,
+    "f1": 0.83171
+  },
+  "elapsed_sec": 6.77,
+  "notes": "dev_alpha=2.0, dev_sc=0.7700"
+}

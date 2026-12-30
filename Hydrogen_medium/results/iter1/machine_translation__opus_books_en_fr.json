@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 (4 EM iters) + 3-gram Stupid Backoff LM + beam search",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 9.42716,
+    "chrf": 31.53253
+  },
+  "elapsed_sec": 826.57
+}

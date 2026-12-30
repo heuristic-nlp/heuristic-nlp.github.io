@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Hypothesis unigram Bayes for inference; least squares on directional word overlap for similarity",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 65.68450086232176,
+    "pearson": 65.54723420759767,
+    "spearman": 65.82176751704584
+  },
+  "elapsed_sec": 0.13
+}

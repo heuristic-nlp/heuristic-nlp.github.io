@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=1.0) + CNB(l=0.15)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 83.83028,
+    "internal_dev_acc": 92.35
+  },
+  "elapsed_sec": 24.001
+}

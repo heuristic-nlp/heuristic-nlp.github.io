@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Extremely randomized trees over directional word, bigram and numeric overlap",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 73.85507246376811,
+    "f1": 82.03902827558741
+  },
+  "elapsed_sec": 0.874
+}

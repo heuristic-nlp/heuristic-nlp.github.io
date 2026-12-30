@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=1.0) + CNB(l=0.0)",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.52,
+    "internal_dev_acc": 91.96
+  },
+  "elapsed_sec": 224.906
+}

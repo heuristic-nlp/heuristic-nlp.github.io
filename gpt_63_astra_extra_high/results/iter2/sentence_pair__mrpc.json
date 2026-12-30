@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "IDF alignment, substring and order similarities with extra trees",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 76.81159420289855,
+    "f1": 83.64677023712184
+  },
+  "elapsed_sec": 12.035
+}

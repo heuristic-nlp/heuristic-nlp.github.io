@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Training-only diagonal-window lexical association counts and exact translation memory",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 9.430174885068057,
+    "chrf": 48.2055099027358
+  },
+  "elapsed_sec": 2.091
+}

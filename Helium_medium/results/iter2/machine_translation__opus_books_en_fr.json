@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "C++ PBSMT: fast_align EM + gdfa + phrase(len5) + 4-gram KN-LM + beam decoder",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 9.92948,
+    "chrf": 38.07522
+  },
+  "elapsed_sec": 2271.155
+}

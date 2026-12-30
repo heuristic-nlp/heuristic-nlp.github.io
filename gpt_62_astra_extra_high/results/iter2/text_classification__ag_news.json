@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Document-presence log odds with lexical unigrams and bigrams",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 90.73684210526316
+  },
+  "elapsed_sec": 9.36
+}

@@ -1,0 +1,36 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Sparse IBM-1 expectation maximization, consistent phrase extraction and count-bigram beam dynamic programming",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 26.163974303870578,
+    "chrf": 56.43897585504557
+  },
+  "elapsed_sec": 16.38,
+  "internal_validation": {
+    "lm_weight_grid": [
+      0.05,
+      0.15,
+      0.35
+    ],
+    "bleu": [
+      23.61177465987119,
+      24.86003620149059,
+      24.413198571655442
+    ],
+    "chosen_lm_weight": 0.15,
+    "num_dev": 160,
+    "seed": 42
+  },
+  "fit_statistics": {
+    "source_vocab": 9920,
+    "target_vocab": 17920,
+    "phrase_keys": 247933,
+    "ibm_em_rounds": 4,
+    "max_phrase": 4
+  }
+}

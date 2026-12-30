@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Closed-form least squares on n-gram/idf overlap features",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 74.47165,
+    "pearson": 73.24506,
+    "spearman": 75.69825
+  },
+  "elapsed_sec": 0.7
+}

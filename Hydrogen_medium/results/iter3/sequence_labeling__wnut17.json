@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Co-occurrence SVD(40) + Context-window + OOF-lexicon + LinearSVC/Ridge ensemble + BIO-Viterbi (C=0.5, tw=0.0)",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 13.61332,
+    "token_accuracy": 92.87852
+  },
+  "elapsed_sec": 64.85
+}

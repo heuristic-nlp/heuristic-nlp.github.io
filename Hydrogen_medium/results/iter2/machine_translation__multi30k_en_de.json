@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Bidirectional IBM1 + Grow-Diag Phrase Table (len<=4) + 4-gram Stupid Backoff LM + Beam Search",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 27.17577,
+    "chrf": 58.23752
+  },
+  "elapsed_sec": 57.38
+}

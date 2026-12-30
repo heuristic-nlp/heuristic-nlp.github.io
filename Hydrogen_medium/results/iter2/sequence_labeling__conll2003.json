@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.2)",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 75.05851,
+    "token_accuracy": 94.16819
+  },
+  "elapsed_sec": 47.01
+}

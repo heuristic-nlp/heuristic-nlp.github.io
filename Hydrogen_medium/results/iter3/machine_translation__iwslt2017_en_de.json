@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "Bidirectional IBM1 (4 EM) + Grow-Diag Phrase Table + LexWeight + Local-Swap Beam Search (dev_w=(0.4, 0.2, 0.15, -0.1, 1.0))",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 13.81937,
+    "chrf": 44.20659
+  },
+  "elapsed_sec": 547.03
+}

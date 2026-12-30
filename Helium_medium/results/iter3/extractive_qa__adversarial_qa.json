@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "BM25 top-3 + rich span gen(32f) + Ridge(lsqr)+ExtraTrees reranker",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 7.98555,
+    "em": 0.93333
+  },
+  "elapsed_sec": 122.833
+}

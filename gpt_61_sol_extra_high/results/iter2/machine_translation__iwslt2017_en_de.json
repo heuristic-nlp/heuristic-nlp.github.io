@@ -1,0 +1,36 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "Sparse IBM-1 expectation maximization, consistent phrase extraction and count-bigram beam dynamic programming",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 10.068799347292622,
+    "chrf": 43.43308972191937
+  },
+  "elapsed_sec": 204.354,
+  "internal_validation": {
+    "lm_weight_grid": [
+      0.05,
+      0.15,
+      0.35
+    ],
+    "bleu": [
+      10.315106253852365,
+      10.144583346902547,
+      8.236625771226965
+    ],
+    "chosen_lm_weight": 0.05,
+    "num_dev": 160,
+    "seed": 42
+  },
+  "fit_statistics": {
+    "source_vocab": 52491,
+    "target_vocab": 119532,
+    "phrase_keys": 2447071,
+    "ibm_em_rounds": 4,
+    "max_phrase": 4
+  }
+}

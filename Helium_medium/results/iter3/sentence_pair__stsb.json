@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Dense(28) Poly2-Ridge(lsqr) + RF + ExtraTrees ensemble (w_tree=0.25)",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 79.54285,
+    "pearson": 79.6988,
+    "spearman": 79.38691
+  },
+  "elapsed_sec": 42.068
+}

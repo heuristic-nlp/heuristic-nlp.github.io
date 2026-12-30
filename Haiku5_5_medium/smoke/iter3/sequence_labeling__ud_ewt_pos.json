@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Trigram HMM, transition lambdas=(0.1, 0.3, 0.6), rare-word threshold=2, selected on 10% internal train dev (token_accuracy=0.8946)",
+  "eval_split": "test",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "token_accuracy": 0.83786
+  },
+  "elapsed_sec": 3.5
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Prefixed bag-of-words complement NB",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 69.9714983713355
+  },
+  "elapsed_sec": 19.528
+}

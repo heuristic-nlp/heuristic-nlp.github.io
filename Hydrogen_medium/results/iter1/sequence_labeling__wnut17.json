@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "First-order HMM + Viterbi with lowercase & word-signature backoff",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 9.11162,
+    "token_accuracy": 91.87826
+  },
+  "elapsed_sec": 2.21
+}

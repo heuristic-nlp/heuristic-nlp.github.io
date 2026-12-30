@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Ridge (least squares) token scorer on rich sparse lexical/context features + BIO-constrained Viterbi; decoding weights tuned on train-dev",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 81.72938,
+    "token_accuracy": 96.23129
+  },
+  "elapsed_sec": 88.3
+}

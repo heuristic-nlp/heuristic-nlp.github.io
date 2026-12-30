@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Context-Window FeatureHash + Multi-output Ridge + BIO-Viterbi",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 0.79147,
+    "token_accuracy": 0.95355
+  },
+  "elapsed_sec": 39.73,
+  "notes": ""
+}

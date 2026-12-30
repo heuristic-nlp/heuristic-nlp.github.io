@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Bidir IBM1 + Phrase Table(1-4g) + Trigram LM + Beam DP Decoder",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 6.078,
+    "chrf": 49.291
+  },
+  "elapsed_sec": 67.55,
+  "notes": ""
+}

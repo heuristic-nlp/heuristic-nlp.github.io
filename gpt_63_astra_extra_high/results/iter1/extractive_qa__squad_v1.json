@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Question-conditioned answer shapes with IDF sentence retrieval and nearby anchor scoring",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 18.75285989115492,
+    "em": 12.876064333017975
+  },
+  "elapsed_sec": 6.308
+}

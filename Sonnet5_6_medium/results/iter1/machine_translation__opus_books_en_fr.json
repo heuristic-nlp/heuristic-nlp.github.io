@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 (EM) dictionary, monotone word-by-word translation",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 1.26489,
+    "chrf": 22.9532
+  },
+  "elapsed_sec": 50.4
+}

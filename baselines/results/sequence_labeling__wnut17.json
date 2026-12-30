@@ -1,0 +1,13 @@
+{
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 0.56697,
+    "token_accuracy": 0.95452
+  },
+  "elapsed_sec": 63.0
+}

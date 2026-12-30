@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.2)",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 93.92285
+  },
+  "elapsed_sec": 84.74
+}

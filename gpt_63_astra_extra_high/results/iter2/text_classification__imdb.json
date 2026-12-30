@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Word uni/bigram TF-IDF and class log-ratio transformed regularized least squares, mixture selected on training holdout",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.676
+  },
+  "elapsed_sec": 36.294
+}

@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Lexical/IDF overlap + TF-IDF cosine/hadamard + Ridge(lsqr)",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 75.79818,
+    "pearson": 75.8092,
+    "spearman": 75.78717
+  },
+  "elapsed_sec": 11.51
+}

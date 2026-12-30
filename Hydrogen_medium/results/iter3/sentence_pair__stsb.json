@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "LSA(64) + Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + LinearSVC/Ridge/ExtraTrees ensemble",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 80.84265,
+    "pearson": 80.96099,
+    "spearman": 80.72432
+  },
+  "elapsed_sec": 22.49
+}

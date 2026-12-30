@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 top-3 lexical options + absolute-discount bigram target LM (lambda=0.5), monotone beam search (beam=5)",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 0.09744,
+    "chrf": 0.34739
+  },
+  "elapsed_sec": 26.8
+}

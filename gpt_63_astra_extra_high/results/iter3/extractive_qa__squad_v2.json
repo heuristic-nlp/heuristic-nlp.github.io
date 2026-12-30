@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "Four-sentence retrieval, start ranking and conditional end selection by expected token F1 with a disjoint training-only abstention regressor",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "f1": 51.6460375337434,
+    "em": 50.82961340857407
+  },
+  "elapsed_sec": 189.101
+}

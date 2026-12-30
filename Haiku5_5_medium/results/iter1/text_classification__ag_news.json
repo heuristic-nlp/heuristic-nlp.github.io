@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Unigram count features + multinomial Naive Bayes (Laplace alpha=1), fit on train only",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 0.90039
+  },
+  "elapsed_sec": 3.6
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Bigram HMM, suffix/capitalization backoff for rare words, Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 11.76471,
+    "token_accuracy": 92.19031
+  },
+  "elapsed_sec": 1.0
+}

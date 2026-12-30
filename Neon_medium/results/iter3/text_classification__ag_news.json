@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "3-View (Word1-3+Neg, Char3-6, NB-Weighted) + Internal-Dev Stacked Ridge",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 0.92829
+  },
+  "elapsed_sec": 383.5,
+  "notes": "dev_alpha=0.5, dev_acc=0.9352"
+}

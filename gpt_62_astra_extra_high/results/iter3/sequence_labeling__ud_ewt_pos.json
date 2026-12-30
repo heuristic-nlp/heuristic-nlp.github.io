@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Cross-fitted lexical, character and training-gazetteer evidence calibrated by randomized trees and decoded with Viterbi",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 95.0506097074998
+  },
+  "elapsed_sec": 261.27
+}

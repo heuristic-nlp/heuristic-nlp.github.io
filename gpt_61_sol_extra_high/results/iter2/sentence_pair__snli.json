@@ -1,0 +1,26 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Lexical cross-features and count-ratio ridge linear algebra",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 78.49144951140065
+  },
+  "elapsed_sec": 280.077,
+  "internal_validation": {
+    "alpha_grid": [
+      1.0,
+      4.0
+    ],
+    "accuracy": [
+      0.7658515866755659,
+      0.7674139918694254
+    ],
+    "chosen_alpha": 4.0,
+    "num_dev": 65924,
+    "seed": 42
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Phrase-based SMT + lexicalised reordering, class LM, 5-gram KN LM, stem back-off, MERT",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 35.80241,
+    "chrf": 63.4414
+  },
+  "elapsed_sec": 94.4
+}

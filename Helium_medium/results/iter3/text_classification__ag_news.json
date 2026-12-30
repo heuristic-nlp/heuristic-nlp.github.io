@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "NB-weighted Word(1-3g)+CharWB(3-5g) + neg-mark + closed-form Ridge(lsqr, a=2.0) + CNB(l=0.0)",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 92.71053,
+    "internal_dev_acc": 92.15
+  },
+  "elapsed_sec": 593.724
+}

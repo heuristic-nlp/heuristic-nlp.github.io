@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Cross-sentence lexical interactions with exact ridge for inference; learned lexical alignment plus tree and kernel regression for similarity",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 58.028985507246375,
+    "f1": 56.75029868578255
+  },
+  "elapsed_sec": 10.56
+}

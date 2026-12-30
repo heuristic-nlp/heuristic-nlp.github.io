@@ -1,0 +1,35 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Binary word/bigram class-count-ratio weighted ridge, solved by LSQR linear algebra",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 80.84862385321101
+  },
+  "elapsed_sec": 3.216,
+  "internal_validation": {
+    "alpha_grid": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "accuracy": [
+      0.9289249653533954,
+      0.9276380914670362,
+      0.9193229063551772
+    ],
+    "chosen_alpha": 0.25,
+    "num_dev": 10102,
+    "seed": 42
+  },
+  "solver_diagnostics": [
+    {
+      "stop": 2,
+      "iterations": 41,
+      "residual": 68.08732689442004
+    }
+  ]
+}

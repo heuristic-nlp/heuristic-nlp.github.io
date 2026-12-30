@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "IDF Sent-Retrieval + Non-Q Contiguous Span Heuristic",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "em": 0.18336,
+    "f1": 0.23748
+  },
+  "elapsed_sec": 4.14,
+  "notes": ""
+}

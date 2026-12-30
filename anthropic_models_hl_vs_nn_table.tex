@@ -1,0 +1,55 @@
+\documentclass[10pt]{article}
+\usepackage[landscape, margin=0.45in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{table}[t]
+\centering
+\caption{Anthropic Models on Heuristic-NLP Heuristic Learning Benchmark (3 Iterations; Pure CPU, No Neural Networks, No Gradient Descent, No Pretrained Weights) vs.\ Non-LLM Neural Network Baselines (DeBERTa-v3-base / Opus-MT) across 15 Benchmarks. Best HL score per dataset is in \textbf{bold}.}
+\label{tab:anthropic_hl_vs_nn}
+\vspace{6pt}
+\renewcommand{\arraystretch}{1.16}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllr|rrrr|rrrr|rrrr@{}}
+\toprule
+& & & & \multicolumn{4}{c|}{\textbf{Haiku 5.5 (Medium)}} & \multicolumn{4}{c|}{\textbf{Sonnet 5.6 (Medium)}} & \multicolumn{4}{c}{\textbf{Opus 5.6 (Medium)}} \\
+\cmidrule(lr){5-8} \cmidrule(lr){9-12} \cmidrule(lr){13-16}
+\textbf{Task Category} & \textbf{Dataset} & \textbf{Metric} & \textbf{NN Base} & \textbf{I1} & \textbf{I2} & \textbf{I3} & \textbf{Best} & \textbf{I1} & \textbf{I2} & \textbf{I3} & \textbf{Best} & \textbf{I1} & \textbf{I2} & \textbf{I3} & \textbf{Best} \\
+\midrule
+  Text Classification & \texttt{ag\_news} & Acc & 95.13 & 90.04 & 90.40 & 90.64 & 90.64 & 90.38 & 92.34 & 91.66 & 92.34 & 90.24 & 92.29 & 93.50 & \textbf{93.50} \\
+   & \texttt{imdb} & Acc & 96.16 & 81.03 & 86.48 & 86.29 & 86.48 & 86.30 & 91.31 & 92.34 & \textbf{92.34} & 86.46 & 91.81 & 91.82 & 91.82 \\
+   & \texttt{sst2} & Acc & 95.76 & 81.31 & 81.77 & 82.68 & 82.68 & 82.80 & 80.62 & 79.82 & 82.80 & 81.88 & 82.68 & 83.60 & \textbf{83.60} \\
+\midrule
+  Sequence Labeling & \texttt{conll2003} & Entity F1 & 92.30 & 71.91 & 72.73 & 72.11 & 72.73 & 72.50 & 81.73 & 82.50 & 82.50 & 73.73 & 82.73 & 83.69 & \textbf{83.69} \\
+   & \texttt{ud\_ewt\_pos} & Token Acc & 98.19 & 91.49 & 92.18 & 92.13 & 92.18 & 92.38 & 93.99 & 94.32 & 94.32 & 92.30 & 94.41 & 94.83 & \textbf{94.83} \\
+   & \texttt{wnut17} & Entity F1 & 56.70 & 7.38 & 8.15 & 8.55 & 8.55 & 11.76 & 7.64 & 10.35 & 11.76 & 11.28 & 21.31 & 24.50 & \textbf{24.50} \\
+\midrule
+  Sentence Pair & \texttt{snli} & Acc & 92.57 & 70.73 & 70.29 & 70.31 & 70.73 & 69.66 & 77.43 & 78.48 & 78.48 & 70.55 & 79.71 & 79.53 & \textbf{79.71} \\
+  (Inference \& Sim.) & \texttt{mrpc} & Acc & 88.12 & 72.87 & 74.67 & 74.78 & 74.78 & 73.91 & 58.20 & 75.36 & 75.36 & 73.62 & 76.81 & 76.64 & \textbf{76.81} \\
+   & \texttt{stsb} & Avg Corr & 91.33 & 71.31 & 71.00 & 70.88 & 71.31 & 67.16 & 80.37 & 81.98 & 81.98 & 74.47 & 82.07 & 83.39 & \textbf{83.39} \\
+\midrule
+  Extractive QA & \texttt{squad\_v1} & F1 & 93.65 & 11.95 & 20.45 & 22.99 & 22.99 & 25.53 & 30.20 & 51.06 & 51.06 & 35.68 & 53.63 & 56.16 & \textbf{56.16} \\
+   & \texttt{squad\_v2} & F1 & 87.99 & 6.45 & 10.17 & 37.10 & 37.10 & 50.12 & 49.62 & 49.42 & 50.12 & 50.45 & 50.63 & 53.48 & \textbf{53.48} \\
+   & \texttt{adversarial\_qa} & F1 & 58.60 & 4.14 & 9.88 & 10.58 & 10.58 & 6.80 & 7.07 & 11.98 & 11.98 & 8.48 & 14.61 & 15.08 & \textbf{15.08} \\
+\midrule
+  Machine Translation & \texttt{multi30k\_en\_de} & BLEU & 44.38 & 14.94 & 17.40 & 20.11 & 20.11 & 5.66 & 33.22 & 34.08 & 34.08 & 20.42 & 35.56 & 35.80 & \textbf{35.80} \\
+   & \texttt{iwslt2017\_en\_de} & BLEU & 34.09 & 8.60 & 9.51 & 10.07 & 10.07 & 1.86 & 15.22 & 19.44 & 19.44 & 8.32 & 20.48 & 20.62 & \textbf{20.62} \\
+   & \texttt{opus\_books\_en\_fr}$^*$ & BLEU & 28.66 & 8.04 & 9.74 & 10.99 & 10.99 & 1.26 & 18.80 & 22.44 & 22.44 & 9.19 & 22.42 & 23.05 & \textbf{23.05} \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{Macro Avg Score (15 Benchmarks)}} & \textbf{76.91} & 46.15 & 48.32 & 50.68 & 50.80 & 49.21 & 54.52 & 58.35 & 58.73 & 52.47 & 60.08 & 61.05 & \textbf{61.07} \\
+\multicolumn{3}{@{}l}{\textbf{Mean HL / NN Retention (\%)}} & 100.0\% & 53.3\% & 56.5\% & 59.7\% & 59.8\% & 54.4\% & 66.5\% & 72.2\% & 72.7\% & 61.2\% & 74.9\% & 76.3\% & \textbf{76.3\%} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{4pt}
+\begin{flushleft}
+\footnotesize
+All Heuristic Learning models were run in blind clean-room workspaces strictly fit on each dataset's training split. Non-LLM NN baselines use fine-tuned \texttt{microsoft/deberta-v3-base} (184M) for the first four categories and \texttt{Helsinki-NLP/opus-mt-en-de/fr} (74M/75M) for Machine Translation. $^*$Evaluated on the shared deterministic 5\% test split (\texttt{seed=42}).
+\end{flushleft}
+\end{table}
+
+\end{document}

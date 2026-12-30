@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 EM word-to-word argmax translation (Python)",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 8.37779,
+    "chrf": 39.84624
+  },
+  "elapsed_sec": 805.421
+}

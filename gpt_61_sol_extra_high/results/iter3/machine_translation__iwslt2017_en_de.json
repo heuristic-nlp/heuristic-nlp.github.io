@@ -1,0 +1,132 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "Six-round IBM EM with longer phrases, count-trigram beam/local permutations and confidence-gated training translation retrieval",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 11.147107302821622,
+    "chrf": 42.59006163645119
+  },
+  "elapsed_sec": 354.905,
+  "internal_validation": {
+    "grid": [
+      {
+        "bleu": 11.864656079496008,
+        "lm_weight": 0.1,
+        "swap_cost": null,
+        "retrieval_threshold": 0.5
+      },
+      {
+        "bleu": 12.149062574939594,
+        "lm_weight": 0.1,
+        "swap_cost": null,
+        "retrieval_threshold": 0.7
+      },
+      {
+        "bleu": 12.040061170657195,
+        "lm_weight": 0.1,
+        "swap_cost": null,
+        "retrieval_threshold": 0.9
+      },
+      {
+        "bleu": 12.130364682553198,
+        "lm_weight": 0.1,
+        "swap_cost": null,
+        "retrieval_threshold": 1.01
+      },
+      {
+        "bleu": 12.01220016042271,
+        "lm_weight": 0.1,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.5
+      },
+      {
+        "bleu": 12.409998137157384,
+        "lm_weight": 0.1,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.7
+      },
+      {
+        "bleu": 12.303101329765243,
+        "lm_weight": 0.1,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.9
+      },
+      {
+        "bleu": 12.392219551617258,
+        "lm_weight": 0.1,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 1.01
+      },
+      {
+        "bleu": 10.7611141513632,
+        "lm_weight": 0.25,
+        "swap_cost": null,
+        "retrieval_threshold": 0.5
+      },
+      {
+        "bleu": 11.15140937211821,
+        "lm_weight": 0.25,
+        "swap_cost": null,
+        "retrieval_threshold": 0.7
+      },
+      {
+        "bleu": 11.044004998021688,
+        "lm_weight": 0.25,
+        "swap_cost": null,
+        "retrieval_threshold": 0.9
+      },
+      {
+        "bleu": 11.134347077723515,
+        "lm_weight": 0.25,
+        "swap_cost": null,
+        "retrieval_threshold": 1.01
+      },
+      {
+        "bleu": 10.48248094029618,
+        "lm_weight": 0.25,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.5
+      },
+      {
+        "bleu": 10.971729305758558,
+        "lm_weight": 0.25,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.7
+      },
+      {
+        "bleu": 10.823022588709847,
+        "lm_weight": 0.25,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 0.9
+      },
+      {
+        "bleu": 10.914502566350391,
+        "lm_weight": 0.25,
+        "swap_cost": 0.7,
+        "retrieval_threshold": 1.01
+      }
+    ],
+    "chosen": {
+      "lm_weight": 0.1,
+      "swap_cost": 0.7,
+      "retrieval_threshold": 0.7
+    },
+    "num_internal_train": 193873,
+    "num_dev": 200,
+    "holdout": "normalized-source hash groups",
+    "seed": 42
+  },
+  "fit_statistics": {
+    "source_vocab": 52491,
+    "target_vocab": 119532,
+    "phrase_keys": 3284335,
+    "ibm_em_rounds": 6,
+    "max_phrase": 5,
+    "retrieval_features": 220000,
+    "lm_order": 3
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Word uni/bigram TF-IDF and class log-ratio transformed regularized least squares, mixture selected on training holdout",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 93.01315789473684
+  },
+  "elapsed_sec": 54.277
+}

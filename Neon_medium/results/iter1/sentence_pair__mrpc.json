@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Concat TF-IDF + Overlap/Cosine + Ridge",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 0.73565,
+    "f1": 0.81524
+  },
+  "elapsed_sec": 3.31,
+  "notes": ""
+}

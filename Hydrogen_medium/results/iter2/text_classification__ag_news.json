@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=1.0)",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 92.65789
+  },
+  "elapsed_sec": 760.11
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Dense(28) Poly2-Ridge(lsqr) + ExtraTrees ensemble (w=0.5, th=0.59)",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 75.07246,
+    "f1": 80.99027
+  },
+  "elapsed_sec": 28.731
+}

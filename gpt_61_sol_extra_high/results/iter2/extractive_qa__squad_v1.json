@@ -1,0 +1,38 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Extra-trees span F1 regression over lexical retrieval candidates, question priors and learned boundary statistics",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 36.83363012292137,
+    "exact_match": 23.736991485335857
+  },
+  "elapsed_sec": 609.978,
+  "internal_validation": {
+    "grid": [
+      {
+        "f1": 32.64510353238622,
+        "blend": 0.0,
+        "null_threshold": -1000000000.0
+      },
+      {
+        "f1": 33.054358380102606,
+        "blend": 0.03,
+        "null_threshold": -1000000000.0
+      },
+      {
+        "f1": 34.597100605197774,
+        "blend": 0.08,
+        "null_threshold": -1000000000.0
+      }
+    ],
+    "num_dev": 650,
+    "seed": 42,
+    "train_candidate_oracle_f1": 86.56540023735897
+  },
+  "chosen_blend": 0.08,
+  "chosen_null_threshold": -1000000000.0
+}

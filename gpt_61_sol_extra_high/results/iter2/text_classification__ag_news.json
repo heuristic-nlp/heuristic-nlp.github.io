@@ -1,0 +1,50 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Binary word/bigram class-count-ratio weighted ridge, solved by LSQR linear algebra",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 92.76315789473685
+  },
+  "elapsed_sec": 66.848,
+  "internal_validation": {
+    "alpha_grid": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "accuracy": [
+      0.9253888888888889,
+      0.9260555555555555,
+      0.9253888888888889
+    ],
+    "chosen_alpha": 1.0,
+    "num_dev": 18000,
+    "seed": 42
+  },
+  "solver_diagnostics": [
+    {
+      "stop": 2,
+      "iterations": 45,
+      "residual": 99.81250187762151
+    },
+    {
+      "stop": 2,
+      "iterations": 53,
+      "residual": 71.79212977645534
+    },
+    {
+      "stop": 2,
+      "iterations": 43,
+      "residual": 110.80807729327654
+    },
+    {
+      "stop": 2,
+      "iterations": 45,
+      "residual": 104.182150133701
+    }
+  ]
+}

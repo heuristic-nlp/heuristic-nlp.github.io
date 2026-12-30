@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "First-order HMM + shape/suffix OOV backoff + Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 2.42424,
+    "token_accuracy": 92.05352
+  },
+  "elapsed_sec": 1.579
+}

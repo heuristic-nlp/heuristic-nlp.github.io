@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Token-level Naive Bayes answer likelihood (question overlap, shape, window, sentence-rank, wh-type features) + max-scoring span (<=10 tokens) in top-2 sentences",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 0.09885,
+    "em": 0.009
+  },
+  "elapsed_sec": 16.4
+}

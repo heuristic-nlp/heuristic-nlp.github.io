@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Similarity/alignment features + RBF kernel ridge; 5-fold train CV gamma=0.01 lambda=0.1",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 58.2029,
+    "f1": 57.00656
+  },
+  "elapsed_sec": 44.9
+}

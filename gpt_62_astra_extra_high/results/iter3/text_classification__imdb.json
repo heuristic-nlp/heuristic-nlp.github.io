@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Subword and lexical trigram log odds blended with averaged exact Cholesky ridge solutions",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 89.35600000000001
+  },
+  "elapsed_sec": 93.11
+}

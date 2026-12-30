@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Negation + Word(1-3)+Char(3-5) TF-IDF + NB-Ratio + Ridge",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 0.8383
+  },
+  "elapsed_sec": 8.18,
+  "notes": ""
+}

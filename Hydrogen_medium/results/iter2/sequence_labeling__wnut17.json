@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.0)",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 6.19013,
+    "token_accuracy": 92.45533
+  },
+  "elapsed_sec": 17.92
+}

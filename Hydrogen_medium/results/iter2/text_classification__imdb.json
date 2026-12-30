@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=0.5)",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.452
+  },
+  "elapsed_sec": 1014.8
+}

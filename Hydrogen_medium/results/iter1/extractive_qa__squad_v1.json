@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "IDF sentence retrieval + proximity/answer-type span scoring",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 26.87685,
+    "em": 16.29139
+  },
+  "elapsed_sec": 10.75
+}

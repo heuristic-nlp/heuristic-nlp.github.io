@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Blend of RBF kernel ridge, ExtraTrees and linear ridge on similarity/alignment/PPMI-SVD features; 5-fold train CV (g=0.015, lam=0.8, w=0.2/0.4, th=0.5200000000000001)",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 75.36232,
+    "f1": 82.70248
+  },
+  "elapsed_sec": 143.3
+}

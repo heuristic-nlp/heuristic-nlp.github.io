@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Question-overlap sentence retrieval + fixed 2-token span after last question-term hit",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 0.1195,
+    "em": 0.02696
+  },
+  "elapsed_sec": 3.1
+}

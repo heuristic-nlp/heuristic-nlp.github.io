@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Hyp/premise word, bigram, novel/missing-word, negation features; NB alpha=1.0 selected on 10% internal dev (acc=0.6773)",
+  "eval_split": "test",
+  "num_train": 494431,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 0.70307
+  },
+  "elapsed_sec": 24.5
+}

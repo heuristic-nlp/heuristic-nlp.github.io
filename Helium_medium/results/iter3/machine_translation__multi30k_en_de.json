@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "C++ PBSMT: fast_align(5+5) + phrase(len6) + 4-gram KN-LM + dev BLEU coord-ascent tuned beam(24)",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 30.85035,
+    "chrf": 59.07751
+  },
+  "elapsed_sec": 226.195
+}

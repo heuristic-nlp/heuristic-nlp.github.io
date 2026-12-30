@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Phrase-based SMT: stem-5 diagonal-prior alignment, longer phrases, 5-gram KN LM, weights tuned by coordinate search on 500 held-out train pairs (dev BLEU 21.95), wider beam (dlim=4)",
+  "eval_split": "test",
+  "num_train": 113876,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 22.43927,
+    "chrf": 50.11083
+  },
+  "elapsed_sec": 966.0
+}

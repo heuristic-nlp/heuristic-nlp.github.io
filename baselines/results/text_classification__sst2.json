@@ -1,0 +1,12 @@
+{
+  "category": "text_classification",
+  "dataset": "sst2",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 0.95757
+  },
+  "elapsed_sec": 751.0
+}

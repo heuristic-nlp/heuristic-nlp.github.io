@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Discriminative Hashed-Feature Ridge(lsqr, a=3.0) + BIO Viterbi(ts=0.05)",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 80.37882,
+    "token_accuracy": 95.89318,
+    "internal_dev_score": 80.86465
+  },
+  "elapsed_sec": 114.286
+}

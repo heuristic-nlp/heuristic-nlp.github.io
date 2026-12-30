@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "TF-IDF word 1-2 + char 3-5 grams, NB log-ratio scaling, one-vs-rest ridge (closed-form Cholesky)",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.312
+  },
+  "elapsed_sec": 150.1
+}

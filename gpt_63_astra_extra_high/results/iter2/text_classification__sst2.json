@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word uni/bigram TF-IDF and class log-ratio transformed regularized least squares, mixture selected on training holdout",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 84.28899082568807
+  },
+  "elapsed_sec": 3.862
+}

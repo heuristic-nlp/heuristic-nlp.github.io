@@ -1,0 +1,116 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Class-balanced contextual ridge and complement-count NB ensemble with entity-name-group internal validation and BIO Viterbi",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 93.50840838447438
+  },
+  "elapsed_sec": 153.881,
+  "internal_validation": {
+    "grid": [
+      {
+        "score": 93.85185497115425,
+        "nb_weight": 0.0,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.2266391544195,
+        "nb_weight": 0.0,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.62668968711837,
+        "nb_weight": 0.0,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.81816650524277,
+        "nb_weight": 0.25,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.16347328083548,
+        "nb_weight": 0.25,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.59721227944581,
+        "nb_weight": 0.25,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.5360256032341,
+        "nb_weight": 0.5,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.86869920411,
+        "nb_weight": 0.5,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.2266391544195,
+        "nb_weight": 0.5,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.35495009895986,
+        "nb_weight": 0.75,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.61603570977387,
+        "nb_weight": 0.75,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.82658862172065,
+        "nb_weight": 0.75,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 92.93384427506632,
+        "nb_weight": 1.0,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.27072893418116,
+        "nb_weight": 1.0,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 93.36758327367669,
+        "nb_weight": 1.0,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      }
+    ],
+    "chosen": {
+      "nb_weight": 0.0,
+      "transition": 0.06,
+      "entity_bias": 0.0
+    },
+    "num_train": 11039,
+    "num_dev": 1505,
+    "holdout": "random training rows",
+    "seed": 42
+  }
+}

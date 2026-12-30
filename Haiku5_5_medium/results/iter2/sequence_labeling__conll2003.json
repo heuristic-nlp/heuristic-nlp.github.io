@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Trigram HMM with interpolated (0.1/0.3/0.6) transitions, shape-suffix emission backoff, second-order Viterbi",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "token_accuracy": 0.94465,
+    "entity_f1": 0.72732
+  },
+  "elapsed_sec": 1.4
+}

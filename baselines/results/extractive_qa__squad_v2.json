@@ -1,0 +1,13 @@
+{
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "em": 0.85025,
+    "f1": 0.87989
+  },
+  "elapsed_sec": 3739.9
+}

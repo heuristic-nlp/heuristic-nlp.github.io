@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Multinomial naive Bayes, binarized word uni+bigrams",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 86.3
+  },
+  "elapsed_sec": 19.1
+}

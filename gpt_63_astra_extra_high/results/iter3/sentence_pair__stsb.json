@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Bidirectional IDF soft token alignment and normalized pair feature kernels combined with bagged similarity trees",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 82.26007032716544,
+    "spearman": 82.05460166074585,
+    "avg_corr": 82.15733599395566
+  },
+  "elapsed_sec": 59.21
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "3-View (Word1-3+Neg, Char3-6, NB-Weighted) + Internal-Dev Stacked Ridge",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 0.91604
+  },
+  "elapsed_sec": 212.79,
+  "notes": "dev_alpha=0.5, dev_acc=0.9156"
+}

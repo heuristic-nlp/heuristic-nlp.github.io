@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "CSR IBM1+Diagonal-IBM2 EM + Grow-Diag-Final-And Lexicalized 5-gram Phrase Table + 4-gram Modified Kneser-Ney LM + Distortion Stack Beam Search + Train Truecasing",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 19.06257,
+    "chrf": 46.64204
+  },
+  "elapsed_sec": 363.61
+}

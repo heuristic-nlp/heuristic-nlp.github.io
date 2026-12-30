@@ -1,0 +1,145 @@
+{
+  "results": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 90.23684,
+      "iter2": 92.28947,
+      "iter3": 93.5,
+      "best_hl": 93.5
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 86.456,
+      "iter2": 91.808,
+      "iter3": 91.82,
+      "best_hl": 91.82
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 81.88073,
+      "iter2": 82.68349,
+      "iter3": 83.60092,
+      "best_hl": 83.60092
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 73.72874,
+      "iter2": 82.72639,
+      "iter3": 83.69352,
+      "best_hl": 83.69352
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 92.30493,
+      "iter2": 94.40504,
+      "iter3": 94.83143,
+      "best_hl": 94.83143
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 11.2835,
+      "iter2": 21.31246,
+      "iter3": 24.50495,
+      "best_hl": 24.50495
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 70.55171,
+      "iter2": 79.71295,
+      "iter3": 79.52972,
+      "best_hl": 79.71295
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 73.62319,
+      "iter2": 76.81159,
+      "iter3": 76.63768,
+      "best_hl": 76.81159
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 74.47165,
+      "iter2": 82.07126,
+      "iter3": 83.39019,
+      "best_hl": 83.39019
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 35.68037,
+      "iter2": 53.63231,
+      "iter3": 56.16243,
+      "best_hl": 56.16243
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 50.45303,
+      "iter2": 50.63075,
+      "iter3": 53.48275,
+      "best_hl": 53.48275
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 8.47855,
+      "iter2": 14.61208,
+      "iter3": 15.08473,
+      "best_hl": 15.08473
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 20.41987,
+      "iter2": 35.55669,
+      "iter3": 35.80241,
+      "best_hl": 35.80241
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 8.32476,
+      "iter2": 20.48066,
+      "iter3": 20.61985,
+      "best_hl": 20.61985
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 9.1944,
+      "iter2": 22.42282,
+      "iter3": 23.04812,
+      "best_hl": 23.04812
+    }
+  ],
+  "macro_average": {
+    "iter1": 52.47255,
+    "iter2": 60.07706,
+    "iter3": 61.04725,
+    "best_hl": 61.07106
+  }
+}

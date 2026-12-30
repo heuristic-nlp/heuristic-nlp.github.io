@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Negation-tagged Word(1-3)+CharWB(2-5) TF-IDF + LinearSVC + NB-SVM + Ridge + ComplementNB ensemble (C=1.0)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 82.91284
+  },
+  "elapsed_sec": 24.77
+}

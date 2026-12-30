@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Rich Context-NB HMM (shape/affix/lr-ctx) + BIO Viterbi (ts=0.5)",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 4.0,
+    "token_accuracy": 92.7289
+  },
+  "elapsed_sec": 9.64
+}

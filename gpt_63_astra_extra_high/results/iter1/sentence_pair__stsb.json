@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Extremely randomized trees over directional word, bigram and numeric overlap",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 70.97441710324993,
+    "spearman": 70.94131643500332,
+    "avg_corr": 70.95786676912664
+  },
+  "elapsed_sec": 1.837
+}

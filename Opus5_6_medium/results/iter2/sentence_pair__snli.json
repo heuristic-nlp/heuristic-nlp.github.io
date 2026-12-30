@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Closed-form ridge on chi2-selected lexical + premise-hypothesis cross features, NB tail evidence",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 79.71295
+  },
+  "elapsed_sec": 53.3
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Lexical/IDF overlap + TF-IDF cosine/hadamard + Ridge(lsqr)",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 74.18567
+  },
+  "elapsed_sec": 410.44
+}

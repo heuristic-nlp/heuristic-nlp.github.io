@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Candidate Span Gen + QType x SpanType (136f) + Cholesky Ridge Reranker",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "em": 0.23359,
+    "f1": 0.36593
+  },
+  "elapsed_sec": 70.32,
+  "notes": ""
+}

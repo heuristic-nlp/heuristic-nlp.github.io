@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Directional overlap, ranked differences and training-split hypothesis likelihood trees",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 74.19584690553745
+  },
+  "elapsed_sec": 24.406
+}

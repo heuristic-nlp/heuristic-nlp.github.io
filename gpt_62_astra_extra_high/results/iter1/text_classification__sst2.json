@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Unigram multinomial naive Bayes",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 80.61926605504587
+  },
+  "elapsed_sec": 0.67
+}

@@ -1,0 +1,147 @@
+{
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 89.57894736842105,
+      "iter2": 93.01315789473684,
+      "iter3": 92.76315789473685,
+      "best_hl": 93.01315789473684
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 82.876,
+      "iter2": 91.676,
+      "iter3": 91.668,
+      "best_hl": 91.676
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 80.96330275229357,
+      "iter2": 84.28899082568807,
+      "iter3": 83.8302752293578,
+      "best_hl": 84.28899082568807
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 54.78173942019326,
+      "iter2": 75.94409236912927,
+      "iter3": 83.91670358883474,
+      "best_hl": 83.91670358883474
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 89.70271778114291,
+      "iter2": 91.32860444727824,
+      "iter3": 95.05857974017692,
+      "best_hl": 95.05857974017692
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 10.641200545702592,
+      "iter2": 16.976127320954905,
+      "iter3": 21.685082872928177,
+      "best_hl": 21.685082872928177
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 51.80171009771987,
+      "iter2": 74.19584690553745,
+      "iter3": 76.40472312703584,
+      "best_hl": 76.40472312703584
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 73.85507246376811,
+      "iter2": 76.81159420289855,
+      "iter3": 78.08695652173913,
+      "best_hl": 78.08695652173913
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 70.95786676912664,
+      "iter2": 80.01165473852711,
+      "iter3": 82.15733599395566,
+      "best_hl": 82.15733599395566
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 18.75285989115492,
+      "iter2": 37.891374179971365,
+      "iter3": 45.62287447841346,
+      "best_hl": 45.62287447841346
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 11.099291779947519,
+      "iter2": 48.98573534048987,
+      "iter3": 51.6460375337434,
+      "best_hl": 51.6460375337434
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 4.242468120951225,
+      "iter2": 10.843764261787852,
+      "iter3": 11.78197524596167,
+      "best_hl": 11.78197524596167
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 9.086339237531282,
+      "iter2": 26.472533540937594,
+      "iter3": 29.98228716763986,
+      "best_hl": 29.98228716763986
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 7.704838633677315,
+      "iter2": 15.065101917770182,
+      "iter3": 13.497286824020078,
+      "best_hl": 15.065101917770182
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 7.733353228980519,
+      "iter2": 16.23407496331645,
+      "iter3": 15.695509851320827,
+      "best_hl": 16.23407496331645
+    }
+  ],
+  "macro_average": {
+    "iter1": 44.251847206040715,
+    "iter2": 55.98257686060158,
+    "iter3": 58.25311907132429,
+    "best_hl": 58.441325458129356
+  },
+  "scale": "0-100",
+  "best_hl_rule": "Per-dataset maximum of the three primary scores. Macro is the mean of the 15 maxima."
+}

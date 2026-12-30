@@ -1,0 +1,1116 @@
+{
+  "models": [
+    {
+      "id": "Opus5_6_medium",
+      "name": "Opus 5.6 (Med)",
+      "lab": "Anthropic",
+      "color": "#d97706"
+    },
+    {
+      "id": "Carbon_medium",
+      "name": "Carbon (Med)",
+      "lab": "Gemini",
+      "color": "#2563eb"
+    },
+    {
+      "id": "Sonnet5_6_medium",
+      "name": "Sonnet 5.6 (Med)",
+      "lab": "Anthropic",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "gpt_63_astra_extra_high",
+      "name": "GPT 6.3 Astra (XH)",
+      "lab": "OpenAI",
+      "color": "#047857"
+    },
+    {
+      "id": "gpt_62_astra_extra_high",
+      "name": "GPT 6.2 Astra (XH)",
+      "lab": "OpenAI",
+      "color": "#10b981"
+    },
+    {
+      "id": "gpt_61_sol_extra_high",
+      "name": "GPT 6.1 Sol (XH)",
+      "lab": "OpenAI",
+      "color": "#34d399"
+    },
+    {
+      "id": "Hydrogen_medium",
+      "name": "Hydrogen (Med)",
+      "lab": "Gemini",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "Neon_medium",
+      "name": "Neon (Med)",
+      "lab": "Gemini",
+      "color": "#6366f1"
+    },
+    {
+      "id": "Helium_medium",
+      "name": "Helium (Med)",
+      "lab": "Gemini",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "Haiku5_5_medium",
+      "name": "Haiku 5.5 (Med)",
+      "lab": "Anthropic",
+      "color": "#fbbf24"
+    }
+  ],
+  "benchmarks": [
+    {
+      "category": "Text Classification",
+      "cat_id": "text_classification",
+      "dataset": "ag_news",
+      "metric": "Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 95.13,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 90.24,
+          "i2": 92.29,
+          "i3": 93.5,
+          "best": 93.5
+        },
+        "Carbon_medium": {
+          "i1": 90.2,
+          "i2": 92.99,
+          "i3": 93.09,
+          "best": 93.09
+        },
+        "Sonnet5_6_medium": {
+          "i1": 90.38,
+          "i2": 92.34,
+          "i3": 91.66,
+          "best": 92.34
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 89.58,
+          "i2": 93.01,
+          "i3": 92.76,
+          "best": 93.01
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 90.09,
+          "i2": 90.74,
+          "i3": 90.64,
+          "best": 90.74
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 90.07,
+          "i2": 92.76,
+          "i3": 92.63,
+          "best": 92.76
+        },
+        "Hydrogen_medium": {
+          "i1": 92.64,
+          "i2": 92.66,
+          "i3": 93.09,
+          "best": 93.09
+        },
+        "Neon_medium": {
+          "i1": 92.5,
+          "i2": 92.84,
+          "i3": 92.83,
+          "best": 92.84
+        },
+        "Helium_medium": {
+          "i1": 90.5,
+          "i2": 93.04,
+          "i3": 92.71,
+          "best": 93.04
+        },
+        "Haiku5_5_medium": {
+          "i1": 90.04,
+          "i2": 90.4,
+          "i3": 90.64,
+          "best": 90.64
+        }
+      }
+    },
+    {
+      "category": "Text Classification",
+      "cat_id": "text_classification",
+      "dataset": "imdb",
+      "metric": "Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 96.16,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 86.46,
+          "i2": 91.81,
+          "i3": 91.82,
+          "best": 91.82
+        },
+        "Carbon_medium": {
+          "i1": 87.3,
+          "i2": 91.82,
+          "i3": 92.34,
+          "best": 92.34
+        },
+        "Sonnet5_6_medium": {
+          "i1": 86.3,
+          "i2": 91.31,
+          "i3": 92.34,
+          "best": 92.34
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 82.88,
+          "i2": 91.68,
+          "i3": 91.67,
+          "best": 91.68
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 81.36,
+          "i2": 86.82,
+          "i3": 89.36,
+          "best": 89.36
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 81.4,
+          "i2": 91.18,
+          "i3": 91.82,
+          "best": 91.82
+        },
+        "Hydrogen_medium": {
+          "i1": 90.4,
+          "i2": 91.45,
+          "i3": 91.74,
+          "best": 91.74
+        },
+        "Neon_medium": {
+          "i1": 90.21,
+          "i2": 91.7,
+          "i3": 91.6,
+          "best": 91.7
+        },
+        "Helium_medium": {
+          "i1": 87.38,
+          "i2": 90.16,
+          "i3": 91.52,
+          "best": 91.52
+        },
+        "Haiku5_5_medium": {
+          "i1": 81.03,
+          "i2": 86.48,
+          "i3": 86.29,
+          "best": 86.48
+        }
+      }
+    },
+    {
+      "category": "Text Classification",
+      "cat_id": "text_classification",
+      "dataset": "sst2",
+      "metric": "Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 95.76,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 81.88,
+          "i2": 82.68,
+          "i3": 83.6,
+          "best": 83.6
+        },
+        "Carbon_medium": {
+          "i1": 82.22,
+          "i2": 84.06,
+          "i3": 84.63,
+          "best": 84.63
+        },
+        "Sonnet5_6_medium": {
+          "i1": 82.8,
+          "i2": 80.62,
+          "i3": 79.82,
+          "best": 82.8
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 80.96,
+          "i2": 84.29,
+          "i3": 83.83,
+          "best": 84.29
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 80.62,
+          "i2": 82.11,
+          "i3": 83.26,
+          "best": 83.26
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 80.62,
+          "i2": 80.85,
+          "i3": 83.14,
+          "best": 83.14
+        },
+        "Hydrogen_medium": {
+          "i1": 82.45,
+          "i2": 82.8,
+          "i3": 82.91,
+          "best": 82.91
+        },
+        "Neon_medium": {
+          "i1": 82.45,
+          "i2": 83.83,
+          "i3": 83.83,
+          "best": 83.83
+        },
+        "Helium_medium": {
+          "i1": 82.22,
+          "i2": 81.77,
+          "i3": 83.83,
+          "best": 83.83
+        },
+        "Haiku5_5_medium": {
+          "i1": 81.31,
+          "i2": 81.77,
+          "i3": 82.68,
+          "best": 82.68
+        }
+      }
+    },
+    {
+      "category": "Sequence Labeling",
+      "cat_id": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "Entity F1",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 92.3,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 73.73,
+          "i2": 82.73,
+          "i3": 83.69,
+          "best": 83.69
+        },
+        "Carbon_medium": {
+          "i1": 67.29,
+          "i2": 84.2,
+          "i3": 85.82,
+          "best": 85.82
+        },
+        "Sonnet5_6_medium": {
+          "i1": 72.5,
+          "i2": 81.73,
+          "i3": 82.5,
+          "best": 82.5
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 54.78,
+          "i2": 75.94,
+          "i3": 83.92,
+          "best": 83.92
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 52.08,
+          "i2": 77.18,
+          "i3": 83.31,
+          "best": 83.31
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 63.97,
+          "i2": 78.26,
+          "i3": 82.17,
+          "best": 82.17
+        },
+        "Hydrogen_medium": {
+          "i1": 74.9,
+          "i2": 75.06,
+          "i3": 83.59,
+          "best": 83.59
+        },
+        "Neon_medium": {
+          "i1": 69.13,
+          "i2": 79.15,
+          "i3": 83.27,
+          "best": 83.27
+        },
+        "Helium_medium": {
+          "i1": 72.54,
+          "i2": 75.37,
+          "i3": 80.38,
+          "best": 80.38
+        },
+        "Haiku5_5_medium": {
+          "i1": 71.91,
+          "i2": 72.73,
+          "i3": 72.11,
+          "best": 72.73
+        }
+      }
+    },
+    {
+      "category": "Sequence Labeling",
+      "cat_id": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "Token Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 98.19,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 92.3,
+          "i2": 94.41,
+          "i3": 94.83,
+          "best": 94.83
+        },
+        "Carbon_medium": {
+          "i1": 90.72,
+          "i2": 94.78,
+          "i3": 95.14,
+          "best": 95.14
+        },
+        "Sonnet5_6_medium": {
+          "i1": 92.38,
+          "i2": 93.99,
+          "i3": 94.32,
+          "best": 94.32
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 89.7,
+          "i2": 91.33,
+          "i3": 95.06,
+          "best": 95.06
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 87.78,
+          "i2": 93.59,
+          "i3": 95.05,
+          "best": 95.05
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 91.04,
+          "i2": 93.33,
+          "i3": 93.51,
+          "best": 93.51
+        },
+        "Hydrogen_medium": {
+          "i1": 92.29,
+          "i2": 93.92,
+          "i3": 95.27,
+          "best": 95.27
+        },
+        "Neon_medium": {
+          "i1": 91.66,
+          "i2": 93.69,
+          "i3": 94.57,
+          "best": 94.57
+        },
+        "Helium_medium": {
+          "i1": 90.38,
+          "i2": 93.45,
+          "i3": 93.0,
+          "best": 93.45
+        },
+        "Haiku5_5_medium": {
+          "i1": 91.49,
+          "i2": 92.18,
+          "i3": 92.13,
+          "best": 92.18
+        }
+      }
+    },
+    {
+      "category": "Sequence Labeling",
+      "cat_id": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "Entity F1",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 56.7,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 11.28,
+          "i2": 21.31,
+          "i3": 24.5,
+          "best": 24.5
+        },
+        "Carbon_medium": {
+          "i1": 6.44,
+          "i2": 18.72,
+          "i3": 21.8,
+          "best": 21.8
+        },
+        "Sonnet5_6_medium": {
+          "i1": 11.76,
+          "i2": 7.64,
+          "i3": 10.35,
+          "best": 11.76
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 10.64,
+          "i2": 16.98,
+          "i3": 21.69,
+          "best": 21.69
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 10.59,
+          "i2": 5.81,
+          "i3": 24.9,
+          "best": 24.9
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 10.43,
+          "i2": 0.91,
+          "i3": 19.74,
+          "best": 19.74
+        },
+        "Hydrogen_medium": {
+          "i1": 9.11,
+          "i2": 6.19,
+          "i3": 13.61,
+          "best": 13.61
+        },
+        "Neon_medium": {
+          "i1": 11.46,
+          "i2": 0.37,
+          "i3": 3.7,
+          "best": 11.46
+        },
+        "Helium_medium": {
+          "i1": 2.42,
+          "i2": 4.0,
+          "i3": 5.93,
+          "best": 5.93
+        },
+        "Haiku5_5_medium": {
+          "i1": 7.38,
+          "i2": 8.15,
+          "i3": 8.55,
+          "best": 8.55
+        }
+      }
+    },
+    {
+      "category": "Sentence Pair",
+      "cat_id": "sentence_pair",
+      "dataset": "snli",
+      "metric": "Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 92.57,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 70.55,
+          "i2": 79.71,
+          "i3": 79.53,
+          "best": 79.71
+        },
+        "Carbon_medium": {
+          "i1": 50.9,
+          "i2": 79.84,
+          "i3": 80.32,
+          "best": 80.32
+        },
+        "Sonnet5_6_medium": {
+          "i1": 69.66,
+          "i2": 77.43,
+          "i3": 78.48,
+          "best": 78.48
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 51.8,
+          "i2": 74.2,
+          "i3": 76.4,
+          "best": 76.4
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 62.96,
+          "i2": 67.98,
+          "i3": 72.82,
+          "best": 72.82
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 69.97,
+          "i2": 78.49,
+          "i3": 79.41,
+          "best": 79.41
+        },
+        "Hydrogen_medium": {
+          "i1": 74.19,
+          "i2": 70.05,
+          "i3": 74.33,
+          "best": 74.33
+        },
+        "Neon_medium": {
+          "i1": 71.7,
+          "i2": 76.14,
+          "i3": 79.33,
+          "best": 79.33
+        },
+        "Helium_medium": {
+          "i1": 50.06,
+          "i2": 73.27,
+          "i3": 64.47,
+          "best": 73.27
+        },
+        "Haiku5_5_medium": {
+          "i1": 70.73,
+          "i2": 70.29,
+          "i3": 70.31,
+          "best": 70.73
+        }
+      }
+    },
+    {
+      "category": "Sentence Pair",
+      "cat_id": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "Acc",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 88.12,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 73.62,
+          "i2": 76.81,
+          "i3": 76.64,
+          "best": 76.81
+        },
+        "Carbon_medium": {
+          "i1": 74.61,
+          "i2": 76.99,
+          "i3": 76.12,
+          "best": 76.99
+        },
+        "Sonnet5_6_medium": {
+          "i1": 73.91,
+          "i2": 58.2,
+          "i3": 75.36,
+          "best": 75.36
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 73.86,
+          "i2": 76.81,
+          "i3": 78.09,
+          "best": 78.09
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 72.46,
+          "i2": 75.65,
+          "i3": 58.03,
+          "best": 75.65
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 74.26,
+          "i2": 76.12,
+          "i3": 74.49,
+          "best": 76.12
+        },
+        "Hydrogen_medium": {
+          "i1": 75.19,
+          "i2": 75.65,
+          "i3": 75.54,
+          "best": 75.65
+        },
+        "Neon_medium": {
+          "i1": 73.56,
+          "i2": 76.93,
+          "i3": 76.0,
+          "best": 76.93
+        },
+        "Helium_medium": {
+          "i1": 72.41,
+          "i2": 75.36,
+          "i3": 75.07,
+          "best": 75.36
+        },
+        "Haiku5_5_medium": {
+          "i1": 72.87,
+          "i2": 74.67,
+          "i3": 74.78,
+          "best": 74.78
+        }
+      }
+    },
+    {
+      "category": "Sentence Pair",
+      "cat_id": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "Avg Corr",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 91.33,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 74.47,
+          "i2": 82.07,
+          "i3": 83.39,
+          "best": 83.39
+        },
+        "Carbon_medium": {
+          "i1": 71.58,
+          "i2": 81.03,
+          "i3": 81.2,
+          "best": 81.2
+        },
+        "Sonnet5_6_medium": {
+          "i1": 67.16,
+          "i2": 80.37,
+          "i3": 81.98,
+          "best": 81.98
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 70.96,
+          "i2": 80.01,
+          "i3": 82.16,
+          "best": 82.16
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 65.68,
+          "i2": 76.83,
+          "i3": 73.51,
+          "best": 76.83
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 69.17,
+          "i2": 79.06,
+          "i3": 79.23,
+          "best": 79.23
+        },
+        "Hydrogen_medium": {
+          "i1": 75.8,
+          "i2": 80.55,
+          "i3": 80.84,
+          "best": 80.84
+        },
+        "Neon_medium": {
+          "i1": 69.62,
+          "i2": 78.44,
+          "i3": 78.31,
+          "best": 78.44
+        },
+        "Helium_medium": {
+          "i1": 72.03,
+          "i2": 76.71,
+          "i3": 79.54,
+          "best": 79.54
+        },
+        "Haiku5_5_medium": {
+          "i1": 71.31,
+          "i2": 71.0,
+          "i3": 70.88,
+          "best": 71.31
+        }
+      }
+    },
+    {
+      "category": "Extractive QA",
+      "cat_id": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "F1",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 93.65,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 35.68,
+          "i2": 53.63,
+          "i3": 56.16,
+          "best": 56.16
+        },
+        "Carbon_medium": {
+          "i1": 23.98,
+          "i2": 39.03,
+          "i3": 44.49,
+          "best": 44.49
+        },
+        "Sonnet5_6_medium": {
+          "i1": 25.53,
+          "i2": 30.2,
+          "i3": 51.06,
+          "best": 51.06
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 18.75,
+          "i2": 37.89,
+          "i3": 45.62,
+          "best": 45.62
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 19.06,
+          "i2": 35.4,
+          "i3": 41.81,
+          "best": 41.81
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 20.44,
+          "i2": 36.83,
+          "i3": 36.44,
+          "best": 36.83
+        },
+        "Hydrogen_medium": {
+          "i1": 26.88,
+          "i2": 30.12,
+          "i3": 31.4,
+          "best": 31.4
+        },
+        "Neon_medium": {
+          "i1": 20.44,
+          "i2": 36.59,
+          "i3": 38.02,
+          "best": 38.02
+        },
+        "Helium_medium": {
+          "i1": 9.77,
+          "i2": 25.1,
+          "i3": 28.81,
+          "best": 28.81
+        },
+        "Haiku5_5_medium": {
+          "i1": 11.95,
+          "i2": 20.45,
+          "i3": 22.99,
+          "best": 22.99
+        }
+      }
+    },
+    {
+      "category": "Extractive QA",
+      "cat_id": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "F1",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 87.99,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 50.45,
+          "i2": 50.63,
+          "i3": 53.48,
+          "best": 53.48
+        },
+        "Carbon_medium": {
+          "i1": 48.78,
+          "i2": 48.31,
+          "i3": 52.4,
+          "best": 52.4
+        },
+        "Sonnet5_6_medium": {
+          "i1": 50.12,
+          "i2": 49.62,
+          "i3": 49.42,
+          "best": 50.12
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 11.1,
+          "i2": 48.99,
+          "i3": 51.65,
+          "best": 51.65
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 10.18,
+          "i2": 45.56,
+          "i3": 46.3,
+          "best": 46.3
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 48.27,
+          "i2": 46.4,
+          "i3": 50.1,
+          "best": 50.1
+        },
+        "Hydrogen_medium": {
+          "i1": 15.73,
+          "i2": 48.2,
+          "i3": 48.8,
+          "best": 48.8
+        },
+        "Neon_medium": {
+          "i1": 23.75,
+          "i2": 20.32,
+          "i3": 21.22,
+          "best": 23.75
+        },
+        "Helium_medium": {
+          "i1": 42.26,
+          "i2": 24.42,
+          "i3": 49.21,
+          "best": 49.21
+        },
+        "Haiku5_5_medium": {
+          "i1": 6.45,
+          "i2": 10.17,
+          "i3": 37.1,
+          "best": 37.1
+        }
+      }
+    },
+    {
+      "category": "Extractive QA",
+      "cat_id": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "F1",
+      "nn_model": "deberta-v3-base",
+      "nn_score": 58.6,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 8.48,
+          "i2": 14.61,
+          "i3": 15.08,
+          "best": 15.08
+        },
+        "Carbon_medium": {
+          "i1": 8.1,
+          "i2": 11.86,
+          "i3": 10.1,
+          "best": 11.86
+        },
+        "Sonnet5_6_medium": {
+          "i1": 6.8,
+          "i2": 7.07,
+          "i3": 11.98,
+          "best": 11.98
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 4.24,
+          "i2": 10.84,
+          "i3": 11.78,
+          "best": 11.78
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 10.08,
+          "i2": 8.66,
+          "i3": 11.91,
+          "best": 11.91
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 3.85,
+          "i2": 9.75,
+          "i3": 9.97,
+          "best": 9.97
+        },
+        "Hydrogen_medium": {
+          "i1": 6.8,
+          "i2": 10.96,
+          "i3": 11.28,
+          "best": 11.28
+        },
+        "Neon_medium": {
+          "i1": 7.83,
+          "i2": 9.18,
+          "i3": 9.62,
+          "best": 9.62
+        },
+        "Helium_medium": {
+          "i1": 3.79,
+          "i2": 7.98,
+          "i3": 7.99,
+          "best": 7.99
+        },
+        "Haiku5_5_medium": {
+          "i1": 4.14,
+          "i2": 9.88,
+          "i3": 10.58,
+          "best": 10.58
+        }
+      }
+    },
+    {
+      "category": "Machine Translation",
+      "cat_id": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "BLEU",
+      "nn_model": "opus-mt-en-de",
+      "nn_score": 44.38,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 20.42,
+          "i2": 35.56,
+          "i3": 35.8,
+          "best": 35.8
+        },
+        "Carbon_medium": {
+          "i1": 31.13,
+          "i2": 33.93,
+          "i3": 33.94,
+          "best": 33.94
+        },
+        "Sonnet5_6_medium": {
+          "i1": 5.66,
+          "i2": 33.22,
+          "i3": 34.08,
+          "best": 34.08
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 9.09,
+          "i2": 26.47,
+          "i3": 29.98,
+          "best": 29.98
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 7.93,
+          "i2": 17.22,
+          "i3": 30.46,
+          "best": 30.46
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 9.43,
+          "i2": 26.16,
+          "i3": 27.56,
+          "best": 27.56
+        },
+        "Hydrogen_medium": {
+          "i1": 19.15,
+          "i2": 27.18,
+          "i3": 26.93,
+          "best": 27.18
+        },
+        "Neon_medium": {
+          "i1": 1.62,
+          "i2": 6.08,
+          "i3": 29.82,
+          "best": 29.82
+        },
+        "Helium_medium": {
+          "i1": 1.72,
+          "i2": 28.16,
+          "i3": 30.85,
+          "best": 30.85
+        },
+        "Haiku5_5_medium": {
+          "i1": 14.94,
+          "i2": 17.4,
+          "i3": 20.11,
+          "best": 20.11
+        }
+      }
+    },
+    {
+      "category": "Machine Translation",
+      "cat_id": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "BLEU",
+      "nn_model": "opus-mt-en-de",
+      "nn_score": 34.09,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 8.32,
+          "i2": 20.48,
+          "i3": 20.62,
+          "best": 20.62
+        },
+        "Carbon_medium": {
+          "i1": 16.01,
+          "i2": 16.84,
+          "i3": 18.28,
+          "best": 18.28
+        },
+        "Sonnet5_6_medium": {
+          "i1": 1.86,
+          "i2": 15.22,
+          "i3": 19.44,
+          "best": 19.44
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 7.7,
+          "i2": 15.07,
+          "i3": 13.5,
+          "best": 15.07
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 1.19,
+          "i2": 8.99,
+          "i3": 13.82,
+          "best": 13.82
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 7.6,
+          "i2": 10.07,
+          "i3": 11.15,
+          "best": 11.15
+        },
+        "Hydrogen_medium": {
+          "i1": 9.04,
+          "i2": 12.53,
+          "i3": 13.82,
+          "best": 13.82
+        },
+        "Neon_medium": {
+          "i1": 4.26,
+          "i2": 7.94,
+          "i3": 14.6,
+          "best": 14.6
+        },
+        "Helium_medium": {
+          "i1": 4.8,
+          "i2": 9.7,
+          "i3": 14.37,
+          "best": 14.37
+        },
+        "Haiku5_5_medium": {
+          "i1": 8.6,
+          "i2": 9.51,
+          "i3": 10.07,
+          "best": 10.07
+        }
+      }
+    },
+    {
+      "category": "Machine Translation",
+      "cat_id": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "BLEU",
+      "nn_model": "opus-mt-en-fr",
+      "nn_score": 28.66,
+      "scores": {
+        "Opus5_6_medium": {
+          "i1": 9.19,
+          "i2": 22.42,
+          "i3": 23.05,
+          "best": 23.05
+        },
+        "Carbon_medium": {
+          "i1": 17.34,
+          "i2": 19.06,
+          "i3": 20.9,
+          "best": 20.9
+        },
+        "Sonnet5_6_medium": {
+          "i1": 1.26,
+          "i2": 18.8,
+          "i3": 22.44,
+          "best": 22.44
+        },
+        "gpt_63_astra_extra_high": {
+          "i1": 7.73,
+          "i2": 16.23,
+          "i3": 15.7,
+          "best": 16.23
+        },
+        "gpt_62_astra_extra_high": {
+          "i1": 2.02,
+          "i2": 11.63,
+          "i3": 16.49,
+          "best": 16.49
+        },
+        "gpt_61_sol_extra_high": {
+          "i1": 8.86,
+          "i2": 13.73,
+          "i3": 14.86,
+          "best": 14.86
+        },
+        "Hydrogen_medium": {
+          "i1": 9.43,
+          "i2": 14.19,
+          "i3": 15.22,
+          "best": 15.22
+        },
+        "Neon_medium": {
+          "i1": 7.63,
+          "i2": 13.29,
+          "i3": 15.5,
+          "best": 15.5
+        },
+        "Helium_medium": {
+          "i1": 8.38,
+          "i2": 9.93,
+          "i3": 14.21,
+          "best": 14.21
+        },
+        "Haiku5_5_medium": {
+          "i1": 8.04,
+          "i2": 9.74,
+          "i3": 10.99,
+          "best": 10.99
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "NBSVM-Ridge: NB Log-Count-Ratio Weighted Word (1,3) + Char-WB (3,5) + Negation-Scope TF-IDF + Closed-Form Ridge",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.816
+  },
+  "elapsed_sec": 294.766
+}

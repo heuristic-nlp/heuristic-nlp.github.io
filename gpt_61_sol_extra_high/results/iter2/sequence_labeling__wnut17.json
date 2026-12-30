@@ -1,0 +1,102 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Contextual lexical/morphology ridge tag scores with constrained BIO Viterbi decoding",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 92.60066683765068,
+    "entity_f1": 0.9140767824497258
+  },
+  "elapsed_sec": 20.644,
+  "internal_validation": {
+    "grid": [
+      {
+        "score": 15.079365079365079,
+        "transition": 0.0,
+        "entity_bias": -0.02
+      },
+      {
+        "score": 16.535433070866144,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 16.535433070866144,
+        "transition": 0.0,
+        "entity_bias": 0.02
+      },
+      {
+        "score": 17.96875,
+        "transition": 0.0,
+        "entity_bias": 0.05
+      },
+      {
+        "score": 12.903225806451612,
+        "transition": 0.02,
+        "entity_bias": -0.02
+      },
+      {
+        "score": 13.654618473895585,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 13.600000000000001,
+        "transition": 0.02,
+        "entity_bias": 0.02
+      },
+      {
+        "score": 13.600000000000001,
+        "transition": 0.02,
+        "entity_bias": 0.05
+      },
+      {
+        "score": 5.084745762711864,
+        "transition": 0.06,
+        "entity_bias": -0.02
+      },
+      {
+        "score": 5.9071729957805905,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 6.722689075630252,
+        "transition": 0.06,
+        "entity_bias": 0.02
+      },
+      {
+        "score": 6.722689075630252,
+        "transition": 0.06,
+        "entity_bias": 0.05
+      },
+      {
+        "score": 0.8695652173913043,
+        "transition": 0.12,
+        "entity_bias": -0.02
+      },
+      {
+        "score": 0.8695652173913043,
+        "transition": 0.12,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 0.8695652173913043,
+        "transition": 0.12,
+        "entity_bias": 0.02
+      },
+      {
+        "score": 0.8695652173913043,
+        "transition": 0.12,
+        "entity_bias": 0.05
+      }
+    ],
+    "chosen_transition": 0.0,
+    "chosen_entity_bias": 0.05,
+    "num_dev": 407,
+    "seed": 42
+  }
+}

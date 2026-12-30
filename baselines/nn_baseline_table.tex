@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{table}[t]
+\centering
+\caption{Non-LLM Neural Network Baseline Results across 15 Classic NLP Benchmarks (5 Task Categories $\times$ 3 Datasets). All models are evaluated on identical splits to serve as reference targets for Heuristic Learning.}
+\label{tab:nlp_nn_baselines}
+\vspace{6pt}
+\renewcommand{\arraystretch}{1.18}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllllr@{}}
+\toprule
+\textbf{Task Category} & \textbf{Dataset} & \textbf{Model (Params)} & \textbf{Eval Split (\#Ex.)} & \textbf{Metric} & \textbf{Score} \\
+\midrule
+Text Classification
+  & \texttt{ag\_news} & DeBERTa-v3-base (184M) & test (7,600) & Accuracy & 95.13 \\
+  & \texttt{imdb} & DeBERTa-v3-base (184M) & test (25,000) & Accuracy & 96.16 \\
+  & \texttt{sst2} & DeBERTa-v3-base (184M) & val (872) & Accuracy & 95.76 \\
+\midrule
+Sequence Labeling
+  & \texttt{conll2003} & DeBERTa-v3-base (184M) & test (3,453) & Entity F1 / Tok Acc & 92.30 / 98.44 \\
+  & \texttt{ud\_ewt\_pos} & DeBERTa-v3-base (184M) & test (2,077) & Token Accuracy & 98.19 \\
+  & \texttt{wnut17} & DeBERTa-v3-base (184M) & test (1,287) & Entity F1 / Tok Acc & 56.70 / 95.45 \\
+\midrule
+Sentence Pair
+  & \texttt{snli} & DeBERTa-v3-base (184M) & test (9,824) & Accuracy & 92.57 \\
+(Inference \& Sim.)
+  & \texttt{mrpc} & DeBERTa-v3-base (184M) & test (1,725) & Acc / F1 & 88.12 / 91.25 \\
+  & \texttt{stsb} & DeBERTa-v3-base (184M) & val (1,500) & Pearson / Spearman & 91.30 / 91.35 \\
+\midrule
+Extractive QA
+  & \texttt{squad\_v1} & DeBERTa-v3-base (184M) & val (10,570) & EM / F1 & 87.89 / 93.65 \\
+  & \texttt{squad\_v2} & DeBERTa-v3-base (184M) & val (11,873) & EM / F1 & 85.03 / 87.99 \\
+  & \texttt{adversarial\_qa} & DeBERTa-v3-base (184M) & val (3,000) & EM / F1 & 45.33 / 58.61 \\
+\midrule
+Machine Translation
+  & \texttt{multi30k\_en\_de} & Opus-MT-en-de (74M) & test (1,000) & BLEU / chrF & 44.38 / 69.58 \\
+  & \texttt{iwslt2017\_en\_de} & Opus-MT-en-de (74M) & test (8,079) & BLEU / chrF & 34.09 / 60.43 \\
+  & \texttt{opus\_books\_en\_fr} & Opus-MT-en-fr (75M) & test$^*$ (6,355) & BLEU / chrF & 28.66 / 53.83 \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{4pt}
+\begin{flushleft}
+\footnotesize
+$^*$ \texttt{opus\_books\_en\_fr} uses a deterministic 90\%/5\%/5\% train/val/test split (\texttt{seed=42}). All accuracy, F1, EM, Pearson, and Spearman scores are scaled by $100$; BLEU and chrF are reported via \texttt{sacrebleu}.
+\end{flushleft}
+\end{table}
+
+\end{document}

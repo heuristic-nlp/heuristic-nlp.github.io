@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Degree-2 expanded TF-IDF/lexical features, closed-form ridge (lambda=1.0) selected on 10% internal dev (dev avg_corr=0.5579)",
+  "eval_split": "validation",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "avg_corr": 0.56298,
+    "pearson": 0.55693,
+    "spearman": 0.56902
+  },
+  "elapsed_sec": 0.1
+}

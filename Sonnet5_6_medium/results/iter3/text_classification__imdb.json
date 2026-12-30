@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "word 1-3 + char 2-6 + negation-scope TF-IDF, NB-scaled ridge blended with NB; train-dev tuned alpha=1.0 power=0.5 charw=0.5 nb=0.1",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 92.336
+  },
+  "elapsed_sec": 1050.3
+}

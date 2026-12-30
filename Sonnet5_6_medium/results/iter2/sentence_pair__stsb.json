@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Similarity/alignment features + RBF kernel ridge; 5-fold train CV gamma=0.01 lambda=0.1",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 80.37485,
+    "pearson": 80.05794,
+    "spearman": 80.69176
+  },
+  "elapsed_sec": 92.2
+}

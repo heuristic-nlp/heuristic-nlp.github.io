@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Hypothesis unigram Bayes for inference; least squares on directional word overlap for similarity",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 72.46376811594203,
+    "f1": 80.8080808080808
+  },
+  "elapsed_sec": 0.38
+}

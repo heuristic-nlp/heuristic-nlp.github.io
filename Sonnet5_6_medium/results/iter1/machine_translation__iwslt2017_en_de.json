@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "IBM Model 1 (EM) dictionary, monotone word-by-word translation",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 1.85586,
+    "chrf": 26.85007
+  },
+  "elapsed_sec": 68.0
+}

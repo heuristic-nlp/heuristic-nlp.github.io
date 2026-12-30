@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Two-stage stacked ridge: train-only PPMI-SVD word classes, jackknifed gazetteer/tag-dictionary features, stage-2 neighbor predictions; Viterbi tuned on train-dev",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 10.34762,
+    "token_accuracy": 92.78875
+  },
+  "elapsed_sec": 450.6
+}

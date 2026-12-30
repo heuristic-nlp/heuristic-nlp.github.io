@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "TF-IDF Cosine + Lexical Overlap/Edit-Distance Features + Closed-Form Ridge Classifier",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 50.89577
+  },
+  "elapsed_sec": 271.981
+}

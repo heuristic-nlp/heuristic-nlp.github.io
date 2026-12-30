@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "Span enumeration + count-based answer-type/overlap features + random-forest F1 regression",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "f1": 50.63075,
+    "em": 50.18108
+  },
+  "elapsed_sec": 318.1
+}

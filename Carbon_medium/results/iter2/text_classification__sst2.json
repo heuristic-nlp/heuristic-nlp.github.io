@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "NBSVM-Ridge: NB Log-Count-Ratio Weighted Word (1,3) + Char-WB (3,5) + Negation-Scope TF-IDF + Closed-Form Ridge",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 84.05963
+  },
+  "elapsed_sec": 38.962
+}

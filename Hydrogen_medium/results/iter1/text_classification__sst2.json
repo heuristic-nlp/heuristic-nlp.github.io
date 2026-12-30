@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word (1,2)-gram sublinear TF-IDF + RidgeClassifier(lsqr)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 82.45413
+  },
+  "elapsed_sec": 18.18
+}

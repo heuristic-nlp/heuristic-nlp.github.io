@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Trigram HMM with interpolated (0.1/0.3/0.6) transitions, shape-suffix emission backoff, second-order Viterbi",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 0.92181
+  },
+  "elapsed_sec": 1.6
+}

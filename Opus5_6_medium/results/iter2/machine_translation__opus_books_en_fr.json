@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Phrase-based SMT: HMM EM alignment, KN 4-gram LM, beam stack decoder, MERT on internal split",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 22.42282,
+    "chrf": 49.96517
+  },
+  "elapsed_sec": 293.9
+}

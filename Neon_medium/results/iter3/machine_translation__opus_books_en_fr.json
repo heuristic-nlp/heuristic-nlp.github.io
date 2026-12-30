@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Bidir IBM2 + 4-Feat PhraseTable(1-5g) + Truecaser + Local-Swap Beam Decoder",
+  "eval_split": "test_5pct_seed42",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 15.501,
+    "chrf": 46.754
+  },
+  "elapsed_sec": 506.86,
+  "notes": "dev_cfg=(0.35, 0.4, 1.2), dev_bleu=14.76"
+}

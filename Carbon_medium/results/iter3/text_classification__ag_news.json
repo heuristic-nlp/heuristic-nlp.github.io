@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Multi-View NBSVM-Ridge (Word 1-3 + Skip-Bigram + Negation + Char 3-6 + Lead/Tail Discourse) + Class Dirichlet Word/Char LM + Closed-Form Meta-Ridge",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 93.09211
+  },
+  "elapsed_sec": 807.583
+}

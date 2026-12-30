@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Trigram HMM, transition lambdas=(0.2, 0.3, 0.5), rare-word threshold=3, selected on 10% internal train dev (entity_f1=0.1111)",
+  "eval_split": "test",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "token_accuracy": 0.84544,
+    "entity_f1": 0.04015
+  },
+  "elapsed_sec": 0.4
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "First-Order HMM + Viterbi Decoding with Orthographic Suffix/Shape Smoothing",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 90.72288
+  },
+  "elapsed_sec": 5.107
+}

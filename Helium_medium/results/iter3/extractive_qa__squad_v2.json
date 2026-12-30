@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "BM25 top-3 + rich span gen(32f) + Ridge(lsqr)+ExtraTrees reranker + quantile-tuned null RF/Ridge(th=-0.047)",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "f1": 49.20594,
+    "em": 48.52186
+  },
+  "elapsed_sec": 2934.277
+}

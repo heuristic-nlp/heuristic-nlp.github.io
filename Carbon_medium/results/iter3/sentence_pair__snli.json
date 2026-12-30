@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "OOF Lexical NLI Log-Odds Tables + Truncated-SVD Token Alignment + 2M Cross-Pair Closed-Form Ridge + ExtraTrees Ensemble",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 80.3237
+  },
+  "elapsed_sec": 1638.688
+}

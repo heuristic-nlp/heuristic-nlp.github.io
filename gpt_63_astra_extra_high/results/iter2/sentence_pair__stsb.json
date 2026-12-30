@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "IDF alignment, substring and order similarities with extra trees",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 80.06829191479835,
+    "spearman": 79.95501756225588,
+    "avg_corr": 80.01165473852711
+  },
+  "elapsed_sec": 14.619
+}

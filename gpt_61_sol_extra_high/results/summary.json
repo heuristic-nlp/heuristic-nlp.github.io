@@ -1,0 +1,4333 @@
+{
+  "model_directory": "gpt_61_sol_extra_high",
+  "completed_runs": 45,
+  "score_scale": "0-100",
+  "macro_definition": "Unweighted mean of the 15 designated primary metrics; Best HL is the per-dataset maximum across three iterations.",
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "primary_metric": "accuracy",
+      "iter1": 90.0657894736842,
+      "iter2": 92.76315789473685,
+      "iter3": 92.63157894736842,
+      "best_hl": 92.76315789473685
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "primary_metric": "accuracy",
+      "iter1": 81.39999999999999,
+      "iter2": 91.176,
+      "iter3": 91.824,
+      "best_hl": 91.824
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "primary_metric": "accuracy",
+      "iter1": 80.61926605504587,
+      "iter2": 80.84862385321101,
+      "iter3": 83.14220183486239,
+      "best_hl": 83.14220183486239
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "primary_metric": "entity_f1",
+      "iter1": 63.96769308430087,
+      "iter2": 78.26323916795349,
+      "iter3": 82.17040825171188,
+      "best_hl": 82.17040825171188
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "primary_metric": "token_accuracy",
+      "iter1": 91.03769825456286,
+      "iter2": 93.3250976329003,
+      "iter3": 93.50840838447438,
+      "best_hl": 93.50840838447438
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "primary_metric": "entity_f1",
+      "iter1": 10.42584434654919,
+      "iter2": 0.9140767824497258,
+      "iter3": 19.743446737311768,
+      "best_hl": 19.743446737311768
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "primary_metric": "accuracy",
+      "iter1": 69.9714983713355,
+      "iter2": 78.49144951140065,
+      "iter3": 79.40757328990227,
+      "best_hl": 79.40757328990227
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "primary_metric": "accuracy",
+      "iter1": 74.26086956521739,
+      "iter2": 76.1159420289855,
+      "iter3": 74.4927536231884,
+      "best_hl": 76.1159420289855
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "primary_metric": "avg_corr",
+      "iter1": 69.16647388644095,
+      "iter2": 79.0579677339181,
+      "iter3": 79.23143548578062,
+      "best_hl": 79.23143548578062
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "primary_metric": "f1",
+      "iter1": 20.436463451007196,
+      "iter2": 36.83363012292137,
+      "iter3": 36.44023771382864,
+      "best_hl": 36.83363012292137
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "primary_metric": "f1",
+      "iter1": 48.27175595938867,
+      "iter2": 46.39829266717902,
+      "iter3": 50.09685841825991,
+      "best_hl": 50.09685841825991
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "primary_metric": "f1",
+      "iter1": 3.8547320132503144,
+      "iter2": 9.753300515353205,
+      "iter3": 9.968824415251348,
+      "best_hl": 9.968824415251348
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "primary_metric": "bleu",
+      "iter1": 9.430174885068057,
+      "iter2": 26.163974303870578,
+      "iter3": 27.56084268034711,
+      "best_hl": 27.56084268034711
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "primary_metric": "bleu",
+      "iter1": 7.59754315342087,
+      "iter2": 10.068799347292622,
+      "iter3": 11.147107302821622,
+      "best_hl": 11.147107302821622
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "primary_metric": "bleu",
+      "iter1": 8.85708424985431,
+      "iter2": 13.726388567273128,
+      "iter3": 14.86314586884883,
+      "best_hl": 14.86314586884883
+    }
+  ],
+  "macro_average": {
+    "iter1": 48.62419244994175,
+    "iter2": 54.259996008629706,
+    "iter3": 56.41525486359717,
+    "best_hl": 56.55846551441439
+  },
+  "all_results": [
+    {
+      "iteration": 1,
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "method": "Training-only unigram multinomial Naive Bayes",
+      "eval_split": "test",
+      "num_train": 120000,
+      "num_eval": 7600,
+      "metrics": {
+        "accuracy": 90.0657894736842
+      },
+      "elapsed_sec": 3.706,
+      "parameters": {
+        "alpha": 1.0,
+        "max_features": 180000,
+        "min_df": 2
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "method": "Binary word/bigram class-count-ratio weighted ridge, solved by LSQR linear algebra",
+      "eval_split": "test",
+      "num_train": 120000,
+      "num_eval": 7600,
+      "metrics": {
+        "accuracy": 92.76315789473685
+      },
+      "elapsed_sec": 66.848,
+      "internal_validation": {
+        "alpha_grid": [
+          0.25,
+          1.0,
+          4.0
+        ],
+        "accuracy": [
+          0.9253888888888889,
+          0.9260555555555555,
+          0.9253888888888889
+        ],
+        "chosen_alpha": 1.0,
+        "num_dev": 18000,
+        "seed": 42
+      },
+      "solver_diagnostics": [
+        {
+          "stop": 2,
+          "iterations": 45,
+          "residual": 99.81250187762151
+        },
+        {
+          "stop": 2,
+          "iterations": 53,
+          "residual": 71.79212977645534
+        },
+        {
+          "stop": 2,
+          "iterations": 43,
+          "residual": 110.80807729327654
+        },
+        {
+          "stop": 2,
+          "iterations": 45,
+          "residual": 104.182150133701
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+      "eval_split": "test",
+      "num_train": 120000,
+      "num_eval": 7600,
+      "metrics": {
+        "accuracy": 92.63157894736842
+      },
+      "elapsed_sec": 276.698,
+      "fitted_examples": 120000,
+      "internal_validation": {
+        "word_grid": [
+          {
+            "accuracy": 92.51666666666667,
+            "min_words": 0,
+            "alpha": 0.25
+          },
+          {
+            "accuracy": 92.66111111111111,
+            "min_words": 0,
+            "alpha": 2.0
+          }
+        ],
+        "chosen_word": {
+          "min_words": 0,
+          "alpha": 2.0
+        },
+        "char_alpha_grid": [
+          1.0,
+          8.0
+        ],
+        "char_accuracy": [
+          0.9271666666666667,
+          0.9189444444444445
+        ],
+        "chosen_char_alpha": 1.0,
+        "char_weight_grid": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "ensemble_accuracy": [
+          0.9266111111111112,
+          0.9292777777777778,
+          0.9307222222222222,
+          0.9311111111111111,
+          0.9303333333333333,
+          0.9271666666666667
+        ],
+        "chosen_char_weight": 0.6,
+        "num_internal_train": 102000,
+        "num_dev": 18000,
+        "holdout": "random training rows",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "text_classification",
+      "dataset": "imdb",
+      "method": "Training-only unigram multinomial Naive Bayes",
+      "eval_split": "test",
+      "num_train": 25000,
+      "num_eval": 25000,
+      "metrics": {
+        "accuracy": 81.39999999999999
+      },
+      "elapsed_sec": 6.72,
+      "parameters": {
+        "alpha": 1.0,
+        "max_features": 180000,
+        "min_df": 2
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "text_classification",
+      "dataset": "imdb",
+      "method": "Binary word/bigram class-count-ratio weighted ridge, solved by LSQR linear algebra",
+      "eval_split": "test",
+      "num_train": 25000,
+      "num_eval": 25000,
+      "metrics": {
+        "accuracy": 91.176
+      },
+      "elapsed_sec": 39.85,
+      "internal_validation": {
+        "alpha_grid": [
+          0.25,
+          1.0,
+          4.0
+        ],
+        "accuracy": [
+          0.9122666666666667,
+          0.9184,
+          0.9106666666666666
+        ],
+        "chosen_alpha": 1.0,
+        "num_dev": 3750,
+        "seed": 42
+      },
+      "solver_diagnostics": [
+        {
+          "stop": 2,
+          "iterations": 22,
+          "residual": 47.59119816552724
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "category": "text_classification",
+      "dataset": "imdb",
+      "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+      "eval_split": "test",
+      "num_train": 25000,
+      "num_eval": 25000,
+      "metrics": {
+        "accuracy": 91.824
+      },
+      "elapsed_sec": 210.369,
+      "fitted_examples": 25000,
+      "internal_validation": {
+        "word_grid": [
+          {
+            "accuracy": 91.97333333333333,
+            "min_words": 0,
+            "alpha": 0.25
+          },
+          {
+            "accuracy": 92.0,
+            "min_words": 0,
+            "alpha": 2.0
+          }
+        ],
+        "chosen_word": {
+          "min_words": 0,
+          "alpha": 2.0
+        },
+        "char_alpha_grid": [
+          1.0,
+          8.0
+        ],
+        "char_accuracy": [
+          0.9045333333333333,
+          0.8965333333333333
+        ],
+        "chosen_char_alpha": 1.0,
+        "char_weight_grid": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "ensemble_accuracy": [
+          0.92,
+          0.9248,
+          0.9232,
+          0.9189333333333334,
+          0.9122666666666667,
+          0.9045333333333333
+        ],
+        "chosen_char_weight": 0.2,
+        "num_internal_train": 21250,
+        "num_dev": 3750,
+        "holdout": "random training rows",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "text_classification",
+      "dataset": "sst2",
+      "method": "Training-only unigram multinomial Naive Bayes",
+      "eval_split": "validation",
+      "num_train": 67349,
+      "num_eval": 872,
+      "metrics": {
+        "accuracy": 80.61926605504587
+      },
+      "elapsed_sec": 0.716,
+      "parameters": {
+        "alpha": 1.0,
+        "max_features": 180000,
+        "min_df": 2
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "text_classification",
+      "dataset": "sst2",
+      "method": "Binary word/bigram class-count-ratio weighted ridge, solved by LSQR linear algebra",
+      "eval_split": "validation",
+      "num_train": 67349,
+      "num_eval": 872,
+      "metrics": {
+        "accuracy": 80.84862385321101
+      },
+      "elapsed_sec": 3.216,
+      "internal_validation": {
+        "alpha_grid": [
+          0.25,
+          1.0,
+          4.0
+        ],
+        "accuracy": [
+          0.9289249653533954,
+          0.9276380914670362,
+          0.9193229063551772
+        ],
+        "chosen_alpha": 0.25,
+        "num_dev": 10102,
+        "seed": 42
+      },
+      "solver_diagnostics": [
+        {
+          "stop": 2,
+          "iterations": 41,
+          "residual": 68.08732689442004
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "category": "text_classification",
+      "dataset": "sst2",
+      "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+      "eval_split": "validation",
+      "num_train": 67349,
+      "num_eval": 872,
+      "metrics": {
+        "accuracy": 83.14220183486239
+      },
+      "elapsed_sec": 19.119,
+      "fitted_examples": 50296,
+      "internal_validation": {
+        "word_grid": [
+          {
+            "accuracy": 90.33333333333333,
+            "min_words": 0,
+            "alpha": 0.25
+          },
+          {
+            "accuracy": 89.58333333333334,
+            "min_words": 0,
+            "alpha": 2.0
+          },
+          {
+            "accuracy": 86.91666666666666,
+            "min_words": 0,
+            "alpha": 16.0
+          },
+          {
+            "accuracy": 90.66666666666666,
+            "min_words": 4,
+            "alpha": 0.25
+          },
+          {
+            "accuracy": 89.5,
+            "min_words": 4,
+            "alpha": 2.0
+          },
+          {
+            "accuracy": 87.0,
+            "min_words": 4,
+            "alpha": 16.0
+          },
+          {
+            "accuracy": 90.5,
+            "min_words": 8,
+            "alpha": 0.25
+          },
+          {
+            "accuracy": 89.25,
+            "min_words": 8,
+            "alpha": 2.0
+          },
+          {
+            "accuracy": 88.0,
+            "min_words": 8,
+            "alpha": 16.0
+          }
+        ],
+        "chosen_word": {
+          "min_words": 4,
+          "alpha": 0.25
+        },
+        "char_alpha_grid": [
+          1.0,
+          8.0
+        ],
+        "char_accuracy": [
+          0.8675,
+          0.8466666666666667
+        ],
+        "chosen_char_alpha": 1.0,
+        "char_weight_grid": [
+          0.0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1.0
+        ],
+        "ensemble_accuracy": [
+          0.9066666666666666,
+          0.91,
+          0.9125,
+          0.9066666666666666,
+          0.8966666666666666,
+          0.8675
+        ],
+        "chosen_char_weight": 0.4,
+        "num_internal_train": 55310,
+        "num_dev": 1200,
+        "holdout": "containment-purged long training sentences",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "method": "Count-smoothed lexical/suffix HMM with Viterbi; transition selected on internal training holdout",
+      "eval_split": "test",
+      "num_train": 14041,
+      "num_eval": 3453,
+      "metrics": {
+        "token_accuracy": 91.74760417788306,
+        "entity_f1": 63.96769308430087
+      },
+      "elapsed_sec": 4.17,
+      "internal_validation": {
+        "transition_grid": [
+          0.0,
+          0.15,
+          0.35,
+          0.7
+        ],
+        "scores": [
+          0.6768701633705932,
+          0.761611030478955,
+          0.7807066741447001,
+          0.7930501930501931
+        ],
+        "chosen": 0.7,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "method": "Contextual lexical/morphology ridge tag scores with constrained BIO Viterbi decoding",
+      "eval_split": "test",
+      "num_train": 14041,
+      "num_eval": 3453,
+      "metrics": {
+        "token_accuracy": 95.71013244320017,
+        "entity_f1": 78.26323916795349
+      },
+      "elapsed_sec": 72.591,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 84.65970471732085,
+            "transition": 0.0,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 84.63747307968413,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 84.75729894322048,
+            "transition": 0.0,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 84.67569493941554,
+            "transition": 0.0,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 86.6580549916959,
+            "transition": 0.02,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 87.03635695923614,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 87.20760233918129,
+            "transition": 0.02,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 87.34545454545454,
+            "transition": 0.02,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 85.9447004608295,
+            "transition": 0.06,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 86.1673672143676,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 86.60459813794415,
+            "transition": 0.06,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 87.14957666980246,
+            "transition": 0.06,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 78.95287958115183,
+            "transition": 0.12,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 79.90867579908675,
+            "transition": 0.12,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 80.96118299445473,
+            "transition": 0.12,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 82.67097034496672,
+            "transition": 0.12,
+            "entity_bias": 0.05
+          }
+        ],
+        "chosen_transition": 0.02,
+        "chosen_entity_bias": 0.05,
+        "num_dev": 1684,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "method": "Class-balanced contextual ridge and complement-count NB ensemble with entity-name-group internal validation and BIO Viterbi",
+      "eval_split": "test",
+      "num_train": 14041,
+      "num_eval": 3453,
+      "metrics": {
+        "token_accuracy": 96.2851297512652,
+        "entity_f1": 82.17040825171188
+      },
+      "elapsed_sec": 110.379,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 78.92116182572614,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 78.20617992890348,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 77.31930960086301,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 75.34119517689149,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 81.17663696789705,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 80.75692222067622,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 79.9285125103107,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 78.2867985904039,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 80.57789693178434,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 81.58273381294964,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 81.84641445511012,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 80.2990447182611,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 76.30998345284058,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 75.73529411764707,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 75.22243192235103,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 73.61442588172899,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 79.08422837761447,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 78.67483296213808,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 78.24169767121401,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 77.07144797609345,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 78.83953940481531,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 79.91938966460343,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 79.65001411233418,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 78.7213342599027,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 72.29508196721312,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 71.65789828679348,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 71.04876419505678,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 69.7551987365096,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 75.01759324419423,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 74.61612947848941,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 74.07914555662057,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 72.7911375303972,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 76.3849271881099,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 77.29636048526864,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 76.83839096683134,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 75.68991818055748,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 68.72712484749897,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 68.12775624749432,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 67.17678100263852,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 65.68793036247888,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 71.76322064805724,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 71.18504261754192,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 70.54347826086958,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 68.78264363198072,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 73.17810704566072,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 74.19168591224019,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 73.46595685065846,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 71.80544105523495,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 64.09503470368392,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 63.50710900473935,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 62.71649954421149,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 61.33504492939665,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 67.81127861529872,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 66.93833197500679,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 66.2542030934768,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 64.83253588516746,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 69.76744186046511,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 70.21184608733246,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 69.36849410131852,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 67.88490385926633,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          }
+        ],
+        "chosen": {
+          "nb_weight": 0.0,
+          "transition": 0.06,
+          "entity_bias": 0.2
+        },
+        "num_train": 11071,
+        "num_dev": 1500,
+        "holdout": "entity-name hash groups",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "method": "Count-smoothed lexical/suffix HMM with Viterbi; transition selected on internal training holdout",
+      "eval_split": "test",
+      "num_train": 12544,
+      "num_eval": 2077,
+      "metrics": {
+        "token_accuracy": 91.03769825456286
+      },
+      "elapsed_sec": 4.901,
+      "internal_validation": {
+        "transition_grid": [
+          0.0,
+          0.15,
+          0.35,
+          0.7
+        ],
+        "scores": [
+          0.8991030445951067,
+          0.9169158209458037,
+          0.927064471301638,
+          0.9282856781909293
+        ],
+        "chosen": 0.7,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "method": "Contextual lexical/morphology ridge tag scores with constrained BIO Viterbi decoding",
+      "eval_split": "test",
+      "num_train": 12544,
+      "num_eval": 2077,
+      "metrics": {
+        "token_accuracy": 93.3250976329003
+      },
+      "elapsed_sec": 108.584,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 93.84343285467638,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.11715164020718,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.54246852233966,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.31928243567609,
+            "transition": 0.12,
+            "entity_bias": 0.0
+          }
+        ],
+        "chosen_transition": 0.06,
+        "chosen_entity_bias": 0.0,
+        "num_dev": 1505,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "method": "Class-balanced contextual ridge and complement-count NB ensemble with entity-name-group internal validation and BIO Viterbi",
+      "eval_split": "test",
+      "num_train": 12544,
+      "num_eval": 2077,
+      "metrics": {
+        "token_accuracy": 93.50840838447438
+      },
+      "elapsed_sec": 153.881,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 93.85185497115425,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.2266391544195,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.62668968711837,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.81816650524277,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.16347328083548,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.59721227944581,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.5360256032341,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.86869920411,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 94.2266391544195,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.35495009895986,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.61603570977387,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.82658862172065,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 92.93384427506632,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.27072893418116,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 93.36758327367669,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          }
+        ],
+        "chosen": {
+          "nb_weight": 0.0,
+          "transition": 0.06,
+          "entity_bias": 0.0
+        },
+        "num_train": 11039,
+        "num_dev": 1505,
+        "holdout": "random training rows",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "method": "Count-smoothed lexical/suffix HMM with Viterbi; transition selected on internal training holdout",
+      "eval_split": "test",
+      "num_train": 3394,
+      "num_eval": 1287,
+      "metrics": {
+        "token_accuracy": 92.44678122595538,
+        "entity_f1": 10.42584434654919
+      },
+      "elapsed_sec": 1.539,
+      "internal_validation": {
+        "transition_grid": [
+          0.0,
+          0.15,
+          0.35,
+          0.7
+        ],
+        "scores": [
+          0.3085399449035813,
+          0.3063063063063063,
+          0.3042071197411003,
+          0.1634241245136187
+        ],
+        "chosen": 0.0,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "method": "Contextual lexical/morphology ridge tag scores with constrained BIO Viterbi decoding",
+      "eval_split": "test",
+      "num_train": 3394,
+      "num_eval": 1287,
+      "metrics": {
+        "token_accuracy": 92.60066683765068,
+        "entity_f1": 0.9140767824497258
+      },
+      "elapsed_sec": 20.644,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 15.079365079365079,
+            "transition": 0.0,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 16.535433070866144,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 16.535433070866144,
+            "transition": 0.0,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 17.96875,
+            "transition": 0.0,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 12.903225806451612,
+            "transition": 0.02,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 13.654618473895585,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 13.600000000000001,
+            "transition": 0.02,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 13.600000000000001,
+            "transition": 0.02,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 5.084745762711864,
+            "transition": 0.06,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 5.9071729957805905,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 6.722689075630252,
+            "transition": 0.06,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 6.722689075630252,
+            "transition": 0.06,
+            "entity_bias": 0.05
+          },
+          {
+            "score": 0.8695652173913043,
+            "transition": 0.12,
+            "entity_bias": -0.02
+          },
+          {
+            "score": 0.8695652173913043,
+            "transition": 0.12,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 0.8695652173913043,
+            "transition": 0.12,
+            "entity_bias": 0.02
+          },
+          {
+            "score": 0.8695652173913043,
+            "transition": 0.12,
+            "entity_bias": 0.05
+          }
+        ],
+        "chosen_transition": 0.0,
+        "chosen_entity_bias": 0.05,
+        "num_dev": 407,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "method": "Class-balanced contextual ridge and complement-count NB ensemble with entity-name-group internal validation and BIO Viterbi",
+      "eval_split": "test",
+      "num_train": 3394,
+      "num_eval": 1287,
+      "metrics": {
+        "token_accuracy": 92.32709241685903,
+        "entity_f1": 19.743446737311768
+      },
+      "elapsed_sec": 35.889,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 30.362116991643457,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 33.66336633663366,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 33.226152197213295,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 31.64029975020816,
+            "nb_weight": 0.0,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 29.7339593114241,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 32.722143864598024,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 34.47401774397973,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 34.63114754098361,
+            "nb_weight": 0.0,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 20.49469964664311,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 25.67567567567568,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 32.65940902021773,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 36.45970937912814,
+            "nb_weight": 0.0,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 29.055007052186177,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 30.906768837803316,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 31.637168141592927,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 32.00707338638373,
+            "nb_weight": 0.25,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 26.88,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 31.339031339031337,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 33.02990897269181,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 34.81953290870487,
+            "nb_weight": 0.25,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 17.02898550724638,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 24.829931972789115,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 29.39297124600639,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 33.787465940054496,
+            "nb_weight": 0.25,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 26.798307475317344,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 28.967254408060448,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 28.96995708154507,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 28.62222222222222,
+            "nb_weight": 0.5,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 23.832528180354267,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 29.64028776978417,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 30.710659898477154,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 30.93220338983051,
+            "nb_weight": 0.5,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 18.962432915921287,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 23.93162393162393,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 27.608346709470304,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 32.79132791327913,
+            "nb_weight": 0.5,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 25.86926286509041,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 26.014319809069214,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 27.160493827160487,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 25.085910652920962,
+            "nb_weight": 0.75,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 23.832528180354267,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 27.38944365192582,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 29.766297662976626,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 27.78345250255363,
+            "nb_weight": 0.75,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 19.251336898395724,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 22.564102564102566,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 25.31645569620253,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 28.759894459102902,
+            "nb_weight": 0.75,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 22.22222222222222,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 22.0,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 22.61208576998051,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 23.181049069373945,
+            "nb_weight": 1.0,
+            "transition": 0.0,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 23.211446740858506,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 24.331550802139034,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 23.337222870478413,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 23.634558093346573,
+            "nb_weight": 1.0,
+            "transition": 0.02,
+            "entity_bias": 0.35
+          },
+          {
+            "score": 18.72791519434629,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.0
+          },
+          {
+            "score": 22.14765100671141,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.1
+          },
+          {
+            "score": 24.111282843894898,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.2
+          },
+          {
+            "score": 24.81572481572482,
+            "nb_weight": 1.0,
+            "transition": 0.06,
+            "entity_bias": 0.35
+          }
+        ],
+        "chosen": {
+          "nb_weight": 0.0,
+          "transition": 0.06,
+          "entity_bias": 0.35
+        },
+        "num_train": 2878,
+        "num_dev": 516,
+        "holdout": "entity-name hash groups",
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "method": "Prefixed bag-of-words complement NB",
+      "eval_split": "test",
+      "num_train": 549367,
+      "num_eval": 9824,
+      "metrics": {
+        "accuracy": 69.9714983713355
+      },
+      "elapsed_sec": 19.528
+    },
+    {
+      "iteration": 2,
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "method": "Lexical cross-features and count-ratio ridge linear algebra",
+      "eval_split": "test",
+      "num_train": 549367,
+      "num_eval": 9824,
+      "metrics": {
+        "accuracy": 78.49144951140065
+      },
+      "elapsed_sec": 280.077,
+      "internal_validation": {
+        "alpha_grid": [
+          1.0,
+          4.0
+        ],
+        "accuracy": [
+          0.7658515866755659,
+          0.7674139918694254
+        ],
+        "chosen_alpha": 4.0,
+        "num_dev": 65924,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "method": "Expanded ordered lexical ridge/count ensemble",
+      "eval_split": "test",
+      "num_train": 549367,
+      "num_eval": 9824,
+      "metrics": {
+        "accuracy": 79.40757328990227
+      },
+      "elapsed_sec": 509.435,
+      "internal_validation": {
+        "grid": [
+          {
+            "accuracy": 76.64462107881803,
+            "ridge_alpha": 0.5,
+            "nb_weight": 0.0
+          },
+          {
+            "accuracy": 76.47108791942236,
+            "ridge_alpha": 0.5,
+            "nb_weight": 0.15
+          },
+          {
+            "accuracy": 75.75389842849341,
+            "ridge_alpha": 0.5,
+            "nb_weight": 0.3
+          },
+          {
+            "accuracy": 73.09265214489412,
+            "ridge_alpha": 0.5,
+            "nb_weight": 0.5
+          },
+          {
+            "accuracy": 68.6633092652145,
+            "ridge_alpha": 0.5,
+            "nb_weight": 1.0
+          },
+          {
+            "accuracy": 77.51228687579638,
+            "ridge_alpha": 3.0,
+            "nb_weight": 0.0
+          },
+          {
+            "accuracy": 76.79752442206177,
+            "ridge_alpha": 3.0,
+            "nb_weight": 0.15
+          },
+          {
+            "accuracy": 75.61434378981858,
+            "ridge_alpha": 3.0,
+            "nb_weight": 0.3
+          },
+          {
+            "accuracy": 72.80747527455858,
+            "ridge_alpha": 3.0,
+            "nb_weight": 0.5
+          },
+          {
+            "accuracy": 68.6633092652145,
+            "ridge_alpha": 3.0,
+            "nb_weight": 1.0
+          }
+        ],
+        "chosen_alpha": 3.0,
+        "chosen_nb_weight": 0.0,
+        "num_dev": 82405,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "method": "Exact ridge linear algebra on lexical overlap and number agreement",
+      "eval_split": "test",
+      "num_train": 3668,
+      "num_eval": 1725,
+      "metrics": {
+        "accuracy": 74.26086956521739,
+        "f1": 82.31075697211155
+      },
+      "elapsed_sec": 0.498
+    },
+    {
+      "iteration": 2,
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "method": "Extra-trees on training-only word/character TF-IDF similarity and alignment features",
+      "eval_split": "test",
+      "num_train": 3668,
+      "num_eval": 1725,
+      "metrics": {
+        "accuracy": 76.1159420289855,
+        "f1": 83.15617334423548
+      },
+      "elapsed_sec": 11.408,
+      "internal_validation": {
+        "leaf_grid": [
+          4,
+          12,
+          30
+        ],
+        "scores": [
+          0.775,
+          0.775,
+          0.7727272727272727
+        ],
+        "chosen_leaf": 4,
+        "num_dev": 440,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "method": "Training-derived word alignment with combinatorial token matching; RBF kernel linear solve and extra-trees ensemble",
+      "eval_split": "test",
+      "num_train": 3668,
+      "num_eval": 1725,
+      "metrics": {
+        "accuracy": 74.4927536231884,
+        "f1": 81.77299088649545
+      },
+      "elapsed_sec": 24.536,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 74.7612551159618,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.12414733969986,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.16916780354707,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 75.7162346521146,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 74.48840381991815,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.03274215552524,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.89768076398363,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.53342428376534,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 71.35061391541609,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 73.66984993178718,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.806275579809,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.3055934515689,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.62482946793997,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.94270122783084,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.3055934515689,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.89768076398363,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.53342428376534,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 71.35061391541609,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.7612551159618,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.12414733969986,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.16916780354707,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.62482946793997,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 74.62482946793997,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 70.8049113233288,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.48840381991815,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 74.21555252387448,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 70.53206002728513,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 73.66984993178718,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.806275579809,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.3055934515689,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 73.94270122783084,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 74.21555252387448,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 70.94133697135061,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.48840381991815,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 74.21555252387448,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 70.53206002728513,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.7612551159618,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.12414733969986,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.16916780354707,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 75.17053206002728,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.66984993178718,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 69.98635743519782,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 72.71487039563438,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 71.75989085948157,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 69.44065484311051,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 73.66984993178718,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.806275579809,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.3055934515689,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.07912687585267,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.94270122783084,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 70.66848567530695,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 72.71487039563438,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 71.75989085948157,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 69.44065484311051,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.7612551159618,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.12414733969986,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.16916780354707,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 75.03410641200546,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.53342428376534,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 69.03137789904503,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 72.71487039563438,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 67.53069577080491,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 61.11869031377899,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 73.66984993178718,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.806275579809,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 72.3055934515689,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.6
+          },
+          {
+            "score": 74.07912687585267,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.4
+          },
+          {
+            "score": 73.53342428376534,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.5
+          },
+          {
+            "score": 68.4856753069577,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.6
+          },
+          {
+            "score": 72.71487039563438,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.4
+          },
+          {
+            "score": 67.53069577080491,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.5
+          },
+          {
+            "score": 61.11869031377899,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.6
+          }
+        ],
+        "chosen": {
+          "gamma": 0.03,
+          "alpha": 1.0,
+          "tree_leaf": 4,
+          "kernel_weight": 0.5,
+          "threshold": 0.4
+        },
+        "num_dev": 733,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "method": "Exact ridge linear algebra on lexical overlap and number agreement",
+      "eval_split": "validation",
+      "num_train": 5749,
+      "num_eval": 1500,
+      "metrics": {
+        "pearson": 69.08069690189629,
+        "spearman": 69.25225087098563,
+        "avg_corr": 69.16647388644095
+      },
+      "elapsed_sec": 0.328
+    },
+    {
+      "iteration": 2,
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "method": "Extra-trees on training-only word/character TF-IDF similarity and alignment features",
+      "eval_split": "validation",
+      "num_train": 5749,
+      "num_eval": 1500,
+      "metrics": {
+        "pearson": 79.07927832501123,
+        "spearman": 79.03665714282498,
+        "avg_corr": 79.0579677339181
+      },
+      "elapsed_sec": 9.922,
+      "internal_validation": {
+        "leaf_grid": [
+          4,
+          12,
+          30
+        ],
+        "scores": [
+          0.7678765329944777,
+          0.7677529228356634,
+          0.763451233110036
+        ],
+        "chosen_leaf": 4,
+        "num_dev": 689,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "method": "Training-derived word alignment with combinatorial token matching; RBF kernel linear solve and extra-trees ensemble",
+      "eval_split": "validation",
+      "num_train": 5749,
+      "num_eval": 1500,
+      "metrics": {
+        "pearson": 79.26406353904281,
+        "spearman": 79.19880743251845,
+        "avg_corr": 79.23143548578062
+      },
+      "elapsed_sec": 21.814,
+      "internal_validation": {
+        "grid": [
+          {
+            "score": 76.39808272556483,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.93790969540606,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.15882385319124,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.30537797548797,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.82805395230604,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.15882385319124,
+            "gamma": 0.03,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.39808272556483,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.06942829666916,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 73.38138750003235,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.30537797548797,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 75.86042562295323,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 73.38138750003235,
+            "gamma": 0.03,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.39808272556483,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 75.52336657849004,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 72.03795954568764,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.30537797548797,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 75.49193301611818,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 72.03795954568764,
+            "gamma": 0.1,
+            "alpha": 1.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.39808272556483,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 72.71250395139992,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 62.678267720307325,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 4,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 76.30537797548797,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.0,
+            "threshold": 0.0
+          },
+          {
+            "score": 72.49458153842644,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 0.5,
+            "threshold": 0.0
+          },
+          {
+            "score": 62.678267720307325,
+            "gamma": 0.1,
+            "alpha": 10.0,
+            "tree_leaf": 12,
+            "kernel_weight": 1.0,
+            "threshold": 0.0
+          }
+        ],
+        "chosen": {
+          "gamma": 0.03,
+          "alpha": 1.0,
+          "tree_leaf": 4,
+          "kernel_weight": 0.5,
+          "threshold": 0.0
+        },
+        "num_dev": 1149,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "method": "Training-derived question-conditioned answer length/type priors and IDF sentence/span retrieval",
+      "eval_split": "validation",
+      "num_train": 87599,
+      "num_eval": 10570,
+      "metrics": {
+        "f1": 20.436463451007196,
+        "exact_match": 13.784295175023653
+      },
+      "elapsed_sec": 84.487,
+      "internal_validation": {}
+    },
+    {
+      "iteration": 2,
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "method": "Extra-trees span F1 regression over lexical retrieval candidates, question priors and learned boundary statistics",
+      "eval_split": "validation",
+      "num_train": 87599,
+      "num_eval": 10570,
+      "metrics": {
+        "f1": 36.83363012292137,
+        "exact_match": 23.736991485335857
+      },
+      "elapsed_sec": 609.978,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 32.64510353238622,
+            "blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 33.054358380102606,
+            "blend": 0.03,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 34.597100605197774,
+            "blend": 0.08,
+            "null_threshold": -1000000000.0
+          }
+        ],
+        "num_dev": 650,
+        "seed": 42,
+        "train_candidate_oracle_f1": 86.56540023735897
+      },
+      "chosen_blend": 0.08,
+      "chosen_null_threshold": -1000000000.0
+    },
+    {
+      "iteration": 3,
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "method": "Broad vectorized 24-token span search with learned question-boundary association and batched extra-trees F1 ranking",
+      "eval_split": "validation",
+      "num_train": 87599,
+      "num_eval": 10570,
+      "metrics": {
+        "f1": 36.44023771382864,
+        "exact_match": 17.805108798486284
+      },
+      "elapsed_sec": 696.405,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 31.865975902914457,
+            "prior_blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 33.9032895238194,
+            "prior_blend": 0.02,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 35.19871402586382,
+            "prior_blend": 0.06,
+            "null_threshold": -1000000000.0
+          }
+        ],
+        "chosen_prior_blend": 0.06,
+        "chosen_null_threshold": -1000000000.0,
+        "num_dev": 850,
+        "validation_balance": "natural training distribution",
+        "train_candidate_oracle_f1": 94.35172204344295,
+        "max_span_tokens": 24,
+        "inference_candidates": 384,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "method": "Training-derived question-conditioned answer length/type priors and IDF sentence/span retrieval",
+      "eval_split": "validation",
+      "num_train": 130319,
+      "num_eval": 11873,
+      "metrics": {
+        "f1": 48.27175595938867,
+        "exact_match": 47.47746988966563
+      },
+      "elapsed_sec": 108.569,
+      "internal_validation": {
+        "null_thresholds": [
+          -1000000000.0,
+          -2.1178607145006083,
+          -0.2314102953490238,
+          0.08860695746224197,
+          0.3344652365187953,
+          0.5237104251588965,
+          0.6632459160846893,
+          0.7927062664572415,
+          0.9240518773305864,
+          1.073463803377915,
+          1.2064682689620028,
+          1.325346082351885,
+          1.4448768642203744,
+          1.5584390747280437,
+          1.7200525003163376,
+          1.9076783897081762,
+          2.070750016382471,
+          2.265844108356349,
+          2.445249250425639,
+          2.6587903001462507,
+          2.9902646414781127,
+          4.078779598258935,
+          1000000000.0
+        ],
+        "f1": [
+          13.29427288943655,
+          13.29427288943655,
+          14.476130247764496,
+          15.741428154366751,
+          17.52267815436675,
+          18.570694027382626,
+          19.988848789287385,
+          21.771743526129494,
+          23.368965748351712,
+          24.817290263342898,
+          26.176395826395822,
+          27.812903762903762,
+          29.26131646131646,
+          30.7767205017205,
+          32.07288961038961,
+          32.75337301587302,
+          33.453769841269846,
+          33.92738095238095,
+          34.602380952380955,
+          34.17738095238095,
+          34.10198412698413,
+          32.916666666666664,
+          32.83333333333333
+        ],
+        "chosen": 2.445249250425639,
+        "num_dev": 1200,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 2,
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "method": "Extra-trees span F1 regression over lexical retrieval candidates, question priors and learned boundary statistics",
+      "eval_split": "validation",
+      "num_train": 130319,
+      "num_eval": 11873,
+      "metrics": {
+        "f1": 46.39829266717902,
+        "exact_match": 44.521182514949885
+      },
+      "elapsed_sec": 648.326,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 33.88020353237744,
+            "blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 33.88020353237744,
+            "blend": 0.0,
+            "null_threshold": 0.18331107790812695
+          },
+          {
+            "f1": 36.215246267420184,
+            "blend": 0.0,
+            "null_threshold": 0.3887057947632315
+          },
+          {
+            "f1": 35.704495504495505,
+            "blend": 0.0,
+            "null_threshold": 0.4378966996886989
+          },
+          {
+            "f1": 35.068664668664674,
+            "blend": 0.0,
+            "null_threshold": 0.47920394509378483
+          },
+          {
+            "f1": 35.040293040293044,
+            "blend": 0.0,
+            "null_threshold": 0.520979277600022
+          },
+          {
+            "f1": 34.908424908424905,
+            "blend": 0.0,
+            "null_threshold": 0.5640180537646903
+          },
+          {
+            "f1": 34.56410256410256,
+            "blend": 0.0,
+            "null_threshold": 0.6006632184553721
+          },
+          {
+            "f1": 35.41025641025641,
+            "blend": 0.0,
+            "null_threshold": 0.6531451568070825
+          },
+          {
+            "f1": 35.76923076923077,
+            "blend": 0.0,
+            "null_threshold": 0.686069778060825
+          },
+          {
+            "f1": 35.28205128205128,
+            "blend": 0.0,
+            "null_threshold": 0.7220172346271013
+          },
+          {
+            "f1": 35.28205128205128,
+            "blend": 0.0,
+            "null_threshold": 0.7494290075179081
+          },
+          {
+            "f1": 34.97435897435897,
+            "blend": 0.0,
+            "null_threshold": 0.7735667264554337
+          },
+          {
+            "f1": 34.92307692307692,
+            "blend": 0.0,
+            "null_threshold": 0.7888038553384236
+          },
+          {
+            "f1": 34.92307692307692,
+            "blend": 0.0,
+            "null_threshold": 0.8070856015488338
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8208898127823748
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8364618269999662
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8472534051723071
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8583266892953727
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8739995919404177
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.8918295600013977
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 0.9702554449577326
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.0,
+            "null_threshold": 1000000000.0
+          },
+          {
+            "f1": 33.87413327413328,
+            "blend": 0.03,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 33.87413327413328,
+            "blend": 0.03,
+            "null_threshold": 0.12254749177526635
+          },
+          {
+            "f1": 36.209176009176005,
+            "blend": 0.03,
+            "null_threshold": 0.3496940951469193
+          },
+          {
+            "f1": 35.75755355755356,
+            "blend": 0.03,
+            "null_threshold": 0.4152523161098429
+          },
+          {
+            "f1": 35.22490842490843,
+            "blend": 0.03,
+            "null_threshold": 0.4535888436077656
+          },
+          {
+            "f1": 34.60952380952381,
+            "blend": 0.03,
+            "null_threshold": 0.488662341882917
+          },
+          {
+            "f1": 35.1956043956044,
+            "blend": 0.03,
+            "null_threshold": 0.544566616073501
+          },
+          {
+            "f1": 34.64102564102564,
+            "blend": 0.03,
+            "null_threshold": 0.5805231266677463
+          },
+          {
+            "f1": 35.56410256410256,
+            "blend": 0.03,
+            "null_threshold": 0.6187234952131042
+          },
+          {
+            "f1": 35.51282051282051,
+            "blend": 0.03,
+            "null_threshold": 0.6638595716909312
+          },
+          {
+            "f1": 35.28205128205128,
+            "blend": 0.03,
+            "null_threshold": 0.6933407843902286
+          },
+          {
+            "f1": 35.28205128205128,
+            "blend": 0.03,
+            "null_threshold": 0.7192740357874376
+          },
+          {
+            "f1": 34.97435897435897,
+            "blend": 0.03,
+            "null_threshold": 0.7409050960397596
+          },
+          {
+            "f1": 34.92307692307692,
+            "blend": 0.03,
+            "null_threshold": 0.7621834145180227
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.7781051205351894
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.7927542230790269
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.8112082561555298
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.8228650759099465
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.8384829106661978
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.8566542519412095
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.8780565409344818
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 0.9447869757433925
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.03,
+            "null_threshold": 1000000000.0
+          },
+          {
+            "f1": 34.51003071003071,
+            "blend": 0.08,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 34.51003071003071,
+            "blend": 0.08,
+            "null_threshold": 0.07710467091685466
+          },
+          {
+            "f1": 36.79752099752099,
+            "blend": 0.08,
+            "null_threshold": 0.30879843397892165
+          },
+          {
+            "f1": 36.43048803048803,
+            "blend": 0.08,
+            "null_threshold": 0.37869660810427486
+          },
+          {
+            "f1": 35.517216117216115,
+            "blend": 0.08,
+            "null_threshold": 0.41914183779968933
+          },
+          {
+            "f1": 34.85054945054945,
+            "blend": 0.08,
+            "null_threshold": 0.4553823709560691
+          },
+          {
+            "f1": 35.503296703296705,
+            "blend": 0.08,
+            "null_threshold": 0.49939787541250674
+          },
+          {
+            "f1": 35.375091575091574,
+            "blend": 0.08,
+            "null_threshold": 0.538191208295507
+          },
+          {
+            "f1": 35.06153846153846,
+            "blend": 0.08,
+            "null_threshold": 0.5709473132593076
+          },
+          {
+            "f1": 35.2051282051282,
+            "blend": 0.08,
+            "null_threshold": 0.6003416497554813
+          },
+          {
+            "f1": 35.128205128205124,
+            "blend": 0.08,
+            "null_threshold": 0.6372462039585917
+          },
+          {
+            "f1": 34.82051282051282,
+            "blend": 0.08,
+            "null_threshold": 0.6583597065662954
+          },
+          {
+            "f1": 34.97435897435897,
+            "blend": 0.08,
+            "null_threshold": 0.6843230331667641
+          },
+          {
+            "f1": 35.128205128205124,
+            "blend": 0.08,
+            "null_threshold": 0.71445246987982
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.7432179045210598
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.7627688056173378
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.7791235947944832
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.7967822180143381
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.82228483031155
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.8384409351048403
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.8629468804989662
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 0.927082781413021
+          },
+          {
+            "f1": 35.07692307692308,
+            "blend": 0.08,
+            "null_threshold": 1000000000.0
+          }
+        ],
+        "num_dev": 650,
+        "seed": 42,
+        "train_candidate_oracle_f1": 89.04310918783902
+      },
+      "chosen_blend": 0.08,
+      "chosen_null_threshold": 0.30879843397892165
+    },
+    {
+      "iteration": 3,
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "method": "Broad vectorized 24-token span search with learned question-boundary association and batched extra-trees F1 ranking",
+      "eval_split": "validation",
+      "num_train": 130319,
+      "num_eval": 11873,
+      "metrics": {
+        "f1": 50.09685841825991,
+        "exact_match": 50.09685841825991
+      },
+      "elapsed_sec": 717.602,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 49.131041507512094,
+            "prior_blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 49.131041507512094,
+            "prior_blend": 0.0,
+            "null_threshold": 0.2785365030413256
+          },
+          {
+            "f1": 49.92156862745098,
+            "prior_blend": 0.0,
+            "null_threshold": 0.8543078482748169
+          },
+          {
+            "f1": 50.15686274509804,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9103101661837231
+          },
+          {
+            "f1": 50.15686274509804,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9265524416780964
+          },
+          {
+            "f1": 50.15686274509804,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9358130917188506
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9432828544855246
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9472766120487848
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.951038424647772
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9543233024937077
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9568668589935415
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9595161451006079
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9623574556920452
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9643800654895786
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9672669034694628
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9699873483200111
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9722265610272607
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9748995095779514
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9778586440891166
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9814909689871449
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.9864577685435322
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 0.997020493349998
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.0,
+            "null_threshold": 1000000000.0
+          },
+          {
+            "f1": 48.60162974280621,
+            "prior_blend": 0.02,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 48.60162974280621,
+            "prior_blend": 0.02,
+            "null_threshold": 0.2533553890492109
+          },
+          {
+            "f1": 49.33333333333333,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8051375410127397
+          },
+          {
+            "f1": 49.450980392156865,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8544033935787358
+          },
+          {
+            "f1": 49.686274509803916,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8740131370211999
+          },
+          {
+            "f1": 49.686274509803916,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8844142570626115
+          },
+          {
+            "f1": 49.803921568627445,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8928595103185006
+          },
+          {
+            "f1": 49.92156862745098,
+            "prior_blend": 0.02,
+            "null_threshold": 0.8995071715445988
+          },
+          {
+            "f1": 49.92156862745098,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9062993745335333
+          },
+          {
+            "f1": 50.15686274509804,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9108468048676996
+          },
+          {
+            "f1": 50.15686274509804,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9164571651763506
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9209167573797665
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9251923875925732
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9290453653480031
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9333649377155256
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9373331529966172
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9419864921244581
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9463639481798584
+          },
+          {
+            "f1": 50.117647058823536,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9514456484724654
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9563058690550912
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9643751540036379
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.02,
+            "null_threshold": 0.9848952237403347
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.02,
+            "null_threshold": 1000000000.0
+          },
+          {
+            "f1": 48.014829855387134,
+            "prior_blend": 0.06,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 48.014829855387134,
+            "prior_blend": 0.06,
+            "null_threshold": 0.20299316106498144
+          },
+          {
+            "f1": 48.686274509803916,
+            "prior_blend": 0.06,
+            "null_threshold": 0.6681443315789162
+          },
+          {
+            "f1": 48.745098039215684,
+            "prior_blend": 0.06,
+            "null_threshold": 0.7252238355346073
+          },
+          {
+            "f1": 48.86274509803921,
+            "prior_blend": 0.06,
+            "null_threshold": 0.7549941756617126
+          },
+          {
+            "f1": 49.09803921568627,
+            "prior_blend": 0.06,
+            "null_threshold": 0.7789815498446487
+          },
+          {
+            "f1": 49.450980392156865,
+            "prior_blend": 0.06,
+            "null_threshold": 0.7957347488642752
+          },
+          {
+            "f1": 49.450980392156865,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8109964435975757
+          },
+          {
+            "f1": 49.2156862745098,
+            "prior_blend": 0.06,
+            "null_threshold": 0.824439561979282
+          },
+          {
+            "f1": 49.33333333333333,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8359968106144188
+          },
+          {
+            "f1": 49.33333333333333,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8483760289870754
+          },
+          {
+            "f1": 49.568627450980394,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8588813815665146
+          },
+          {
+            "f1": 49.568627450980394,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8685599030118071
+          },
+          {
+            "f1": 49.686274509803916,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8799980962903141
+          },
+          {
+            "f1": 49.76470588235294,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8909319009443054
+          },
+          {
+            "f1": 49.76470588235294,
+            "prior_blend": 0.06,
+            "null_threshold": 0.8999378010895276
+          },
+          {
+            "f1": 49.88235294117647,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9102424234174682
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9189372517935726
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9288042701421343
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9384968161062588
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9519841392907435
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 0.9848952237403347
+          },
+          {
+            "f1": 50.0,
+            "prior_blend": 0.06,
+            "null_threshold": 1000000000.0
+          }
+        ],
+        "chosen_prior_blend": 0.02,
+        "chosen_null_threshold": 0.9164571651763506,
+        "num_dev": 850,
+        "validation_balance": "equal answerable and unanswerable training rows",
+        "train_candidate_oracle_f1": 95.1039824051373,
+        "max_span_tokens": 24,
+        "inference_candidates": 384,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "method": "Training-derived question-conditioned answer length/type priors and IDF sentence/span retrieval",
+      "eval_split": "validation",
+      "num_train": 30000,
+      "num_eval": 3000,
+      "metrics": {
+        "f1": 3.8547320132503144,
+        "exact_match": 2.3333333333333335
+      },
+      "elapsed_sec": 22.229,
+      "internal_validation": {}
+    },
+    {
+      "iteration": 2,
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "method": "Extra-trees span F1 regression over lexical retrieval candidates, question priors and learned boundary statistics",
+      "eval_split": "validation",
+      "num_train": 30000,
+      "num_eval": 3000,
+      "metrics": {
+        "f1": 9.753300515353205,
+        "exact_match": 4.5
+      },
+      "elapsed_sec": 348.543,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 9.07760460592816,
+            "blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 8.955719954631743,
+            "blend": 0.03,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 8.899122956858275,
+            "blend": 0.08,
+            "null_threshold": -1000000000.0
+          }
+        ],
+        "num_dev": 650,
+        "seed": 42,
+        "train_candidate_oracle_f1": 69.45253253389278
+      },
+      "chosen_blend": 0.0,
+      "chosen_null_threshold": -1000000000.0
+    },
+    {
+      "iteration": 3,
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "method": "Broad vectorized 24-token span search with learned question-boundary association and batched extra-trees F1 ranking",
+      "eval_split": "validation",
+      "num_train": 30000,
+      "num_eval": 3000,
+      "metrics": {
+        "f1": 9.968824415251348,
+        "exact_match": 3.4666666666666663
+      },
+      "elapsed_sec": 551.937,
+      "internal_validation": {
+        "grid": [
+          {
+            "f1": 11.848630115037887,
+            "prior_blend": 0.0,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 12.218839098707633,
+            "prior_blend": 0.02,
+            "null_threshold": -1000000000.0
+          },
+          {
+            "f1": 11.583102702312292,
+            "prior_blend": 0.06,
+            "null_threshold": -1000000000.0
+          }
+        ],
+        "chosen_prior_blend": 0.02,
+        "chosen_null_threshold": -1000000000.0,
+        "num_dev": 850,
+        "validation_balance": "natural training distribution",
+        "train_candidate_oracle_f1": 86.84187410951345,
+        "max_span_tokens": 24,
+        "inference_candidates": 384,
+        "seed": 42
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "method": "Training-only diagonal-window lexical association counts and exact translation memory",
+      "eval_split": "test",
+      "num_train": 29000,
+      "num_eval": 1000,
+      "metrics": {
+        "bleu": 9.430174885068057,
+        "chrf": 48.2055099027358
+      },
+      "elapsed_sec": 2.091
+    },
+    {
+      "iteration": 2,
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "method": "Sparse IBM-1 expectation maximization, consistent phrase extraction and count-bigram beam dynamic programming",
+      "eval_split": "test",
+      "num_train": 29000,
+      "num_eval": 1000,
+      "metrics": {
+        "bleu": 26.163974303870578,
+        "chrf": 56.43897585504557
+      },
+      "elapsed_sec": 16.38,
+      "internal_validation": {
+        "lm_weight_grid": [
+          0.05,
+          0.15,
+          0.35
+        ],
+        "bleu": [
+          23.61177465987119,
+          24.86003620149059,
+          24.413198571655442
+        ],
+        "chosen_lm_weight": 0.15,
+        "num_dev": 160,
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 9920,
+        "target_vocab": 17920,
+        "phrase_keys": 247933,
+        "ibm_em_rounds": 4,
+        "max_phrase": 4
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "method": "Six-round IBM EM with longer phrases, count-trigram beam/local permutations and confidence-gated training translation retrieval",
+      "eval_split": "test",
+      "num_train": 29000,
+      "num_eval": 1000,
+      "metrics": {
+        "bleu": 27.56084268034711,
+        "chrf": 56.299282251990434
+      },
+      "elapsed_sec": 28.6,
+      "internal_validation": {
+        "grid": [
+          {
+            "bleu": 21.916631183743128,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 23.26752403947936,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 23.33998816705331,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 23.33998816705331,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 21.801572782043305,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 23.15316794244441,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 23.225662880683917,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 23.225662880683917,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 23.12740077428661,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 24.456603388446766,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 24.528209882620704,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 24.528209882620704,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 22.540553606629757,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 23.87869922196073,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 23.950739953835825,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 23.950739953835825,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          }
+        ],
+        "chosen": {
+          "lm_weight": 0.25,
+          "swap_cost": null,
+          "retrieval_threshold": 0.9
+        },
+        "num_internal_train": 27277,
+        "num_dev": 200,
+        "holdout": "normalized-source hash groups",
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 9920,
+        "target_vocab": 17920,
+        "phrase_keys": 342414,
+        "ibm_em_rounds": 6,
+        "max_phrase": 5,
+        "retrieval_features": 29047,
+        "lm_order": 3
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "method": "Training-only diagonal-window lexical association counts and exact translation memory",
+      "eval_split": "test",
+      "num_train": 205977,
+      "num_eval": 8079,
+      "metrics": {
+        "bleu": 7.59754315342087,
+        "chrf": 43.08686604699971
+      },
+      "elapsed_sec": 24.417
+    },
+    {
+      "iteration": 2,
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "method": "Sparse IBM-1 expectation maximization, consistent phrase extraction and count-bigram beam dynamic programming",
+      "eval_split": "test",
+      "num_train": 205977,
+      "num_eval": 8079,
+      "metrics": {
+        "bleu": 10.068799347292622,
+        "chrf": 43.43308972191937
+      },
+      "elapsed_sec": 204.354,
+      "internal_validation": {
+        "lm_weight_grid": [
+          0.05,
+          0.15,
+          0.35
+        ],
+        "bleu": [
+          10.315106253852365,
+          10.144583346902547,
+          8.236625771226965
+        ],
+        "chosen_lm_weight": 0.05,
+        "num_dev": 160,
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 52491,
+        "target_vocab": 119532,
+        "phrase_keys": 2447071,
+        "ibm_em_rounds": 4,
+        "max_phrase": 4
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "method": "Six-round IBM EM with longer phrases, count-trigram beam/local permutations and confidence-gated training translation retrieval",
+      "eval_split": "test",
+      "num_train": 205977,
+      "num_eval": 8079,
+      "metrics": {
+        "bleu": 11.147107302821622,
+        "chrf": 42.59006163645119
+      },
+      "elapsed_sec": 354.905,
+      "internal_validation": {
+        "grid": [
+          {
+            "bleu": 11.864656079496008,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 12.149062574939594,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 12.040061170657195,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 12.130364682553198,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 12.01220016042271,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 12.409998137157384,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 12.303101329765243,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 12.392219551617258,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 10.7611141513632,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 11.15140937211821,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 11.044004998021688,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 11.134347077723515,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 10.48248094029618,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 10.971729305758558,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 10.823022588709847,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 10.914502566350391,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          }
+        ],
+        "chosen": {
+          "lm_weight": 0.1,
+          "swap_cost": 0.7,
+          "retrieval_threshold": 0.7
+        },
+        "num_internal_train": 193873,
+        "num_dev": 200,
+        "holdout": "normalized-source hash groups",
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 52491,
+        "target_vocab": 119532,
+        "phrase_keys": 3284335,
+        "ibm_em_rounds": 6,
+        "max_phrase": 5,
+        "retrieval_features": 220000,
+        "lm_order": 3
+      }
+    },
+    {
+      "iteration": 1,
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "method": "Training-only diagonal-window lexical association counts and exact translation memory",
+      "eval_split": "test",
+      "num_train": 114376,
+      "num_eval": 6355,
+      "metrics": {
+        "bleu": 8.85708424985431,
+        "chrf": 40.79224023500042
+      },
+      "elapsed_sec": 18.419
+    },
+    {
+      "iteration": 2,
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "method": "Sparse IBM-1 expectation maximization, consistent phrase extraction and count-bigram beam dynamic programming",
+      "eval_split": "test",
+      "num_train": 114376,
+      "num_eval": 6355,
+      "metrics": {
+        "bleu": 13.726388567273128,
+        "chrf": 39.444127275606554
+      },
+      "elapsed_sec": 167.639,
+      "internal_validation": {
+        "lm_weight_grid": [
+          0.05,
+          0.15,
+          0.35
+        ],
+        "bleu": [
+          15.643494213524404,
+          16.82944526394365,
+          13.468662583594844
+        ],
+        "chosen_lm_weight": 0.15,
+        "num_dev": 160,
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 55688,
+        "target_vocab": 76765,
+        "phrase_keys": 1708469,
+        "ibm_em_rounds": 4,
+        "max_phrase": 4
+      }
+    },
+    {
+      "iteration": 3,
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "method": "Six-round IBM EM with longer phrases, count-trigram beam/local permutations and confidence-gated training translation retrieval",
+      "eval_split": "test",
+      "num_train": 114376,
+      "num_eval": 6355,
+      "metrics": {
+        "bleu": 14.86314586884883,
+        "chrf": 41.26935993777023
+      },
+      "elapsed_sec": 267.241,
+      "internal_validation": {
+        "grid": [
+          {
+            "bleu": 13.89498143166572,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 14.02491724108561,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 14.024815947062352,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 14.025522784183988,
+            "lm_weight": 0.1,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 13.915902947388165,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 14.045755242523649,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 14.045671221663275,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 14.046367993434407,
+            "lm_weight": 0.1,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 13.061699028875308,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 13.238390921754627,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 13.237567766459563,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 13.239238350484893,
+            "lm_weight": 0.25,
+            "swap_cost": null,
+            "retrieval_threshold": 1.01
+          },
+          {
+            "bleu": 12.859887581059715,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.5
+          },
+          {
+            "bleu": 13.037783621905009,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.7
+          },
+          {
+            "bleu": 13.036994469770304,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 0.9
+          },
+          {
+            "bleu": 13.03847127423073,
+            "lm_weight": 0.25,
+            "swap_cost": 0.7,
+            "retrieval_threshold": 1.01
+          }
+        ],
+        "chosen": {
+          "lm_weight": 0.1,
+          "swap_cost": 0.7,
+          "retrieval_threshold": 1.01
+        },
+        "num_internal_train": 107548,
+        "num_dev": 200,
+        "holdout": "normalized-source hash groups",
+        "seed": 42
+      },
+      "fit_statistics": {
+        "source_vocab": 55688,
+        "target_vocab": 76765,
+        "phrase_keys": 2245467,
+        "ibm_em_rounds": 6,
+        "max_phrase": 5,
+        "retrieval_features": 220000,
+        "lm_order": 3
+      }
+    }
+  ]
+}

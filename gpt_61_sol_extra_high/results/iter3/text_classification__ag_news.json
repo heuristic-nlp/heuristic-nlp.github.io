@@ -1,0 +1,62 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 92.63157894736842
+  },
+  "elapsed_sec": 276.698,
+  "fitted_examples": 120000,
+  "internal_validation": {
+    "word_grid": [
+      {
+        "accuracy": 92.51666666666667,
+        "min_words": 0,
+        "alpha": 0.25
+      },
+      {
+        "accuracy": 92.66111111111111,
+        "min_words": 0,
+        "alpha": 2.0
+      }
+    ],
+    "chosen_word": {
+      "min_words": 0,
+      "alpha": 2.0
+    },
+    "char_alpha_grid": [
+      1.0,
+      8.0
+    ],
+    "char_accuracy": [
+      0.9271666666666667,
+      0.9189444444444445
+    ],
+    "chosen_char_alpha": 1.0,
+    "char_weight_grid": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "ensemble_accuracy": [
+      0.9266111111111112,
+      0.9292777777777778,
+      0.9307222222222222,
+      0.9311111111111111,
+      0.9303333333333333,
+      0.9271666666666667
+    ],
+    "chosen_char_weight": 0.6,
+    "num_internal_train": 102000,
+    "num_dev": 18000,
+    "holdout": "random training rows",
+    "seed": 42
+  }
+}

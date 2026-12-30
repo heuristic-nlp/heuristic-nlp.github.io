@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Training-only diagonal-window lexical association counts and exact translation memory",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 8.85708424985431,
+    "chrf": 40.79224023500042
+  },
+  "elapsed_sec": 18.419
+}

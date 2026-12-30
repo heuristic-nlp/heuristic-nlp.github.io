@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "TF-IDF cosine + lexical overlap/bigram/casing/negation/char-ratio features, closed-form least squares",
+  "eval_split": "validation",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "avg_corr": 0.60389,
+    "pearson": 0.59865,
+    "spearman": 0.60912
+  },
+  "elapsed_sec": 0.1
+}

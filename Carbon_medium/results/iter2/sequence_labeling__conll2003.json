@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Out-of-Fold Gazetteer/Lexicon + Contextual Affix/Shape Closed-Form Ridge + BIO-PMI Viterbi Decoder",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 84.20282,
+    "token_accuracy": 96.64908
+  },
+  "elapsed_sec": 329.24
+}

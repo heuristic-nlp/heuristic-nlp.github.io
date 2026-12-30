@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "CSR IBM1+Diagonal-IBM2 EM + 6-gram Phrase Table with Lexicalized MSD Reordering + 5-gram Modified Kneser-Ney LM + Morphological OOV Backoff + Train-Dev Coordinate MERT",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 18.27557,
+    "chrf": 49.41974
+  },
+  "elapsed_sec": 335.601
+}

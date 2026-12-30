@@ -1,0 +1,97 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 83.14220183486239
+  },
+  "elapsed_sec": 19.119,
+  "fitted_examples": 50296,
+  "internal_validation": {
+    "word_grid": [
+      {
+        "accuracy": 90.33333333333333,
+        "min_words": 0,
+        "alpha": 0.25
+      },
+      {
+        "accuracy": 89.58333333333334,
+        "min_words": 0,
+        "alpha": 2.0
+      },
+      {
+        "accuracy": 86.91666666666666,
+        "min_words": 0,
+        "alpha": 16.0
+      },
+      {
+        "accuracy": 90.66666666666666,
+        "min_words": 4,
+        "alpha": 0.25
+      },
+      {
+        "accuracy": 89.5,
+        "min_words": 4,
+        "alpha": 2.0
+      },
+      {
+        "accuracy": 87.0,
+        "min_words": 4,
+        "alpha": 16.0
+      },
+      {
+        "accuracy": 90.5,
+        "min_words": 8,
+        "alpha": 0.25
+      },
+      {
+        "accuracy": 89.25,
+        "min_words": 8,
+        "alpha": 2.0
+      },
+      {
+        "accuracy": 88.0,
+        "min_words": 8,
+        "alpha": 16.0
+      }
+    ],
+    "chosen_word": {
+      "min_words": 4,
+      "alpha": 0.25
+    },
+    "char_alpha_grid": [
+      1.0,
+      8.0
+    ],
+    "char_accuracy": [
+      0.8675,
+      0.8466666666666667
+    ],
+    "chosen_char_alpha": 1.0,
+    "char_weight_grid": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "ensemble_accuracy": [
+      0.9066666666666666,
+      0.91,
+      0.9125,
+      0.9066666666666666,
+      0.8966666666666666,
+      0.8675
+    ],
+    "chosen_char_weight": 0.4,
+    "num_internal_train": 55310,
+    "num_dev": 1200,
+    "holdout": "containment-purged long training sentences",
+    "seed": 42
+  }
+}

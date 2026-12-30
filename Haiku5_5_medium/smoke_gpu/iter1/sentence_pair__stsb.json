@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "TF-IDF cosine similarity + closed-form least-squares regression on train",
+  "eval_split": "validation",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "avg_corr": 0.58593,
+    "pearson": 0.58908,
+    "spearman": 0.58278
+  },
+  "elapsed_sec": 0.1
+}

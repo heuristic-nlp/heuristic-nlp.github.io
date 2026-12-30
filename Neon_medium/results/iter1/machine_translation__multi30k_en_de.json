@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "IBM Model 1 EM + Greedy Word Translation",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 1.62,
+    "chrf": 43.322
+  },
+  "elapsed_sec": 33.44,
+  "notes": ""
+}

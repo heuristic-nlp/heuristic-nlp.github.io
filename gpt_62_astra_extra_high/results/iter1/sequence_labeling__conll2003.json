@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Lexical majority tag with three-character suffix backoff",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "token_accuracy": 90.97878755249273,
+    "entity_f1": 52.07717712497828
+  },
+  "elapsed_sec": 1.71
+}

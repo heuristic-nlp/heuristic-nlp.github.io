@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Diagonal EM word alignment, consistent phrase counts and monotone bigram beam decoder with internal BLEU calibration",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 26.472533540937594,
+    "chrf": 59.21837861094964
+  },
+  "elapsed_sec": 4.579
+}

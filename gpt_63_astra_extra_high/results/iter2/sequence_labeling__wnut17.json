@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Sparse least-squares context tagger and transition PMI Viterbi with training-only BIO calibration",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 92.1475592032145,
+    "entity_f1": 16.976127320954905
+  },
+  "elapsed_sec": 6.935
+}

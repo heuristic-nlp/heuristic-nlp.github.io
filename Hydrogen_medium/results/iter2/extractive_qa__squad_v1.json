@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Top-3 BM25/IDF sentences + supervised ExtraTrees/Ridge span F1-ranker",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 30.12259,
+    "em": 9.80132
+  },
+  "elapsed_sec": 238.56
+}

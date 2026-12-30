@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Question-conditioned answer-boundary likelihoods and IDF sentence retrieval, with train-held-out abstention for SQuAD v2",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 8.661831577742454,
+    "em": 5.333333333333334
+  },
+  "elapsed_sec": 12.15
+}

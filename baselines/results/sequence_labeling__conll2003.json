@@ -1,0 +1,13 @@
+{
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 0.92297,
+    "token_accuracy": 0.98441
+  },
+  "elapsed_sec": 189.2
+}

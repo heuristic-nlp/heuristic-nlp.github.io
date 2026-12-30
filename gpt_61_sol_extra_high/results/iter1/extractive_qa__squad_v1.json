@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Training-derived question-conditioned answer length/type priors and IDF sentence/span retrieval",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 20.436463451007196,
+    "exact_match": 13.784295175023653
+  },
+  "elapsed_sec": 84.487,
+  "internal_validation": {}
+}

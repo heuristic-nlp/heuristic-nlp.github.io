@@ -1,0 +1,16 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Poly2 Soft-Align + Cross-WordPairs + Multi-Scale TF-IDF + Dev-Tuned Ridge",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 0.78421,
+    "spearman": 0.78189,
+    "avg_corr": 0.78305
+  },
+  "elapsed_sec": 4.55,
+  "notes": "dev_alpha=50.0, dev_sc=0.7846"
+}

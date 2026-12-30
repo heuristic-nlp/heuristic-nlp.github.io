@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Binary unigram multinomial Bayes with additive smoothing",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 82.876
+  },
+  "elapsed_sec": 9.979
+}

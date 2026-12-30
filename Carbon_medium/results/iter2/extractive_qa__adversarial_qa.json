@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Train-Induced Interrogative-to-Span Log-Odds + Boundary/Phrase-Integrity Closed-Form Ridge Span Scorer",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 11.85676,
+    "em": 1.5
+  },
+  "elapsed_sec": 197.534
+}

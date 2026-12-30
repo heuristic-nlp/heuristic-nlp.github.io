@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Ridge on word-overlap/length features",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 67.15671,
+    "pearson": 67.14009,
+    "spearman": 67.17333
+  },
+  "elapsed_sec": 1.0
+}

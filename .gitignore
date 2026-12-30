@@ -1,0 +1,26 @@
+# Raw datasets (reproducible via python download_benchmarks.py)
+benchmark/*
+!benchmark/machine_translation/
+benchmark/machine_translation/*
+!benchmark/machine_translation/opus_books_en_fr/
+benchmark/machine_translation/opus_books_en_fr/*
+!benchmark/machine_translation/opus_books_en_fr/split_indices.json
+
+# Local isolated dependencies & caches
+.pydeps/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs & LaTeX build artifacts
+*/logs/
+logs/
+*.log
+*.aux
+*.out
+*.err
+*_raw.png
+
+# Model intermediate caches
+*/cache/
+*.pkl

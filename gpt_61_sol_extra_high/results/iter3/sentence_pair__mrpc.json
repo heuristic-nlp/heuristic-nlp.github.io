@@ -1,0 +1,603 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Training-derived word alignment with combinatorial token matching; RBF kernel linear solve and extra-trees ensemble",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 74.4927536231884,
+    "f1": 81.77299088649545
+  },
+  "elapsed_sec": 24.536,
+  "internal_validation": {
+    "grid": [
+      {
+        "score": 74.7612551159618,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.12414733969986,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.16916780354707,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 75.7162346521146,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 74.48840381991815,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.03274215552524,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.89768076398363,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.53342428376534,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 71.35061391541609,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 73.66984993178718,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.806275579809,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.3055934515689,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.62482946793997,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.94270122783084,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.3055934515689,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.89768076398363,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.53342428376534,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 71.35061391541609,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.7612551159618,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.12414733969986,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.16916780354707,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.62482946793997,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 74.62482946793997,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 70.8049113233288,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.48840381991815,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 74.21555252387448,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 70.53206002728513,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 73.66984993178718,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.806275579809,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.3055934515689,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 73.94270122783084,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 74.21555252387448,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 70.94133697135061,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.48840381991815,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 74.21555252387448,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 70.53206002728513,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.7612551159618,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.12414733969986,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.16916780354707,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 75.17053206002728,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.66984993178718,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 69.98635743519782,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 72.71487039563438,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 71.75989085948157,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 69.44065484311051,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 73.66984993178718,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.806275579809,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.3055934515689,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.07912687585267,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.94270122783084,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 70.66848567530695,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 72.71487039563438,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 71.75989085948157,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 69.44065484311051,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.7612551159618,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.12414733969986,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.16916780354707,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 75.03410641200546,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.53342428376534,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 69.03137789904503,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 72.71487039563438,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 67.53069577080491,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 61.11869031377899,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 73.66984993178718,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.806275579809,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 72.3055934515689,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.6
+      },
+      {
+        "score": 74.07912687585267,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.4
+      },
+      {
+        "score": 73.53342428376534,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.5
+      },
+      {
+        "score": 68.4856753069577,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.6
+      },
+      {
+        "score": 72.71487039563438,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.4
+      },
+      {
+        "score": 67.53069577080491,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.5
+      },
+      {
+        "score": 61.11869031377899,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.6
+      }
+    ],
+    "chosen": {
+      "gamma": 0.03,
+      "alpha": 1.0,
+      "tree_leaf": 4,
+      "kernel_weight": 0.5,
+      "threshold": 0.4
+    },
+    "num_dev": 733,
+    "seed": 42
+  }
+}

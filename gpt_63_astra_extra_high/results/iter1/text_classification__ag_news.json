@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Binary unigram multinomial Bayes with additive smoothing",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 89.57894736842105
+  },
+  "elapsed_sec": 6.701
+}

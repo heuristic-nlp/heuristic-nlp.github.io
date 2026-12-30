@@ -1,0 +1,41 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Contextual lexical/morphology ridge tag scores with constrained BIO Viterbi decoding",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 93.3250976329003
+  },
+  "elapsed_sec": 108.584,
+  "internal_validation": {
+    "grid": [
+      {
+        "score": 93.84343285467638,
+        "transition": 0.0,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.11715164020718,
+        "transition": 0.02,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.54246852233966,
+        "transition": 0.06,
+        "entity_bias": 0.0
+      },
+      {
+        "score": 94.31928243567609,
+        "transition": 0.12,
+        "entity_bias": 0.0
+      }
+    ],
+    "chosen_transition": 0.06,
+    "chosen_entity_bias": 0.0,
+    "num_dev": 1505,
+    "seed": 42
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Multi-Granular IDF/PMI/Stem/LCS Alignment + Degree-2 Polynomial + Sparse Diff/Hadamard Closed-Form Ridge",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 76.98551,
+    "f1": 83.49272
+  },
+  "elapsed_sec": 67.099
+}

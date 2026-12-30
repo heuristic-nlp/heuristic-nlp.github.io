@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "IBM Model 1 top-5 options + absolute-discount bigram LM (lambda=0.2), monotone beam search (beam=20); settings selected on 300 internal train pairs (dev BLEU=0.0989)",
+  "eval_split": "test",
+  "num_train": 205677,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 0.10074,
+    "chrf": 0.42522
+  },
+  "elapsed_sec": 442.5
+}

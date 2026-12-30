@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "TF-IDF Cosine + Lexical Overlap/Edit-Distance Features + Closed-Form Ridge Regression",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 71.58226,
+    "pearson": 71.57883,
+    "spearman": 71.58569
+  },
+  "elapsed_sec": 4.906
+}

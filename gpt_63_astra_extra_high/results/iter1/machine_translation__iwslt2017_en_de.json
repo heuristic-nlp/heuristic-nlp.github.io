@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "Sentence co-occurrence Dice bilingual dictionary with monotone lexical substitution",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 7.704838633677315
+  },
+  "elapsed_sec": 17.227
+}

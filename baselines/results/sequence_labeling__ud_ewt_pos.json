@@ -1,0 +1,12 @@
+{
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 0.98187
+  },
+  "elapsed_sec": 190.9
+}

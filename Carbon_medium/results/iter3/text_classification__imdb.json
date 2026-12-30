@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Multi-View NBSVM-Ridge (Word 1-3 + Skip-Bigram + Negation + Char 3-6 + Lead/Tail Discourse) + Class Dirichlet Word/Char LM + Closed-Form Meta-Ridge",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 92.336
+  },
+  "elapsed_sec": 535.958
+}

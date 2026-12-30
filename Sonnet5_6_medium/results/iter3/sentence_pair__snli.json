@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Lexicalized cross features + vector-aligned word pairs (train PPMI-SVD) + IBM1/overlap features, ridge (closed-form Cholesky), train-dev alpha=25.0",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 78.48127
+  },
+  "elapsed_sec": 1570.5
+}

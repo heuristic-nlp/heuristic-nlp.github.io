@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Word-Jaccard similarity with accuracy-optimal threshold fit on train",
+  "eval_split": "test",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "accuracy": 0.72333,
+    "f1": 0.81596
+  },
+  "elapsed_sec": 0.0
+}

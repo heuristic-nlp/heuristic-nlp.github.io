@@ -1,0 +1,119 @@
+{
+  "primary_metric": {
+    "ag_news": "accuracy",
+    "imdb": "accuracy",
+    "sst2": "accuracy",
+    "conll2003": "entity_f1",
+    "ud_ewt_pos": "token_accuracy",
+    "wnut17": "entity_f1",
+    "snli": "accuracy",
+    "mrpc": "accuracy",
+    "stsb": "avg_corr",
+    "squad_v1": "f1",
+    "squad_v2": "f1",
+    "adversarial_qa": "f1",
+    "multi30k_en_de": "bleu",
+    "iwslt2017_en_de": "bleu",
+    "opus_books_en_fr": "bleu"
+  },
+  "scale": "0-100",
+  "per_dataset": {
+    "ag_news": {
+      "iter1": 80.333,
+      "iter2": 76.333,
+      "iter3": 73.667,
+      "best_hl": 80.333
+    },
+    "imdb": {
+      "iter1": 75.0,
+      "iter2": 75.333,
+      "iter3": 67.667,
+      "best_hl": 75.333
+    },
+    "sst2": {
+      "iter1": 64.333,
+      "iter2": 57.99999999999999,
+      "iter3": 58.333,
+      "best_hl": 64.333
+    },
+    "conll2003": {
+      "iter1": 36.345,
+      "iter2": 39.604,
+      "iter3": 37.074,
+      "best_hl": 39.604
+    },
+    "ud_ewt_pos": {
+      "iter1": 79.818,
+      "iter2": 80.182,
+      "iter3": 77.821,
+      "best_hl": 80.182
+    },
+    "wnut17": {
+      "iter1": 2.941,
+      "iter2": 2.936,
+      "iter3": 4.015,
+      "best_hl": 4.015
+    },
+    "snli": {
+      "iter1": 49.158,
+      "iter2": 47.475,
+      "iter3": 44.781,
+      "best_hl": 49.158
+    },
+    "mrpc": {
+      "iter1": 72.333,
+      "iter2": 73.0,
+      "iter3": 73.0,
+      "best_hl": 73.0
+    },
+    "stsb": {
+      "iter1": 58.592999999999996,
+      "iter2": 55.187,
+      "iter3": 56.298,
+      "best_hl": 58.592999999999996
+    },
+    "squad_v1": {
+      "iter1": 12.732,
+      "iter2": 18.313,
+      "iter3": 21.086,
+      "best_hl": 21.086
+    },
+    "squad_v2": {
+      "iter1": 7.5249999999999995,
+      "iter2": 10.39,
+      "iter3": 18.075,
+      "best_hl": 18.075
+    },
+    "adversarial_qa": {
+      "iter1": 4.422000000000001,
+      "iter2": 10.266,
+      "iter3": 9.372,
+      "best_hl": 10.266
+    },
+    "multi30k_en_de": {
+      "iter1": 8.394,
+      "iter2": 8.197000000000001,
+      "iter3": 8.632,
+      "best_hl": 8.632
+    },
+    "iwslt2017_en_de": {
+      "iter1": 3.238,
+      "iter2": 3.072,
+      "iter3": 3.021,
+      "best_hl": 3.238
+    },
+    "opus_books_en_fr": {
+      "iter1": 1.926,
+      "iter2": 1.685,
+      "iter3": 1.48,
+      "best_hl": 1.926
+    }
+  },
+  "macro_average_15": {
+    "iter1": 37.1394,
+    "iter2": 37.33153333333333,
+    "iter3": 36.9548,
+    "best_hl": 39.18493333333333
+  },
+  "runs_completed": 45
+}

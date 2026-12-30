@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Training-holdout stacking of lexical and log-ratio least squares with a word-boundary character 3-5 gram model",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.668
+  },
+  "elapsed_sec": 118.385
+}

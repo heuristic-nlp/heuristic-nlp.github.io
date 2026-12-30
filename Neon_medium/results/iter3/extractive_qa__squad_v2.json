@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "BM25+Bigram + Rich Span Gen + SparseLex+DenseQType Ridge + Dev-Calibrated Null",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "em": 0.13476,
+    "f1": 0.21221
+  },
+  "elapsed_sec": 74.57,
+  "notes": "internal_dev_thresh=0.150"
+}

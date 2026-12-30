@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "IBM Model 1 EM + interpolated bigram LM, monotone word beam search",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 20.41987,
+    "chrf": 49.45141
+  },
+  "elapsed_sec": 9.7
+}

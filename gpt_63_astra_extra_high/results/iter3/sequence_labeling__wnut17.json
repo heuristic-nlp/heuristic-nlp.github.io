@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Out-of-fold morphological and context frequency trees stacked with sparse token scores and constrained Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 93.21193468410704,
+    "entity_f1": 21.685082872928177
+  },
+  "elapsed_sec": 37.419
+}

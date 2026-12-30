@@ -1,0 +1,221 @@
+{
+  "model_dir": "Hydrogen_medium",
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 92.64474,
+      "iter2": 92.65789,
+      "iter3": 93.09211,
+      "best_hl": 93.09211,
+      "methods": {
+        "iter1": "Word (1,2)-gram sublinear TF-IDF + RidgeClassifier(lsqr)",
+        "iter2": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=1.0)",
+        "iter3": "Negation-tagged Word(1-3)+CharWB(2-5) TF-IDF + LinearSVC + NB-SVM + Ridge + ComplementNB ensemble (C=0.25)"
+      }
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 90.396,
+      "iter2": 91.452,
+      "iter3": 91.736,
+      "best_hl": 91.736,
+      "methods": {
+        "iter1": "Word (1,2)-gram sublinear TF-IDF + RidgeClassifier(lsqr)",
+        "iter2": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=0.5)",
+        "iter3": "Negation-tagged Word(1-3)+CharWB(2-5) TF-IDF + LinearSVC + NB-SVM + Ridge + ComplementNB ensemble (C=0.5)"
+      }
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 82.45413,
+      "iter2": 82.79817,
+      "iter3": 82.91284,
+      "best_hl": 82.91284,
+      "methods": {
+        "iter1": "Word (1,2)-gram sublinear TF-IDF + RidgeClassifier(lsqr)",
+        "iter2": "Word(1-3)+CharWB(3-5) TF-IDF Ridge + NB-weighted Ridge + ComplementNB ensemble (alpha=0.5)",
+        "iter3": "Negation-tagged Word(1-3)+CharWB(2-5) TF-IDF + LinearSVC + NB-SVM + Ridge + ComplementNB ensemble (C=1.0)"
+      }
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 74.90477,
+      "iter2": 75.05851,
+      "iter3": 83.58567,
+      "best_hl": 83.58567,
+      "methods": {
+        "iter1": "First-order HMM + Viterbi with lowercase & word-signature backoff",
+        "iter2": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.2)",
+        "iter3": "Co-occurrence SVD(40) + Context-window + OOF-lexicon + LinearSVC/Ridge ensemble + BIO-Viterbi (C=1.0, tw=0.15)"
+      }
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 92.28899,
+      "iter2": 93.92285,
+      "iter3": 95.2658,
+      "best_hl": 95.2658,
+      "methods": {
+        "iter1": "First-order HMM + Viterbi with lowercase & word-signature backoff",
+        "iter2": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.2)",
+        "iter3": "Co-occurrence SVD(40) + Context-window + OOF-lexicon + LinearSVC/Ridge ensemble + BIO-Viterbi (C=0.5, tw=0.15)"
+      }
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 9.11162,
+      "iter2": 6.19013,
+      "iter3": 13.61332,
+      "best_hl": 13.61332,
+      "methods": {
+        "iter1": "First-order HMM + Viterbi with lowercase & word-signature backoff",
+        "iter2": "Context-window + OOF-lexicon FeatureHasher + RidgeClassifier(lsqr) + BIO-Viterbi (alpha=0.5, tw=0.0)",
+        "iter3": "Co-occurrence SVD(40) + Context-window + OOF-lexicon + LinearSVC/Ridge ensemble + BIO-Viterbi (C=0.5, tw=0.0)"
+      }
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 74.18567,
+      "iter2": 70.05293,
+      "iter3": 74.32818,
+      "best_hl": 74.32818,
+      "methods": {
+        "iter1": "Lexical/IDF overlap + TF-IDF cosine/hadamard + Ridge(lsqr)",
+        "iter2": "Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + Ridge(lsqr) & ExtraTrees ensemble",
+        "iter3": "LSA(64) + Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + LinearSVC/Ridge/ExtraTrees ensemble"
+      }
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 75.18841,
+      "iter2": 75.65217,
+      "iter3": 75.53623,
+      "best_hl": 75.65217,
+      "methods": {
+        "iter1": "Lexical/IDF overlap + TF-IDF cosine/hadamard + Ridge(lsqr)",
+        "iter2": "Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + Ridge(lsqr) & ExtraTrees ensemble",
+        "iter3": "LSA(64) + Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + LinearSVC/Ridge/ExtraTrees ensemble"
+      }
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 75.79818,
+      "iter2": 80.54807,
+      "iter3": 80.84265,
+      "best_hl": 80.84265,
+      "methods": {
+        "iter1": "Lexical/IDF overlap + TF-IDF cosine/hadamard + Ridge(lsqr)",
+        "iter2": "Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + Ridge(lsqr) & ExtraTrees ensemble",
+        "iter3": "LSA(64) + Soft-alignment + LCS + Word/CharWB TF-IDF + Cross-pairs + LinearSVC/Ridge/ExtraTrees ensemble"
+      }
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 26.87685,
+      "iter2": 30.12259,
+      "iter3": 31.39642,
+      "best_hl": 31.39642,
+      "methods": {
+        "iter1": "IDF sentence retrieval + proximity/answer-type span scoring",
+        "iter2": "Top-3 BM25/IDF sentences + supervised ExtraTrees/Ridge span F1-ranker",
+        "iter3": "BM25 + char-3gram soft match + boundary-aware ExtraTrees/RF/Ridge span ranker"
+      }
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 15.73088,
+      "iter2": 48.19583,
+      "iter3": 48.80353,
+      "best_hl": 48.80353,
+      "methods": {
+        "iter1": "IDF sentence retrieval + proximity/answer-type span scoring + train-dev null threshold",
+        "iter2": "Top-3 BM25/IDF sentences + supervised ExtraTrees/Ridge span F1-ranker + ExtraTrees null classifier",
+        "iter3": "BM25 + char-3gram soft match + boundary-aware ExtraTrees/RF/Ridge span ranker + ET/Ridge null classifier"
+      }
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 6.80292,
+      "iter2": 10.96365,
+      "iter3": 11.28154,
+      "best_hl": 11.28154,
+      "methods": {
+        "iter1": "IDF sentence retrieval + proximity/answer-type span scoring",
+        "iter2": "Top-3 BM25/IDF sentences + supervised ExtraTrees/Ridge span F1-ranker",
+        "iter3": "BM25 + char-3gram soft match + boundary-aware ExtraTrees/RF/Ridge span ranker"
+      }
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 19.154,
+      "iter2": 27.17577,
+      "iter3": 26.93101,
+      "best_hl": 27.17577,
+      "methods": {
+        "iter1": "IBM Model 1 (4 EM iters) + 3-gram Stupid Backoff LM + beam search",
+        "iter2": "Bidirectional IBM1 + Grow-Diag Phrase Table (len<=4) + 4-gram Stupid Backoff LM + Beam Search",
+        "iter3": "Bidirectional IBM1 (4 EM) + Grow-Diag Phrase Table + LexWeight + Local-Swap Beam Search (dev_w=(0.6, 0.3, 0.2, 0.2, 0.6))"
+      }
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 9.03746,
+      "iter2": 12.52727,
+      "iter3": 13.81937,
+      "best_hl": 13.81937,
+      "methods": {
+        "iter1": "IBM Model 1 (4 EM iters) + 3-gram Stupid Backoff LM + beam search",
+        "iter2": "Bidirectional IBM1 + Grow-Diag Phrase Table (len<=4) + 4-gram Stupid Backoff LM + Beam Search",
+        "iter3": "Bidirectional IBM1 (4 EM) + Grow-Diag Phrase Table + LexWeight + Local-Swap Beam Search (dev_w=(0.4, 0.2, 0.15, -0.1, 1.0))"
+      }
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 9.42716,
+      "iter2": 14.18737,
+      "iter3": 15.22448,
+      "best_hl": 15.22448,
+      "methods": {
+        "iter1": "IBM Model 1 (4 EM iters) + 3-gram Stupid Backoff LM + beam search",
+        "iter2": "Bidirectional IBM1 + Grow-Diag Phrase Table (len<=4) + 4-gram Stupid Backoff LM + Beam Search",
+        "iter3": "Bidirectional IBM1 (4 EM) + Grow-Diag Phrase Table + LexWeight + Local-Swap Beam Search (dev_w=(0.4, 0.2, 0.15, -0.1, 1.0))"
+      }
+    }
+  ],
+  "macro_avg": {
+    "iter1": 50.26679,
+    "iter2": 54.10035,
+    "iter3": 55.89128,
+    "best_hl": 55.91532
+  }
+}

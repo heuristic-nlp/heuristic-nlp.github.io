@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Word (1,2)-gram sublinear TF-IDF + Multinomial Naive Bayes (alpha=0.5)",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 90.19737
+  },
+  "elapsed_sec": 35.913
+}

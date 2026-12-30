@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Co-occurrence SVD(40) + Context-window + OOF-lexicon + LinearSVC/Ridge ensemble + BIO-Viterbi (C=1.0, tw=0.15)",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 83.58567,
+    "token_accuracy": 96.56509
+  },
+  "elapsed_sec": 172.14
+}

@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 EM + Greedy Word Translation",
+  "eval_split": "test_5pct_seed42",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 7.635,
+    "chrf": 39.649
+  },
+  "elapsed_sec": 489.2,
+  "notes": ""
+}

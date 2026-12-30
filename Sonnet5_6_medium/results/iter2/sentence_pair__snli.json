@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Hashed cross-unigram/bigram lexicalized features + overlap/IBM1 dense features, ridge (closed-form Cholesky)",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 77.43282
+  },
+  "elapsed_sec": 676.9
+}

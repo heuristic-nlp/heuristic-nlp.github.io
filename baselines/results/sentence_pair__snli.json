@@ -1,0 +1,12 @@
+{
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 0.92569
+  },
+  "elapsed_sec": 2999.7
+}

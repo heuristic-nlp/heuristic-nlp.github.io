@@ -1,0 +1,220 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Training-derived word alignment with combinatorial token matching; RBF kernel linear solve and extra-trees ensemble",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 79.26406353904281,
+    "spearman": 79.19880743251845,
+    "avg_corr": 79.23143548578062
+  },
+  "elapsed_sec": 21.814,
+  "internal_validation": {
+    "grid": [
+      {
+        "score": 76.39808272556483,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.93790969540606,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.15882385319124,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.30537797548797,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.82805395230604,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.15882385319124,
+        "gamma": 0.03,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.39808272556483,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.06942829666916,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 73.38138750003235,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.30537797548797,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 75.86042562295323,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 73.38138750003235,
+        "gamma": 0.03,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.39808272556483,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 75.52336657849004,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 72.03795954568764,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.30537797548797,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 75.49193301611818,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 72.03795954568764,
+        "gamma": 0.1,
+        "alpha": 1.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.39808272556483,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 72.71250395139992,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 62.678267720307325,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 4,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 76.30537797548797,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.0,
+        "threshold": 0.0
+      },
+      {
+        "score": 72.49458153842644,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 0.5,
+        "threshold": 0.0
+      },
+      {
+        "score": 62.678267720307325,
+        "gamma": 0.1,
+        "alpha": 10.0,
+        "tree_leaf": 12,
+        "kernel_weight": 1.0,
+        "threshold": 0.0
+      }
+    ],
+    "chosen": {
+      "gamma": 0.03,
+      "alpha": 1.0,
+      "tree_leaf": 4,
+      "kernel_weight": 0.5,
+      "threshold": 0.0
+    },
+    "num_dev": 1149,
+    "seed": 42
+  }
+}

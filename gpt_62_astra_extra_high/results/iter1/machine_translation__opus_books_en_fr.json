@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Retrieve the training translation by source-side unigram TF-IDF cosine",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 2.019544905503522,
+    "chrf": 15.761236665066455
+  },
+  "elapsed_sec": 12.84
+}

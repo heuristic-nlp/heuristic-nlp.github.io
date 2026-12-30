@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "NNLS-stacked extra-trees + RBF kernel ridges on similarity and lexical-difference features",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 83.39019,
+    "pearson": 83.37395,
+    "spearman": 83.40644
+  },
+  "elapsed_sec": 90.9
+}

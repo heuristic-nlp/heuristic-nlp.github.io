@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "TF-IDF word 1-2 + char 3-5 grams, NB log-ratio scaling, one-vs-rest ridge (closed-form Cholesky)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 80.61927
+  },
+  "elapsed_sec": 73.1
+}

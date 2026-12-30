@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "IDF sentence selection + proximity non-question span window",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 3.78883,
+    "em": 0.76667
+  },
+  "elapsed_sec": 8.489
+}

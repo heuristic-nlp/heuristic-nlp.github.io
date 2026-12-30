@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Closed-form ridge token classifier on contextual sparse features + Viterbi",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 82.72639,
+    "token_accuracy": 96.53709
+  },
+  "elapsed_sec": 40.4
+}

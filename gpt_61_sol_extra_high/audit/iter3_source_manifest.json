@@ -1,0 +1,7 @@
+{
+  "text_classification/iter3.py": "0756a62e2cfb22e32f33a91b1c98e78aec88a0b7bdd78190bfeaf06108c14e08",
+  "sequence_labeling/iter3.py": "b4d736060c433158933f146db4252642e40a8fd81a2fd220d6569f83e0c31ebe",
+  "sentence_pair/iter3.py": "8dbd0e3c9a4ddb90fe8743f0b2114ab32d7f0a23d6258fcb937d174612b45d18",
+  "extractive_qa/iter3.py": "b32203545e889e7f53e42bd131a5b1079fc825014a4a7d7e8b98dd82fe7ca132",
+  "machine_translation/iter3.py": "acb07968dac8934d43b4e6206c973364f5edce3fd0a3524545ee213fb8c4b1e2"
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Trigram HMM, transition lambdas=(0.05, 0.25, 0.7), rare-word threshold=2, selected on 10% internal train dev (entity_f1=0.7475)",
+  "eval_split": "test",
+  "num_train": 270,
+  "num_eval": 300,
+  "metrics": {
+    "token_accuracy": 0.71613,
+    "entity_f1": 0.28468
+  },
+  "elapsed_sec": 1.5
+}

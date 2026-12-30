@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "BM25 + char-3gram soft match + boundary-aware ExtraTrees/RF/Ridge span ranker + ET/Ridge null classifier",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "f1": 48.80353,
+    "em": 45.48977
+  },
+  "elapsed_sec": 1324.25
+}

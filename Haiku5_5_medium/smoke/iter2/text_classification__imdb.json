@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Binary unigram+bigram features (min_df=2) + multinomial NB (alpha=0.5), fit on train only",
+  "eval_split": "test",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "accuracy": 1.0
+  },
+  "elapsed_sec": 1.0
+}

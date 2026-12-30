@@ -1,0 +1,18 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Training-only unigram multinomial Naive Bayes",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 90.0657894736842
+  },
+  "elapsed_sec": 3.706,
+  "parameters": {
+    "alpha": 1.0,
+    "max_features": 180000,
+    "min_df": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Hypothesis-word + novel-word (not in premise) features, multinomial NB (alpha=1)",
+  "eval_split": "test",
+  "num_train": 299,
+  "num_eval": 296,
+  "metrics": {
+    "accuracy": 0.58784
+  },
+  "elapsed_sec": 2.9
+}

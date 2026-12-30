@@ -1,0 +1,13 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Out-of-Fold Lexicon + Contextual Affix/Shape Closed-Form Ridge + PMI-Transition Viterbi Decoder",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 94.77564
+  },
+  "elapsed_sec": 592.142
+}

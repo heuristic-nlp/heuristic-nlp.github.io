@@ -1,0 +1,13 @@
+{
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "em": 0.45333,
+    "f1": 0.58605
+  },
+  "elapsed_sec": 1567.2
+}

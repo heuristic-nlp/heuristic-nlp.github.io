@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Truncated-SVD Token Alignment + Multi-Granular IDF/PMI/LCS + Closed-Form Ridge & ExtraTrees OOF-Calibrated Ensemble",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 81.19909,
+    "pearson": 81.31981,
+    "spearman": 81.07837
+  },
+  "elapsed_sec": 88.531
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Lexical majority tag with three-character suffix backoff",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 92.1176370009404,
+    "entity_f1": 10.589812332439678
+  },
+  "elapsed_sec": 1.46
+}

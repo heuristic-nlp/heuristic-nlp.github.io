@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Four-sentence retrieval, start ranking and conditional end selection by expected token F1",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 45.62287447841346,
+    "em": 33.62346263008515
+  },
+  "elapsed_sec": 148.363
+}

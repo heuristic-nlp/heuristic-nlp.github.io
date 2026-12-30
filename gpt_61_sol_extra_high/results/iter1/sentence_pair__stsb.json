@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Exact ridge linear algebra on lexical overlap and number agreement",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 69.08069690189629,
+    "spearman": 69.25225087098563,
+    "avg_corr": 69.16647388644095
+  },
+  "elapsed_sec": 0.328
+}

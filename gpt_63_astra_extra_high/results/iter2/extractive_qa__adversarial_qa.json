@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "IDF sentence selection and supervised answer-start ranking with shape expansion",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 10.843764261787852,
+    "em": 6.466666666666667
+  },
+  "elapsed_sec": 24.77
+}

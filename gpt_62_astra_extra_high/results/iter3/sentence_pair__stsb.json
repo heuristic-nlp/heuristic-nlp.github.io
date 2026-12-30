@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Cross-sentence lexical interactions with exact ridge for inference; learned lexical alignment plus tree and kernel regression for similarity",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 73.51322821686641,
+    "pearson": 72.5927809832452,
+    "spearman": 74.4336754504876
+  },
+  "elapsed_sec": 10.56
+}

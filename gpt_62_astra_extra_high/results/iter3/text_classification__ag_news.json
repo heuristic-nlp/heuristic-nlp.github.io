@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Subword and lexical trigram log odds blended with averaged exact Cholesky ridge solutions",
+  "eval_split": "test",
+  "num_train": 120000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 90.64473684210526
+  },
+  "elapsed_sec": 65.4
+}

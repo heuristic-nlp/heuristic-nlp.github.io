@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "TF-IDF cosine + lexical overlap/bigram/casing/negation/char-ratio features, least-squares score + train-tuned threshold",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 0.74667,
+    "f1": 0.8186
+  },
+  "elapsed_sec": 2.0
+}

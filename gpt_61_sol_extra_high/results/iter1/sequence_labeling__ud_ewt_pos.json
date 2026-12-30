@@ -1,0 +1,29 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Count-smoothed lexical/suffix HMM with Viterbi; transition selected on internal training holdout",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 91.03769825456286
+  },
+  "elapsed_sec": 4.901,
+  "internal_validation": {
+    "transition_grid": [
+      0.0,
+      0.15,
+      0.35,
+      0.7
+    ],
+    "scores": [
+      0.8991030445951067,
+      0.9169158209458037,
+      0.927064471301638,
+      0.9282856781909293
+    ],
+    "chosen": 0.7,
+    "seed": 42
+  }
+}

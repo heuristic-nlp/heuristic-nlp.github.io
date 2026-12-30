@@ -1,0 +1,14 @@
+{
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "model": "microsoft/deberta-v3-base",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 0.91304,
+    "spearman": 0.91345,
+    "avg_corr": 0.91325
+  },
+  "elapsed_sec": 144.1
+}

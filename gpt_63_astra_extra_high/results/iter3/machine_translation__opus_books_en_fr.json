@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Bidirectional EM lexical probabilities, expanded phrase spans, trigram interpolation and two-token beam recombination",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 15.695509851320827
+  },
+  "elapsed_sec": 77.349
+}

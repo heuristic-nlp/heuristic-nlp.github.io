@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "BM25 retrieval + candidate span generator + Ridge(lsqr) F1 reranker",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 7.98182,
+    "em": 1.1
+  },
+  "elapsed_sec": 109.816
+}

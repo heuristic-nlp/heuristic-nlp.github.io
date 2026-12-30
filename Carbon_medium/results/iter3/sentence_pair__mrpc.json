@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Truncated-SVD Token Alignment + Multi-Granular IDF/PMI/LCS + Closed-Form Ridge & ExtraTrees OOF-Calibrated Ensemble",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 76.11594,
+    "f1": 82.36301
+  },
+  "elapsed_sec": 56.876
+}

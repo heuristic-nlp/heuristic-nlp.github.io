@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "Dense(28)+P+H+H_only+P_only+H_char TF-IDF + closed-form Ridge(lsqr, a=1.0)",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 64.47476,
+    "internal_dev_acc": 62.8
+  },
+  "elapsed_sec": 516.59
+}

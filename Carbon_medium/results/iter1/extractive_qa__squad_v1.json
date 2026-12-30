@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Train-IDF Okapi BM25 Sentence Retrieval + Anchor-Proximity Span Extractor",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 23.97582,
+    "em": 8.22138
+  },
+  "elapsed_sec": 20.919
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "PPMI-SVD Distributional Context Clusters + Two-Stage Stacked Closed-Form Ridge + Nonlocal Surface Consistency + BIO-PMI Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 21.80402,
+    "token_accuracy": 93.06232
+  },
+  "elapsed_sec": 377.29
+}

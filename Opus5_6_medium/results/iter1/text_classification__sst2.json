@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Multinomial Naive Bayes, binary word uni+bigrams",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 81.88073
+  },
+  "elapsed_sec": 1.3
+}

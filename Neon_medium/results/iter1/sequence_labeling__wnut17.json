@@ -1,0 +1,15 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "1st-order HMM + Shape OOV + Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 0.1146,
+    "token_accuracy": 0.92105
+  },
+  "elapsed_sec": 0.39,
+  "notes": ""
+}

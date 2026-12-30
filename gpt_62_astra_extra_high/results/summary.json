@@ -1,0 +1,150 @@
+{
+  "model_dir": "gpt_62_astra_extra_high",
+  "scale": "0-100",
+  "num_benchmarks": 15,
+  "num_runs": 45,
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 90.09210526315789,
+      "iter2": 90.73684210526316,
+      "iter3": 90.64473684210526,
+      "best_hl": 90.73684210526316
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 81.356,
+      "iter2": 86.82,
+      "iter3": 89.35600000000001,
+      "best_hl": 89.35600000000001
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 80.61926605504587,
+      "iter2": 82.11009174311926,
+      "iter3": 83.25688073394495,
+      "best_hl": 83.25688073394495
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 52.07717712497828,
+      "iter2": 77.18066432622197,
+      "iter3": 83.30666666666667,
+      "best_hl": 83.30666666666667
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 87.77795488961505,
+      "iter2": 93.58810871124571,
+      "iter3": 95.0506097074998,
+      "best_hl": 95.0506097074998
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 10.589812332439678,
+      "iter2": 5.810810810810811,
+      "iter3": 24.895771292435974,
+      "best_hl": 24.895771292435974
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 62.958061889250814,
+      "iter2": 67.97638436482086,
+      "iter3": 72.82166123778502,
+      "best_hl": 72.82166123778502
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 72.46376811594203,
+      "iter2": 75.65217391304347,
+      "iter3": 58.028985507246375,
+      "best_hl": 75.65217391304347
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 65.68450086232176,
+      "iter2": 76.82510454324503,
+      "iter3": 73.51322821686641,
+      "best_hl": 76.82510454324503
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 19.05938603503049,
+      "iter2": 35.39558227603059,
+      "iter3": 41.806979585629335,
+      "best_hl": 41.806979585629335
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 10.17845118203992,
+      "iter2": 45.55740240353314,
+      "iter3": 46.29727814056029,
+      "best_hl": 46.29727814056029
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 10.078966529088246,
+      "iter2": 8.661831577742454,
+      "iter3": 11.909911157258419,
+      "best_hl": 11.909911157258419
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 7.92833053218538,
+      "iter2": 17.2192319552146,
+      "iter3": 30.455483397217705,
+      "best_hl": 30.455483397217705
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 1.1946069087743842,
+      "iter2": 8.98847756680674,
+      "iter3": 13.82205338881778,
+      "best_hl": 13.82205338881778
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 2.019544905503522,
+      "iter2": 11.625465245347405,
+      "iter3": 16.494404144958494,
+      "best_hl": 16.494404144958494
+    }
+  ],
+  "macro_average": {
+    "iter1": 43.60519550835822,
+    "iter2": 52.27654476949635,
+    "iter3": 55.4440433345995,
+    "best_hl": 56.845854667621744
+  },
+  "best_hl_definition": "Per-benchmark maximum across the three official runs; its macro is the mean of those maxima."
+}

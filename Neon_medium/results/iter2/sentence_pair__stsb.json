@@ -1,0 +1,16 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "TF-IDF(A,B,|A-B|,A*B) + Char/Word/LCS/Neg/Num + Ridge",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 0.78567,
+    "spearman": 0.78306,
+    "avg_corr": 0.78437
+  },
+  "elapsed_sec": 6.52,
+  "notes": ""
+}

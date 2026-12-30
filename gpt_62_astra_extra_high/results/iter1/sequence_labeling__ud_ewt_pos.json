@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "Lexical majority tag with three-character suffix backoff",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 87.77795488961505
+  },
+  "elapsed_sec": 1.77
+}

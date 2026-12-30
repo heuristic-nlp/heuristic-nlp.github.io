@@ -1,0 +1,147 @@
+{
+  "benchmarks": [
+    {
+      "category": "text_classification",
+      "dataset": "ag_news",
+      "metric": "accuracy",
+      "iter1": 90.38158,
+      "iter2": 92.34211,
+      "iter3": 91.65789,
+      "best": 92.34211
+    },
+    {
+      "category": "text_classification",
+      "dataset": "imdb",
+      "metric": "accuracy",
+      "iter1": 86.3,
+      "iter2": 91.312,
+      "iter3": 92.336,
+      "best": 92.336
+    },
+    {
+      "category": "text_classification",
+      "dataset": "sst2",
+      "metric": "accuracy",
+      "iter1": 82.79817,
+      "iter2": 80.61927,
+      "iter3": 79.81651,
+      "best": 82.79817
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "conll2003",
+      "metric": "entity_f1",
+      "iter1": 72.49956,
+      "iter2": 81.72938,
+      "iter3": 82.50324,
+      "best": 82.50324
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "ud_ewt_pos",
+      "metric": "token_accuracy",
+      "iter1": 92.38065,
+      "iter2": 93.9906,
+      "iter3": 94.32135,
+      "best": 94.32135
+    },
+    {
+      "category": "sequence_labeling",
+      "dataset": "wnut17",
+      "metric": "entity_f1",
+      "iter1": 11.76471,
+      "iter2": 7.6412,
+      "iter3": 10.34762,
+      "best": 11.76471
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "snli",
+      "metric": "accuracy",
+      "iter1": 69.65594,
+      "iter2": 77.43282,
+      "iter3": 78.48127,
+      "best": 78.48127
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "mrpc",
+      "metric": "accuracy",
+      "iter1": 73.91304,
+      "iter2": 58.2029,
+      "iter3": 75.36232,
+      "best": 75.36232
+    },
+    {
+      "category": "sentence_pair",
+      "dataset": "stsb",
+      "metric": "avg_corr",
+      "iter1": 67.15671,
+      "iter2": 80.37485,
+      "iter3": 81.97714,
+      "best": 81.97714
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v1",
+      "metric": "f1",
+      "iter1": 25.53452,
+      "iter2": 30.20142,
+      "iter3": 51.06108,
+      "best": 51.06108
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "squad_v2",
+      "metric": "f1",
+      "iter1": 50.12222,
+      "iter2": 49.62243,
+      "iter3": 49.41704,
+      "best": 50.12222
+    },
+    {
+      "category": "extractive_qa",
+      "dataset": "adversarial_qa",
+      "metric": "f1",
+      "iter1": 6.80292,
+      "iter2": 7.0694,
+      "iter3": 11.98418,
+      "best": 11.98418
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "multi30k_en_de",
+      "metric": "bleu",
+      "iter1": 5.66082,
+      "iter2": 33.2172,
+      "iter3": 34.07633,
+      "best": 34.07633
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "iwslt2017_en_de",
+      "metric": "bleu",
+      "iter1": 1.85586,
+      "iter2": 15.22079,
+      "iter3": 19.44234,
+      "best": 19.44234
+    },
+    {
+      "category": "machine_translation",
+      "dataset": "opus_books_en_fr",
+      "metric": "bleu",
+      "iter1": 1.26489,
+      "iter2": 18.79713,
+      "iter3": 22.43927,
+      "best": 22.43927
+    }
+  ],
+  "macro_average": {
+    "iter1": 49.20611,
+    "iter2": 54.51823,
+    "iter3": 58.34824,
+    "best": 58.73412
+  },
+  "num_runs": 45,
+  "note": "best = per-dataset maximum over iterations, selected on eval scores"
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Position-biased IBM Model 1 EM alignment, consistent phrase extraction and monotone phrase decoding",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 17.2192319552146,
+    "chrf": 53.63894189058923
+  },
+  "elapsed_sec": 7.3
+}

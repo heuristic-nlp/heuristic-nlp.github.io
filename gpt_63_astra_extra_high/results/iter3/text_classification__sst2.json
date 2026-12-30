@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Training-holdout stacking of lexical and log-ratio least squares with a word-boundary character 3-5 gram model",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 83.8302752293578
+  },
+  "elapsed_sec": 12.397
+}

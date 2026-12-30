@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Trigram HMM with interpolated (0.1/0.3/0.6) transitions, shape-suffix emission backoff, second-order Viterbi",
+  "eval_split": "test",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "token_accuracy": 0.83991,
+    "entity_f1": 0.02936
+  },
+  "elapsed_sec": 0.2
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "snli",
+  "method": "TF-IDF(A,B,|A-B|,A*B) + Char/Word/LCS/Neg/Num + Ridge",
+  "eval_split": "test",
+  "num_train": 549367,
+  "num_eval": 9824,
+  "metrics": {
+    "accuracy": 0.7614
+  },
+  "elapsed_sec": 524.43,
+  "notes": ""
+}

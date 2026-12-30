@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "IDF sentence retrieval + question-type span heuristics nearest to question words",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 25.53452,
+    "exact_match": 17.64428
+  },
+  "elapsed_sec": 6.0
+}

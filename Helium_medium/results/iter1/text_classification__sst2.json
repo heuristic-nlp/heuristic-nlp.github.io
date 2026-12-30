@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Word TF-IDF (1-2g) + MultinomialNB(alpha=0.5)",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 82.22477
+  },
+  "elapsed_sec": 4.214
+}

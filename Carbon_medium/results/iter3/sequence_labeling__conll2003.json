@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "PPMI-SVD Distributional Context Clusters + Two-Stage Stacked Closed-Form Ridge + Nonlocal Surface Consistency + Train-Induced Auxiliary POS/Chunk Predictor + BIO-PMI Viterbi",
+  "eval_split": "test",
+  "num_train": 14041,
+  "num_eval": 3453,
+  "metrics": {
+    "entity_f1": 85.81713,
+    "token_accuracy": 96.96996
+  },
+  "elapsed_sec": 3341.273
+}

@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Degree-2 expanded TF-IDF/lexical features, closed-form ridge (lambda=0.1), threshold selected on 10% internal dev (dev acc=0.7623)",
+  "eval_split": "test",
+  "num_train": 3302,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 0.74783,
+    "f1": 0.8312
+  },
+  "elapsed_sec": 2.0
+}

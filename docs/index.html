@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heuristic-NLP: Can Agents Solve Natural Language Processing Without Neural Networks?</title>
+<meta name="description" content="Ten frontier coding agents write standalone, gradient-free programs for 15 classic NLP benchmarks. The best one recovers 76% of a fine-tuned Transformer's score.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Heuristic-NLP: Can Agents Solve Natural Language Processing Without Neural Networks?">
+<meta property="og:description" content="Ten coding agents, 15 NLP benchmarks, no neural networks, no gradients. The best pure code gets 76% of the way to a fine-tuned Transformer.">
+<meta name="theme-color" content="#ffffff">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ------------------------------------------------------------------
+   Heuristic-NLP project page
+   Colour system
+     blue   = the benchmark itself (page, the five task families)
+     ink    = the fine-tuned neural baseline
+     brand  = the ten agents, one hue per lab, darker = stronger model
+   ------------------------------------------------------------------ */
+:root {
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink2: #424245;
+  --ink3: #6e6e73;
+  --line: #e3e3e8;
+  --wash: #f5f5f7;
+  --blue: #0071e3;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+  --w: 1120px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: #b3d7ff; }
+a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+.wrap { max-width: var(--w); margin: 0 auto; padding: 0 28px; }
+@media (max-width: 600px) { .wrap { padding: 0 20px; } }
+
+/* ---------- top bar ---------- */
+.top { display: flex; justify-content: center; align-items: baseline; padding-top: 22px; padding-bottom: 22px; font-size: 15px; }
+.top .mark { font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+.top nav { display: flex; gap: 26px; }
+.top nav a { color: var(--ink2); text-decoration: none; }
+.top nav a:hover { color: var(--blue); }
+
+/* ---------- hero ---------- */
+.hero { padding-top: clamp(48px, 9vw, 120px); text-align: center; }
+h1 { margin: 0 auto; max-width: 18em; font-weight: 600; font-size: clamp(2.1rem, 5.2vw, 3.85rem); line-height: 1.08; letter-spacing: -0.028em; text-wrap: balance; }
+h1 .n { font-variant-numeric: tabular-nums; }
+.hero .sub { margin: 22px auto 0; max-width: 30em; font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.35; color: var(--ink3); }
+.cta { margin: 26px 0 0; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 15px; text-decoration: none; border: 1px solid var(--blue); }
+.btn.ghost { background: none; color: var(--blue); }
+.btn:hover { opacity: .85; }
+.reach { margin: clamp(44px, 7vw, 84px) auto 0; max-width: 880px; --reach: 76.28%; text-align: left; }
+.reach-top { position: relative; height: 24px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+.reach-top .mk { position: absolute; right: calc(100% - var(--reach)); white-space: nowrap; transition: opacity .5s 1.3s; }
+.reach-track { position: relative; height: 10px; background: var(--wash); border-radius: 5px; overflow: hidden; }
+.reach-fill { position: absolute; left: 0; top: 0; bottom: 0; width: var(--reach); background: var(--ink); border-radius: 5px; transition: width 1.6s cubic-bezier(.2, .7, .2, 1); }
+.reach-ends { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; color: var(--ink3); }
+html.js .hero:not(.go) .reach-fill { width: 0; }
+html.js .hero:not(.go) .reach-top .mk { opacity: 0; }
+.rules { list-style: none; padding: 0; }
+.rules s { position: relative; display: inline-block; text-decoration: none; white-space: nowrap; font-weight: 600; }
+.rules s::after { content: ""; position: absolute; left: -3px; right: -3px; top: 54%; height: 2px; background: var(--blue); transform-origin: left center; transition: transform .55s cubic-bezier(.6, 0, .2, 1); }
+.rules li:nth-child(1) s::after { transition-delay: .5s; }
+.rules li:nth-child(2) s::after { transition-delay: .75s; }
+.rules li:nth-child(3) s::after { transition-delay: 1s; }
+.rules li:nth-child(4) s::after { transition-delay: 1.25s; }
+
+/* ---------- sections ---------- */
+.sec { margin-top: clamp(72px, 10vw, 128px); }
+.sec > .wrap { position: relative; }
+
+.sec-head { text-align: center; margin-bottom: clamp(30px, 4.5vw, 52px); }
+h2 { margin: 0; font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.07; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance; }
+.sec-head p { margin: 14px auto 0; color: var(--ink3); max-width: 32em; font-size: clamp(1.05rem, 1.7vw, 1.25rem); line-height: 1.4; }
+
+figure { margin: 0; }
+figcaption { margin: 22px auto 0; font-size: 13px; line-height: 1.5; color: var(--ink3); text-align: center; }
+figcaption a { color: inherit; }
+.fig-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 22px; margin-bottom: 26px; }
+
+
+.seg { display: inline-flex; padding: 3px; gap: 2px; background: var(--wash); border-radius: 999px; }
+.seg button { border: 0; background: none; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.seg button:hover { color: var(--blue); }
+.seg button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.txt-btn { border: 0; background: none; padding: 6px 2px; font-size: 14px; color: var(--blue); cursor: pointer; }
+
+.labs { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.labs button { display: inline-flex; align-items: center; gap: 8px; border: 1px solid transparent; background: none; border-radius: 999px; padding: 5px 12px 5px 9px; font-size: 14px; cursor: pointer; }
+.labs button:hover { background: var(--wash); }
+.labs button[aria-pressed="true"] { border-color: var(--ink); }
+.sw { display: inline-flex; }
+.sw i { width: 9px; height: 9px; border-radius: 50%; margin-right: 2px; }
+
+
+.eb { margin: 0 auto 10px !important; font-size: 15px !important; font-weight: 600; color: var(--blue) !important; }
+.sec-head p { max-width: 36em; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 900px; margin: 0 auto; }
+.lane { background: var(--wash); border-radius: 18px; padding: 24px 26px 28px; }
+.lane h3, .setup h3 { margin: 0 0 16px; font-size: 15px; font-weight: 600; color: var(--ink3); }
+.lane.ours h3 { color: var(--ink); }
+.flow { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+.flow span { background: #fff; border-radius: 10px; padding: 11px 14px; font-size: 15px; text-align: center; color: var(--ink2); }
+.flow i { width: 1.5px; height: 18px; background: #c7c7cc; margin: 0 auto; }
+.flow .out { font-weight: 600; color: var(--ink); }
+.lane.ours .flow .out { background: var(--ink); color: #fff; }
+.setup { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 900px; margin: 0 auto; }
+.setup > div { background: var(--wash); border-radius: 18px; padding: 24px 26px 26px; }
+dl.tasks { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 9px 18px; font-size: 15px; }
+dl.tasks dt { font-weight: 600; }
+dl.tasks dd { margin: 0; color: var(--ink3); }
+.setup .rules { display: block; margin: 0; }
+.setup .rules li { line-height: 1.5; }
+.setup .rules s { font-size: 1.15rem; color: var(--ink); }
+html.js .rules:not(.go) s::after { transform: scaleX(0); }
+.setup .ok { margin: 14px 0 0; font-size: 14px; color: var(--ink3); }
+.steps3 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; max-width: 900px; margin: 0 auto; text-align: center; }
+.steps3 .st > b { display: block; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.steps3 .col { height: 170px; display: flex; align-items: flex-end; margin: 8px 0 14px; border-bottom: 1.5px solid var(--ink); }
+.steps3 .col i { display: block; width: 100%; height: var(--h); background: #C4562F; border-radius: 6px 6px 0 0; transform-origin: bottom; transition: transform .9s cubic-bezier(.2, .8, .2, 1); }
+.steps3 .st:nth-child(2) .col i { transition-delay: .25s; }
+.steps3 .st:nth-child(3) .col i { transition-delay: .5s; }
+.steps3 .st:nth-child(4) .col i { transition-delay: .75s; }
+html.js .steps3:not(.go) .col i { transform: scaleY(0); }
+.steps3 .ref .col i { background: #c7c7cc; }
+.steps3 h3 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+.steps3 p { margin: 0; font-size: 13.5px; line-height: 1.4; color: var(--ink3); }
+@media (max-width: 700px) { .vs, .setup { grid-template-columns: 1fr; } .steps3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; } .steps3 .col { height: 120px; } dl.tasks { grid-template-columns: 1fr; gap: 2px; } dl.tasks dd { margin-bottom: 8px; } }
+
+/* ---------- figure 1: the race ---------- */
+.race { --rowh: 40px; font-variant-numeric: tabular-nums; }
+.race-cols, .race .row { display: grid; grid-template-columns: 1.6rem 11.5rem minmax(0, 1fr) 8.5rem; column-gap: 14px; align-items: center; }
+.race-cols { font-size: 12.5px; color: var(--ink3); height: 26px; }
+.race-rows { position: relative; height: calc(var(--rowh) * 10); }
+.race .row { height: var(--rowh); }
+.race-rows .row {
+  position: absolute; left: 0; right: 0; top: 0;
+  transform: translateY(calc(var(--rank) * var(--rowh)));
+  transition: transform .8s cubic-bezier(.3, .7, .2, 1), opacity .3s;
+}
+.race .row.dim { opacity: .16; }
+.race .rk { font-size: 13px; color: var(--ink3); text-align: right; }
+.race .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.race .nm b { font-size: 15.5px; font-weight: 600; letter-spacing: -0.005em; }
+.race .nm small { margin-left: 8px; font-size: 12.5px; color: var(--ink3); }
+.race .track {
+  position: relative; align-self: stretch;
+  background: linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 25% 100%;
+  border-right: 1.5px solid var(--ink);
+}
+.race .bar {
+  position: absolute; left: 0; top: 50%; height: 22px; margin-top: -11px; border-radius: 0 4px 4px 0;
+  width: calc(var(--v) * 1%); background: var(--c);
+  transition: width .9s cubic-bezier(.2, .8, .2, 1);
+}
+.race .ref .bar { width: 100%; background: #c7c7cc; border-radius: 0; }
+.race .notch { position: absolute; top: 50%; height: 22px; margin-top: -11px; width: 2px; margin-left: -1px; background: #fff; opacity: 0; transition: opacity .35s .55s; }
+.race .n1 { left: calc(var(--p1) * 1%); }
+.race .n2 { left: calc(var(--p2) * 1%); }
+.race[data-state="1"] .n1, .race[data-state="2"] .n1, .race[data-state="3"] .n1,
+.race[data-state="2"] .n2, .race[data-state="3"] .n2 { opacity: .92; }
+.race .val { display: flex; justify-content: flex-end; align-items: baseline; gap: 10px; }
+.race .val b { font-size: 15.5px; font-weight: 700; }
+.race .val small { width: 3.3em; text-align: right; font-size: 13px; color: var(--ink3); }
+.race-cols .val span:last-child { width: 3.3em; text-align: right; }
+.race-cols.axis { align-items: start; height: 30px; }
+.race .ticks { position: relative; height: 100%; }
+.race .ticks i { position: absolute; top: 8px; font-style: normal; transform: translateX(-50%); }
+.race .ticks i:first-child { transform: none; }
+.race .ticks i:last-child { transform: translateX(-100%); color: var(--ink); font-weight: 600; white-space: nowrap; }
+.race.reset .bar, .race.reset .row, .race.reset .notch { transition: none; }
+@media (max-width: 720px) {
+  .race { --rowh: 54px; }
+  .race-cols, .race .row { grid-template-columns: 1.3rem minmax(0, 1fr) auto; column-gap: 10px; }
+  .race .row { grid-template-rows: 26px 18px; align-content: center; }
+  .race .rk { grid-row: 1 / 3; align-self: start; padding-top: 4px; text-align: left; }
+  .race .track { grid-column: 2 / 4; grid-row: 2; align-self: center; height: 14px; }
+  .race .bar, .race .notch { height: 14px; margin-top: -7px; }
+  .race .val { grid-column: 3; grid-row: 1; }
+  .race-cols span:nth-child(3) { display: none; }
+  .race-cols.axis { grid-template-columns: 1.3rem minmax(0, 1fr); }
+  .race-cols.axis span:nth-child(2), .race-cols.axis span:nth-child(4) { display: none; }
+  .race-cols.axis span:nth-child(3) { display: block; }
+}
+
+/* ---------- figure 2: inside the code ---------- */
+.walk { --dwell: 4200ms; }
+.walk-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 30px; }
+.walk-steps button {
+  position: relative; text-align: left; border: 0; border-top: 3px solid var(--line); background: none;
+  padding: 12px 0 0; font-size: 14.5px; line-height: 1.3; color: var(--ink3); cursor: pointer;
+}
+.walk-steps button b { display: block; font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+.walk-steps button::before { content: ""; position: absolute; left: 0; top: -3px; height: 3px; width: 0; background: var(--blue); }
+.walk-steps button.on { color: var(--ink); font-weight: 600; }
+.walk-steps button.on::before { width: 100%; }
+.walk.auto .walk-steps button.on::before { animation: dwell var(--dwell) linear; }
+@keyframes dwell { from { width: 0; } to { width: 100%; } }
+.walk-grid { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+.walk-in { margin: 0 0 22px; font-size: clamp(1.2rem, 2.1vw, 1.5rem); line-height: 1.25; font-weight: 600; letter-spacing: -0.02em; max-width: 21em; }
+.walk-in::before { content: "\201C"; }
+.walk-in::after { content: "\201D"; }
+.walk-body { min-height: 190px; }
+.walk-cap { margin: 18px 0 0; font-size: 15px; color: var(--ink3); min-height: 1.6em; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 13.5px/1.2 var(--mono); padding: 7px 10px; border-radius: 6px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+.s0 .chip { opacity: 0; transform: translateY(7px); transition: opacity .3s, transform .3s; transition-delay: calc(var(--i) * 60ms); }
+.s0.in .chip { opacity: 1; transform: none; }
+.chip i { display: block; position: relative; height: 4px; margin-top: 7px; background: var(--line); }
+.chip i::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); transition: transform .6s cubic-bezier(.2, .8, .2, 1); transition-delay: calc(var(--i) * 50ms); }
+.in .chip i::after { transform: scaleX(var(--wt)); }
+.chip.hot { border-color: var(--ink); }
+.chip.cold { color: var(--ink3); }
+
+.near { display: grid; gap: 10px; }
+.near div { display: grid; grid-template-columns: minmax(0, 1fr) 84px 2.6em; gap: 12px; align-items: center; font-size: 14.5px; line-height: 1.3; opacity: 0; transform: translateX(-8px); transition: opacity .35s, transform .35s; transition-delay: calc(var(--i) * 130ms); }
+.in .near div { opacity: 1; transform: none; }
+.near em { display: block; font-style: normal; font-size: 12.5px; font-weight: 600; color: var(--ink3); }
+.near i, .cls i { display: block; position: relative; height: 8px; background: var(--wash); }
+.near i::after, .cls i::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: var(--ink); transform-origin: left; transform: scaleX(0); transition: transform .7s cubic-bezier(.2, .8, .2, 1); transition-delay: calc(var(--i) * 130ms + 150ms); }
+.in .near i::after, .in .cls i::after { transform: scaleX(var(--wt)); }
+.near b, .cls b { font-size: 14px; font-variant-numeric: tabular-nums; text-align: right; }
+
+.cls { display: grid; gap: 14px; }
+.cls div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr) 2.6em; gap: 12px; align-items: center; font-size: 15px; }
+.cls i { height: 22px; }
+.cls div:not(.win) i::after { background: #c7c7cc; }
+.cls div:not(.win) { color: var(--ink3); }
+.cls .win span { font-weight: 700; }
+
+pre.code {
+  margin: 0; padding: 14px 0; background: #1d1d1f; color: #a1a1a6; overflow-x: auto; border-radius: 14px;
+  font: 13.5px/1.62 var(--mono); tab-size: 4;
+}
+pre.code .cb { display: block; padding: 9px 22px 9px 19px; border-left: 3px solid transparent; opacity: .45; cursor: pointer; transition: opacity .3s, background-color .3s, border-color .3s; }
+pre.code .cb.on { opacity: 1; color: #f5f5f7; background: rgba(255, 255, 255, .07); border-left-color: #2997ff; }
+pre.code .cm { color: #86868b; }
+pre.code .cb.on .cm { color: #a1a1a6; }
+pre.plain { padding: 22px 24px; color: #f5f5f7; }
+@media (max-width: 860px) {
+  .walk-grid { grid-template-columns: minmax(0, 1fr); }
+  .walk-steps { gap: 8px; }
+  .walk-steps button { font-size: 13px; }
+  .walk-body { min-height: 150px; }
+}
+
+/* ---------- figure 3: task families ---------- */
+.fams { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 26px; }
+.fam { border-top: 1px solid var(--line); padding-top: 14px; min-width: 0; }
+.fam h3 { margin: 0; font-size: 15px; font-weight: 600; color: var(--ink3); }
+.fam .big { font-size: clamp(2.4rem, 4vw, 3.1rem); line-height: 1.05; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); font-variant-numeric: tabular-nums; margin-top: 4px; }
+.fam .who { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--ink3); margin: 2px 0 12px; }
+.fam .who i { width: 9px; height: 9px; border-radius: 50%; background: var(--mc); }
+.fam .ds { font: 12px/1.4 var(--mono); color: var(--ink3); margin: 8px 0 10px; }
+.fam svg { display: block; overflow: visible; }
+.fam svg text { font-family: var(--sans); }
+.fam .g { stroke: var(--line); stroke-width: 1; }
+.fam .nnl { stroke: var(--ink); stroke-width: 1.5; }
+.fam .yl, .fam .xl, .fam .nnt { font-size: 11px; fill: var(--ink3); }
+.fam .nnt { fill: var(--ink); font-weight: 600; }
+.fam .area { fill: #86868b; opacity: 0; transition: opacity .9s .8s; }
+.fams.in .area { opacity: .09; }
+.ln .st { fill: none; stroke: var(--mc); stroke-width: 1.8; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s cubic-bezier(.4, 0, .2, 1) var(--d), opacity .2s, stroke-width .2s; }
+.ln.top .st { stroke-width: 3; }
+.fams.in .ln .st { stroke-dashoffset: 0; }
+.ln .hit { fill: none; stroke: transparent; stroke-width: 12; pointer-events: stroke; cursor: pointer; }
+.ln circle { fill: var(--mc); opacity: 0; transition: opacity .3s calc(var(--d) + 1.1s); }
+.fams.in .ln circle { opacity: 1; }
+.ln text { font-size: 11.5px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; opacity: 0; pointer-events: none; }
+.fams.hot .ln:not(.hot) .st, .fams.hot .ln:not(.hot) circle { opacity: .12; transition-delay: 0s; }
+.fams.hot .ln.hot .st { stroke-width: 3; }
+.fams.hot .ln.hot text { opacity: 1; }
+.mlegend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; margin-top: 26px; font-size: 13.5px; }
+.mlegend .lg { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; }
+.mlegend em { font-style: normal; color: var(--ink3); margin-right: 6px; }
+.mlegend button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid transparent; background: none; border-radius: 999px; padding: 3px 9px 3px 7px; cursor: pointer; }
+.mlegend button i { width: 9px; height: 9px; border-radius: 50%; background: var(--mc); }
+.mlegend button:hover, .mlegend button.hot { background: var(--wash); }
+.mlegend button[aria-pressed="true"] { border-color: var(--ink); }
+@media (max-width: 980px) { .fams { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .fams { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 18px; } }
+
+/* ---------- figure 4: the matrix ---------- */
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.mx { width: 100%; min-width: 900px; border-collapse: separate; border-spacing: 2px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.mx th { font-weight: 500; }
+.mx thead th { vertical-align: bottom; padding: 0 2px 8px; font-size: 12.5px; line-height: 1.2; color: var(--ink); }
+.mx thead th.mh { width: 7.6%; }
+.mx thead th.mh::after { content: ""; display: block; height: 4px; margin-top: 7px; background: var(--c); }
+.mx thead th.nnh::after { content: ""; display: block; height: 4px; margin-top: 7px; background: #c7c7cc; }
+.mx tbody th.dsn { position: sticky; left: 0; z-index: 1; text-align: left; white-space: nowrap; padding: 0 14px 0 10px; background: #fff; font: 12.5px/1 var(--mono); }
+.mx tbody th.dsn small { font-family: var(--sans); font-size: 11.5px; color: var(--ink3); margin-left: 8px; }
+.mx tr.famrow th { text-align: left; padding: 14px 0 4px; font-size: 13px; font-weight: 600; color: var(--ink); position: sticky; left: 0; }
+.mx td { height: 30px; text-align: center; padding: 0 4px; border-radius: 4px; }
+.mx td.c { background: var(--bg); color: var(--fg); transition: background-color .5s, color .5s; transition-delay: calc((var(--r) + var(--k)) * 26ms); }
+.mx td.c.topc { font-weight: 700; box-shadow: inset 0 0 0 1.5px var(--ink); }
+.mx td.nn { background: var(--wash); color: var(--ink); font-weight: 600; }
+.mx.pre td.c { background: #fff; color: transparent; box-shadow: none; }
+.mx.done td.c { transition-delay: 0s; }
+.mx tfoot th, .mx tfoot td { padding-top: 12px; height: 44px; font-weight: 700; font-size: 13.5px; border-top: 1px solid var(--ink); }
+.mx tfoot th { text-align: left; padding-left: 13px; position: sticky; left: 0; background: #fff; }
+.scale { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--ink3); }
+.scale i { width: 150px; height: 10px; background: linear-gradient(90deg, #EFF3FE, #1244E8); }
+
+details.all { text-align: center; }
+details.all summary { list-style: none; cursor: pointer; display: inline-block; }
+details.all summary::-webkit-details-marker { display: none; }
+details.all figure { margin-top: 36px; text-align: left; }
+
+/* ---------- reproduce + footer ---------- */
+.repro { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 6vw, 88px); align-items: start; }
+.repro p { margin: 14px 0 0; color: var(--ink2); max-width: 26em; }
+@media (max-width: 820px) { .repro { grid-template-columns: minmax(0, 1fr); } }
+footer { margin-top: clamp(72px, 10vw, 128px); padding: 56px 0 64px; background: var(--wash); text-align: center; font-size: 15px; color: var(--ink3); }
+footer p { margin: 0; }
+footer .ttl { font-size: clamp(1.2rem, 2.2vw, 1.6rem); font-weight: 600; letter-spacing: -0.015em; color: var(--ink); max-width: 28em; margin: 0 auto 14px; line-height: 1.2; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; transition-delay: 0s !important; animation-duration: .01ms !important; }
+}
+html.static *, html.static *::before, html.static *::after { transition: none !important; animation: none !important; }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <a class="mark" href="#top">Heuristic-NLP</a>
+</header>
+
+<main id="top">
+
+<section class="hero wrap" id="hero">
+  <h1>Heuristic-NLP:<br><span class="a">Can Agents Solve Natural Language Processing Without Neural Networks?</span></h1>
+  <p class="sub">Coding agents write plain programs for 15 NLP benchmarks, with no neural network and no gradient descent. The best reaches <span class="n" id="heroNum">76</span>% of a fine-tuned Transformer.</p>
+  <p class="cta">
+    <a class="btn" href="https://github.com/heuristic-nlp/heuristic-nlp.github.io">Code</a>
+    <a class="btn ghost" href="https://github.com/heuristic-nlp/heuristic-nlp.github.io/blob/main/BENCHMARK_PROMPT.md">Benchmark prompt</a>
+  </p>
+  <div class="reach" id="reach" role="img" aria-label="The best pure-code agent reaches 76.3% of the fine-tuned Transformer baseline.">
+    <div class="reach-top"><span class="mk">Opus 5.6</span></div>
+    <div class="reach-track"><i class="reach-fill"></i></div>
+    <div class="reach-ends"><span>0</span><span>Fine-tuned Transformer</span></div>
+  </div>
+</section>
+
+<noscript><p class="wrap" style="margin-top:48px">The figures on this page need JavaScript. The full leaderboard is also in the <a href="https://github.com/heuristic-nlp/heuristic-nlp.github.io#readme">README</a>.</p></noscript>
+
+
+
+
+
+
+
+
+<section class="sec" id="idea">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Motivation</p>
+      <h2>Learn by editing code,<br>not weights.</h2>
+      <p>Heuristic Learning replaces gradient descent with a coding agent that rewrites the program itself. It has beaten neural networks on Atari, ImageNet and Go. Language, where Transformers are strongest, was untested.</p>
+    </div>
+    <div class="vs">
+      <div class="lane">
+        <h3>Neural network</h3>
+        <div class="flow"><span>Training data</span><i></i><span>Gradient descent</span><i></i><span class="out">184M weights</span></div>
+      </div>
+      <div class="lane ours">
+        <h3>Pure code</h3>
+        <div class="flow"><span>Training data</span><i></i><span>Agent writes and revises</span><i></i><span class="out">A short program</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="setup">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Setup</p>
+      <h2>15 benchmarks. 10 agents.<br>3 rounds.</h2>
+      <p>Each agent works alone in a clean room. It sees only the training data, writes a standalone CPU program per task, then revises it twice. We compare against fine-tuned DeBERTa-v3 and Opus-MT on the same test sets.</p>
+    </div>
+    <div class="setup">
+      <div>
+        <h3>Five task families, three datasets each</h3>
+        <dl class="tasks">
+          <dt>Text classification</dt><dd>AG News, IMDb, SST-2</dd>
+          <dt>Sentence pairs</dt><dd>SNLI, MRPC, STS-B</dd>
+          <dt>Sequence labeling</dt><dd>CoNLL-2003, UD POS, WNUT-17</dd>
+          <dt>Machine translation</dt><dd>Multi30k, IWSLT-17, OPUS Books</dd>
+          <dt>Extractive QA</dt><dd>SQuAD 1.1, SQuAD 2.0, AdversarialQA</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Every program runs without</h3>
+        <ul class="rules" id="rules">
+          <li><s>neural networks</s></li>
+          <li><s>gradient descent</s></li>
+          <li><s>pretrained weights or lexicons</s></li>
+          <li><s>LLM calls at test time</s></li>
+        </ul>
+        <p class="ok">Allowed: counting, closed-form linear algebra, dynamic programming, search.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="leaderboard">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Result 1</p>
+      <h2>Every agent closes in.<br>None gets there.</h2>
+      <p>Each round, an agent rewrites its own programs. All ten improve from round 1 to round 3, and within each lab the stronger model finishes ahead. The best, Opus 5.6, reaches 76% of the Transformer.</p>
+    </div>
+    <figure>
+      <div class="fig-bar">
+        <div class="seg" id="raceSeg" role="group" aria-label="Round shown">
+          <button data-k="0" aria-pressed="false">Round 1</button>
+          <button data-k="1" aria-pressed="false">Round 2</button>
+          <button data-k="2" aria-pressed="false">Round 3</button>
+          <button data-k="3" aria-pressed="true">Best of 3</button>
+        </div>
+        <button class="txt-btn" id="raceReplay">Replay</button>
+        <div class="labs push" id="raceLabs" role="group" aria-label="Highlight one lab"></div>
+      </div>
+      <div class="race" id="race" data-state="0"></div>
+      <figcaption>Score as a share of the fine-tuned baseline (DeBERTa-v3, Opus-MT), mean of 15 benchmarks. Notches mark rounds 1 and 2.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sec" id="tasks">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Result 2</p>
+      <h2>Classification ties.<br>QA is a wall.</h2>
+      <p>The gap depends on the task. N-gram statistics nearly match a Transformer on classification. Translation climbs fastest as agents rediscover phrase-based MT. Finding an exact answer span stays below half.</p>
+    </div>
+    <figure>
+      <div class="fams" id="fams"></div>
+      <div class="mlegend" id="famLegend" role="group" aria-label="Highlight one agent"></div>
+      <figcaption>Share of the neural baseline after each round. One line per agent; the number is the best agent.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sec" id="matrix">
+  <div class="wrap">
+    <details class="all">
+      <summary><span class="btn ghost">All 150 results</span></summary>
+      <figure>
+        <div class="fig-bar">
+          <div class="seg" id="mxSeg" role="group" aria-label="Values shown">
+            <button data-v="share" aria-pressed="true">% of baseline</button>
+            <button data-v="score" aria-pressed="false">Score</button>
+          </div>
+        </div>
+        <div class="scroll" id="mx"></div>
+      </figure>
+    </details>
+  </div>
+</section>
+<section class="sec" id="code">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Example 1</p>
+      <h2>76 lines. 93.5% on AG News.</h2>
+      <p>Opus 5.6’s round-3 news classifier is 1.6 points behind a fine-tuned 184M-parameter DeBERTa. It counts n-grams and solves one linear system.</p>
+    </div>
+    <figure>
+      <div class="walk" id="walk">
+        <div class="walk-steps" role="group" aria-label="Steps of the classifier">
+          <button data-s="0"><b>1</b>Split into n-grams</button>
+          <button data-s="1"><b>2</b>Weigh by counting</button>
+          <button data-s="2"><b>3</b>Compare with training news</button>
+          <button data-s="3"><b>4</b>Solve exactly</button>
+        </div>
+        <div class="walk-grid">
+          <div class="walk-stage">
+            <p class="walk-in">NASA space telescope detects water vapor around a distant rocky exoplanet.</p>
+            <div class="walk-body" id="walkBody" aria-live="off"></div>
+            <p class="walk-cap" id="walkCap"></p>
+            <button class="txt-btn" id="walkPlay">Pause</button>
+          </div>
+<pre class="code" id="walkCode" aria-label="Condensed source of the classifier"><code><span class="cb" data-s="0"><span class="cm"># word 1-3-grams and character 3-5-grams, present or absent</span>
+v = CountVectorizer(binary=True, dtype=np.float32, **kw)
+X, Z = v.fit_transform(tr), v.transform(te)</span><span class="cb" data-s="1"><span class="cm"># weigh every n-gram by its Naive Bayes log-count ratio</span>
+for c in range(k):
+    p = np.asarray(X[y == c].sum(0))[0] + 1
+    q = np.asarray(X[y != c].sum(0))[0] + 1
+    R.append(np.log(p / p.sum() / (q / q.sum())))
+r = sp.diags(np.sqrt(np.mean(np.square(R), 0)))
+X, Z = normalize(X @ r), normalize(Z @ r)</span><span class="cb" data-s="2"><span class="cm"># similarity to training articles: word view + character view,
+# then a quadratic term so pairs of clues reinforce each other</span>
+K = G[0][i] * (1 - cw)
+K += G[1][i] * cw
+if qw: K += qw * 4 * K * K</span><span class="cb" data-s="3"><span class="cm"># one exact Cholesky solve per block; no gradient steps anywhere</span>
+K[np.diag_indices(len(K))] += lam
+S[h] = S[h] + Kt @ I2.chol_solve(K, T - mu) + mu
+return {h: s.argmax(1) for h, s in S.items()}</span></code></pre>
+        </div>
+      </div>
+      <figcaption>Real code, condensed from <a href="https://github.com/heuristic-nlp/heuristic-nlp.github.io/blob/main/Opus5_6_medium/text_classification/iter3.py">iter3.py</a>. The example values are illustrative.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="sec" id="rounds">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eb">Example 2</p>
+      <h2>Three rounds of translation.</h2>
+      <p>On Multi30k English to German, Opus 5.6 moves from word-by-word translation to a full phrase-based system. Fine-tuned Opus-MT scores 44.4 BLEU.</p>
+    </div>
+    <figure>
+      <div class="steps3" id="steps3">
+        <div class="st" style="--h:46.0%"><b><span class="num" data-to="20.4">20.4</span></b><div class="col"><i></i></div><h3>Round 1</h3><p>IBM Model 1 alignment, bigram language model, word-by-word beam search</p></div>
+        <div class="st" style="--h:80.1%"><b><span class="num" data-to="35.6">35.6</span></b><div class="col"><i></i></div><h3>Round 2</h3><p>Phrase table from HMM alignment, 4-gram language model, stack decoder, tuned weights</p></div>
+        <div class="st" style="--h:80.7%"><b><span class="num" data-to="35.8">35.8</span></b><div class="col"><i></i></div><h3>Round 3</h3><p>Adds lexicalised reordering, a class language model and stem back-off</p></div>
+        <div class="st ref" style="--h:100%"><b>44.4</b><div class="col"><i></i></div><h3>Opus-MT</h3><p>Fine-tuned neural model, 74M parameters</p></div>
+      </div>
+      <figcaption>BLEU on the Multi30k test set. Method descriptions are the agent’s own, shortened.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="cta"><a class="btn" href="https://github.com/heuristic-nlp/heuristic-nlp.github.io">Code</a><a class="btn ghost" href="https://github.com/heuristic-nlp/heuristic-nlp.github.io/blob/main/BENCHMARK_PROMPT.md">Benchmark prompt</a></p>
+    <p style="margin:24px 0 0;font-size:14px;color:var(--ink3);text-align:center;">Chengsong Huang, Hongyang Du, Shunri Zheng, Tong Zheng, Yicheng He, Zongxia Li <span style="opacity:.75;">(alphabetical order)</span></p>
+  </div>
+</footer>
+
+<script id="data" type="application/json">
+{
+"models":[
+{"id":"Opus5_6_medium","name":"Opus 5.6","lab":"Anthropic","effort":"medium","color":"#C4562F"},
+{"id":"Sonnet5_6_medium","name":"Sonnet 5.6","lab":"Anthropic","effort":"medium","color":"#DE8361"},
+{"id":"Haiku5_5_medium","name":"Haiku 5.5","lab":"Anthropic","effort":"medium","color":"#EFB9A3"},
+{"id":"Carbon_medium","name":"Carbon","lab":"Gemini","effort":"medium","color":"#4B50E0"},
+{"id":"Hydrogen_medium","name":"Hydrogen","lab":"Gemini","effort":"medium","color":"#7468EC"},
+{"id":"Neon_medium","name":"Neon","lab":"Gemini","effort":"medium","color":"#9C82F0"},
+{"id":"Helium_medium","name":"Helium","lab":"Gemini","effort":"medium","color":"#C6B2F6"},
+{"id":"gpt_63_astra_extra_high","name":"GPT 6.3 Astra","lab":"OpenAI","effort":"extra high","color":"#0A7F61"},
+{"id":"gpt_62_astra_extra_high","name":"GPT 6.2 Astra","lab":"OpenAI","effort":"extra high","color":"#22AE88"},
+{"id":"gpt_61_sol_extra_high","name":"GPT 6.1 Sol","lab":"OpenAI","effort":"extra high","color":"#8CD6C0"}
+],
+"families":[
+{"id":"text_classification","name":"Text classification","color":"#0B2A8A"},
+{"id":"sentence_pair","name":"Sentence pairs","color":"#1244E8"},
+{"id":"sequence_labeling","name":"Sequence labeling","color":"#3D8DF5"},
+{"id":"machine_translation","name":"Machine translation","color":"#0C93B5"},
+{"id":"extractive_qa","name":"Extractive QA","color":"#7385AD"}
+],
+"tasks":[
+{"ds":"ag_news","fam":"text_classification","metric":"Accuracy","nn":95.132,"s":[[90.23684,92.28947,93.5],[90.38158,92.34211,91.65789],[90.039,90.395,90.645],[90.19737,92.98684,93.09211],[92.64474,92.65789,93.09211],[92.5,92.842,92.829],[90.5,93.03947,92.71053],[89.57895,93.01316,92.76316],[90.09211,90.73684,90.64474],[90.06579,92.76316,92.63158]]},
+{"ds":"imdb","fam":"text_classification","metric":"Accuracy","nn":96.16,"s":[[86.456,91.808,91.82],[86.3,91.312,92.336],[81.028,86.48,86.292],[87.304,91.816,92.336],[90.396,91.452,91.736],[90.212,91.704,91.604],[87.376,90.156,91.52],[82.876,91.676,91.668],[81.356,86.82,89.356],[81.4,91.176,91.824]]},
+{"ds":"sst2","fam":"text_classification","metric":"Accuracy","nn":95.757,"s":[[81.88073,82.68349,83.60092],[82.79817,80.61927,79.81651],[81.307,81.766,82.683],[82.22477,84.05963,84.63303],[82.45413,82.79817,82.91284],[82.454,83.83,83.83],[82.22477,81.76606,83.83028],[80.9633,84.28899,83.83028],[80.61927,82.11009,83.25688],[80.61927,80.84862,83.1422]]},
+{"ds":"conll2003","fam":"sequence_labeling","metric":"Entity F1","nn":92.297,"s":[[73.72874,82.72639,83.69352],[72.49956,81.72938,82.50324],[71.911,72.732,72.114],[67.2856,84.20282,85.81713],[74.90477,75.05851,83.58567],[69.131,79.147,83.27],[72.53731,75.36705,80.37882],[54.78174,75.94409,83.9167],[52.07718,77.18066,83.30667],[63.96769,78.26324,82.17041]]},
+{"ds":"ud_ewt_pos","fam":"sequence_labeling","metric":"Token acc.","nn":98.187,"s":[[92.30493,94.40504,94.83143],[92.38065,93.9906,94.32135],[91.488,92.181,92.134],[90.72288,94.77564,95.13828],[92.28899,93.92285,95.2658],[91.655,93.688,94.568],[90.38416,93.45262,93.00231],[89.70272,91.3286,95.05858],[87.77795,93.58811,95.05061],[91.0377,93.3251,93.50841]]},
+{"ds":"wnut17","fam":"sequence_labeling","metric":"Entity F1","nn":56.697,"s":[[11.2835,21.31246,24.50495],[11.76471,7.6412,10.34762],[7.376,8.151,8.553],[6.44172,18.7234,21.80402],[9.11162,6.19013,13.61332],[11.46,0.369,3.704],[2.42424,4.0,5.93286],[10.6412,16.97613,21.68508],[10.58981,5.81081,24.89577],[10.42584,0.91408,19.74345]]},
+{"ds":"snli","fam":"sentence_pair","metric":"Accuracy","nn":92.569,"s":[[70.55171,79.71295,79.52972],[69.65594,77.43282,78.48127],[70.735,70.287,70.307],[50.89577,79.8351,80.3237],[74.18567,70.05293,74.32818],[71.702,76.14,79.326],[50.06107,73.26954,64.47476],[51.80171,74.19585,76.40472],[62.95806,67.97638,72.82166],[69.9715,78.49145,79.40757]]},
+{"ds":"mrpc","fam":"sentence_pair","metric":"Accuracy","nn":88.116,"s":[[73.62319,76.81159,76.63768],[73.91304,58.2029,75.36232],[72.87,74.667,74.783],[74.6087,76.98551,76.11594],[75.18841,75.65217,75.53623],[73.565,76.928,76.0],[72.4058,75.36232,75.07246],[73.85507,76.81159,78.08696],[72.46377,75.65217,58.02899],[74.26087,76.11594,74.49275]]},
+{"ds":"stsb","fam":"sentence_pair","metric":"Avg. corr.","nn":91.325,"s":[[74.47165,82.07126,83.39019],[67.15671,80.37485,81.97714],[71.306,71.002,70.883],[71.58226,81.02679,81.19909],[75.79818,80.54807,80.84265],[69.617,78.437,78.305],[72.02826,76.70671,79.54285],[70.95787,80.01165,82.15734],[65.6845,76.8251,73.51323],[69.16647,79.05797,79.23144]]},
+{"ds":"squad_v1","fam":"extractive_qa","metric":"F1","nn":93.651,"s":[[35.68037,53.63231,56.16243],[25.53452,30.20142,51.06108],[11.95,20.449,22.995],[23.97582,39.03393,44.49475],[26.87685,30.12259,31.39642],[20.438,36.593,38.022],[9.76865,25.0993,28.81134],[18.75286,37.89137,45.62287],[19.05939,35.39558,41.80698],[20.43646,36.83363,36.44024]]},
+{"ds":"squad_v2","fam":"extractive_qa","metric":"F1","nn":87.989,"s":[[50.45303,50.63075,53.48275],[50.12222,49.62243,49.41704],[6.452,10.166,37.1],[48.78361,48.31094,52.3987],[15.73088,48.19583,48.80353],[23.748,20.322,21.221],[42.26142,24.41738,49.20594],[11.09929,48.98574,51.64604],[10.17845,45.5574,46.29728],[48.27176,46.39829,50.09686]]},
+{"ds":"adversarial_qa","fam":"extractive_qa","metric":"F1","nn":58.605,"s":[[8.47855,14.61208,15.08473],[6.80292,7.0694,11.98418],[4.144,9.885,10.579],[8.09734,11.85676,10.10226],[6.80292,10.96365,11.28154],[7.828,9.175,9.624],[3.78883,7.98182,7.98555],[4.24247,10.84376,11.78198],[10.07897,8.66183,11.90991],[3.85473,9.7533,9.96882]]},
+{"ds":"multi30k_en_de","fam":"machine_translation","metric":"BLEU","nn":44.377,"s":[[20.41987,35.55669,35.80241],[5.66082,33.2172,34.07633],[14.944,17.399,20.107],[31.13253,33.9291,33.94383],[19.154,27.17577,26.93101],[1.62,6.078,29.822],[1.71502,28.16418,30.85035],[9.08634,26.47253,29.98229],[7.92833,17.21923,30.45548],[9.43017,26.16397,27.56084]]},
+{"ds":"iwslt2017_en_de","fam":"machine_translation","metric":"BLEU","nn":34.094,"s":[[8.32476,20.48066,20.61985],[1.85586,15.22079,19.44234],[8.597,9.514,10.074],[16.00915,16.83502,18.27557],[9.03746,12.52727,13.81937],[4.26,7.941,14.596],[4.8044,9.69981,14.37262],[7.70484,15.0651,13.49729],[1.19461,8.98848,13.82205],[7.59754,10.0688,11.14711]]},
+{"ds":"opus_books_en_fr","fam":"machine_translation","metric":"BLEU","nn":28.656,"s":[[9.1944,22.42282,23.04812],[1.26489,18.79713,22.43927],[8.035,9.744,10.992],[17.33859,19.06257,20.89901],[9.42716,14.18737,15.22448],[7.635,13.293,15.501],[8.37779,9.92948,14.21307],[7.73335,16.23407,15.69551],[2.01954,11.62547,16.4944],[8.85708,13.72639,14.86315]]}
+]
+}
+</script>
+<script>
+(function () {
+  'use strict';
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var M = D.models, F = D.families, T = D.tasks;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var STATIC = !!window.__STATIC || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (window.__STATIC) document.documentElement.classList.add('static');
+
+  function mean(a) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i]; return s / a.length; }
+  function best(a) { return Math.max.apply(null, a); }
+
+  /* ---- derived statistics (k = 0,1,2 for rounds 1-3; k = 3 for best of 3) ---- */
+  M.forEach(function (m, mi) {
+    m.score = []; m.share = [];
+    for (var k = 0; k < 4; k++) {
+      var v = T.map(function (t) { return k < 3 ? t.s[mi][k] : best(t.s[mi]); });
+      m.score.push(mean(v));
+      m.share.push(mean(v.map(function (x, ti) { return x / T[ti].nn * 100; })));
+    }
+  });
+  var NN_AVG = mean(T.map(function (t) { return t.nn; }));
+  var LEADER = M.reduce(function (a, b) { return b.share[3] > a.share[3] ? b : a; });
+
+  /* ---- helpers ---- */
+  function tween(el, to, o) {
+    o = o || {};
+    var dec = o.dec || 0, suf = o.suf || '', dur = STATIC ? 0 : (o.dur == null ? 900 : o.dur);
+    var from = parseFloat(el.dataset.v || '0');
+    el.dataset.v = to;
+    cancelAnimationFrame(el._raf);
+    if (!dur) { el.textContent = to.toFixed(dec) + suf; return; }
+    var t0 = performance.now();
+    (function step(now) {
+      var t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+      el.textContent = (t < 1 ? from + (to - from) * e : to).toFixed(dec) + suf;
+      if (t < 1) el._raf = requestAnimationFrame(step);
+    })(t0);
+  }
+  function onView(el, fn, th) {
+    if (STATIC || !('IntersectionObserver' in window)) { fn(); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); fn(); } });
+    }, { threshold: th == null ? 0.25 : th });
+    io.observe(el);
+  }
+
+  /* ================= hero ================= */
+  (function () {
+    var hero = $('#hero'), num = $('#heroNum');
+    $('#reach').style.setProperty('--reach', LEADER.share[3].toFixed(2) + '%');
+    $('#reach .mk').textContent = LEADER.name;
+    var target = Math.round(LEADER.share[3]);
+    if (STATIC) { num.textContent = target; hero.classList.add('go'); return; }
+    num.textContent = '0';
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        hero.classList.add('go');
+        tween(num, target, { dur: 1600 });
+      });
+    });
+  })();
+
+  onView($('#rules'), function () { $('#rules').classList.add('go'); }, 0.6);
+  onView($('#steps3'), function () { $('#steps3').classList.add('go'); }, 0.4);
+
+  /* ================= figure 1: the race ================= */
+  (function () {
+    var host = $('#race'), seg = $$('#raceSeg button'), labsEl = $('#raceLabs');
+    var st = { k: 3, lab: null, timers: [] };
+
+    var labs = [];
+    M.forEach(function (m) { if (labs.indexOf(m.lab) < 0) labs.push(m.lab); });
+    labsEl.innerHTML = labs.map(function (l) {
+      return '<button data-lab="' + l + '" aria-pressed="false"><span class="sw">' +
+        M.filter(function (m) { return m.lab === l; }).map(function (m) { return '<i style="background:' + m.color + '"></i>'; }).join('') +
+        '</span>' + l + '</button>';
+    }).join('');
+
+    host.innerHTML =
+      '<div class="race-cols" aria-hidden="true"><span></span><span>Agent</span><span></span><span class="val"><span>share</span><span>score</span></span></div>' +
+      '<div class="row ref"><span class="rk"></span><span class="nm"><b>Fine-tuned Transformer</b></span>' +
+        '<span class="track"><i class="bar"></i></span><span class="val"><b>100%</b><small>' + NN_AVG.toFixed(2) + '</small></span></div>' +
+      '<div class="race-rows">' + M.map(function (m, mi) {
+        return '<div class="row" data-mi="' + mi + '" data-lab="' + m.lab + '" style="--c:' + m.color + ';--v:0;--rank:' + mi +
+          ';--p1:' + m.share[0].toFixed(3) + ';--p2:' + m.share[1].toFixed(3) + '">' +
+          '<span class="rk"></span><span class="nm"><b>' + m.name + '</b><small>' + m.lab + '</small></span>' +
+          '<span class="track"><i class="bar"></i><i class="notch n1"></i><i class="notch n2"></i></span>' +
+          '<span class="val"><b class="sh"></b><small class="sc"></small></span></div>';
+      }).join('') + '</div>' +
+      '<div class="race-cols axis" aria-hidden="true"><span></span><span></span><span class="ticks"><i style="left:0">0</i><i style="left:25%">25</i><i style="left:50%">50</i><i style="left:75%">75</i><i style="left:100%">100% of baseline</i></span><span></span></div>';
+    var rows = $$('.race-rows .row', host);
+
+    function set(k, instant) {
+      st.k = k;
+      host.dataset.state = k;
+      var order = M.map(function (m, i) { return i; }).sort(function (a, b) { return M[b].share[k] - M[a].share[k]; });
+      order.forEach(function (mi, rank) {
+        var r = rows[mi], m = M[mi];
+        r.style.setProperty('--rank', rank);
+        r.style.setProperty('--v', m.share[k].toFixed(3));
+        $('.rk', r).textContent = rank + 1;
+        tween($('.sh', r), m.share[k], { dec: 1, suf: '%', dur: instant ? 0 : 900 });
+        tween($('.sc', r), m.score[k], { dec: 2, dur: instant ? 0 : 900 });
+      });
+      seg.forEach(function (b) { b.setAttribute('aria-pressed', String(+b.dataset.k === k)); });
+    }
+    function stop() { st.timers.forEach(clearTimeout); st.timers = []; }
+    function play() {
+      stop();
+      if (STATIC) { set(3, true); return; }
+      host.classList.add('reset');
+      host.dataset.state = 0;
+      rows.forEach(function (r) {
+        r.style.setProperty('--v', 0);
+        $('.sh', r).dataset.v = 0; $('.sc', r).dataset.v = 0;
+      });
+      void host.offsetWidth;
+      host.classList.remove('reset');
+      set(0);
+      st.timers = [1, 2, 3].map(function (k) { return setTimeout(function () { set(k); }, 600 + k * 1700); });
+    }
+
+    seg.forEach(function (b) { b.addEventListener('click', function () { stop(); set(+b.dataset.k); }); });
+    $('#raceReplay').addEventListener('click', play);
+    labsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      st.lab = st.lab === b.dataset.lab ? null : b.dataset.lab;
+      $$('button', labsEl).forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.lab === st.lab)); });
+      rows.forEach(function (r) { r.classList.toggle('dim', !!st.lab && r.dataset.lab !== st.lab); });
+    });
+
+    /* start hidden at round-1 order, then play once in view */
+    (function () {
+      var order = M.map(function (m, i) { return i; }).sort(function (a, b) { return M[b].share[0] - M[a].share[0]; });
+      order.forEach(function (mi, rank) { rows[mi].style.setProperty('--rank', rank); $('.rk', rows[mi]).textContent = rank + 1; });
+    })();
+    onView(host, play, 0.3);
+  })();
+
+  /* ================= figure 2: inside the code ================= */
+  (function () {
+    var W = {
+      grams: [['NASA', 4.1], ['space telescope', 4.5], ['detects', 2.3], ['water vapor', 2.9], ['around a', 0.2], ['distant', 1.4], ['exoplanet', 4.8], ['tele', 3.1], ['plan', 3.4]],
+      near: [['Sci/Tech', 'Hubble telescope confirms icy planet orbiting nearby dwarf star', 0.89],
+             ['Sci/Tech', 'NASA probe finds traces of water vapor in upper atmosphere', 0.84],
+             ['World', 'International space agency announces joint launch schedule', 0.31]],
+      cls: [['Sci/Tech', 0.91], ['World', 0.14], ['Business', 0.05], ['Sports', 0.02]],
+      caps: [
+        'Split into word and character n-grams.',
+        'Weigh each n-gram by counting. No training.',
+        'Compare with every training article.',
+        'One exact solve. Pick the top score.'
+      ]
+    };
+    var root = $('#walk'), body = $('#walkBody'), cap = $('#walkCap'), playBtn = $('#walkPlay');
+    var btns = $$('.walk-steps button', root), blocks = $$('#walkCode .cb');
+    var st = { s: 0, auto: false, timer: null };
+    var dwell = parseInt(getComputedStyle(root).getPropertyValue('--dwell'), 10) || 4200;
+
+    function render() {
+      var s = st.s, h = '';
+      btns.forEach(function (b, i) { b.classList.toggle('on', i === s); b.setAttribute('aria-pressed', String(i === s)); });
+      blocks.forEach(function (c) { c.classList.toggle('on', +c.dataset.s === s); });
+      cap.textContent = W.caps[s];
+      if (s === 0) {
+        h = '<div class="chips">' + W.grams.map(function (g, i) { return '<span class="chip" style="--i:' + i + '">' + g[0] + '</span>'; }).join('') + '</div>';
+      } else if (s === 1) {
+        h = '<div class="chips">' + W.grams.map(function (g, i) {
+          return '<span class="chip' + (g[1] >= 2.5 ? ' hot' : g[1] < 1 ? ' cold' : '') + '" style="--i:' + i + ';--wt:' + (g[1] / 5).toFixed(2) + '">' + g[0] + '<i></i></span>';
+        }).join('') + '</div>';
+      } else if (s === 2) {
+        h = '<div class="near">' + W.near.map(function (n, i) {
+          return '<div style="--i:' + i + ';--wt:' + n[2] + '"><span><em>' + n[0] + '</em>' + n[1] + '</span><i></i><b>' + n[2].toFixed(2) + '</b></div>';
+        }).join('') + '</div>';
+      } else {
+        h = '<div class="cls">' + W.cls.map(function (c, i) {
+          return '<div class="' + (i === 0 ? 'win' : '') + '" style="--i:' + i + ';--wt:' + c[1] + '"><span>' + c[0] + '</span><i></i><b>' + c[1].toFixed(2) + '</b></div>';
+        }).join('') + '</div>';
+      }
+      body.className = 'walk-body s' + s;
+      body.innerHTML = h;
+      if (STATIC) { body.classList.add('in'); return; }
+      requestAnimationFrame(function () { requestAnimationFrame(function () { body.classList.add('in'); }); });
+    }
+    function setAuto(on) {
+      st.auto = on && !STATIC;
+      clearInterval(st.timer);
+      root.classList.toggle('auto', st.auto);
+      playBtn.textContent = st.auto ? 'Pause' : 'Play';
+      if (st.auto) st.timer = setInterval(function () { st.s = (st.s + 1) % 4; render(); }, dwell);
+    }
+    function go(s) { st.s = s; setAuto(false); render(); }
+
+    btns.forEach(function (b) { b.addEventListener('click', function () { go(+b.dataset.s); }); });
+    blocks.forEach(function (c) { c.addEventListener('click', function () { go(+c.dataset.s); }); });
+    playBtn.addEventListener('click', function () {
+      if (st.auto) { setAuto(false); } else { setAuto(true); render(); }
+    });
+    if (STATIC) playBtn.hidden = true;
+    render();
+    setAuto(false);
+    onView(root, function () { setAuto(true); render(); }, 0.35);
+  })();
+
+  /* ================= figure 3: task families ================= */
+  (function () {
+    var host = $('#fams'), legend = $('#famLegend');
+    var st = { pin: null, w: 0 };
+    var stats = F.map(function (f) {
+      var ts = T.filter(function (t) { return t.fam === f.id; });
+      var per = M.map(function (m, mi) {
+        return {
+          mi: mi,
+          r: [0, 1, 2].map(function (k) { return mean(ts.map(function (t) { return t.s[mi][k] / t.nn * 100; })); }),
+          best: mean(ts.map(function (t) { return best(t.s[mi]) / t.nn * 100; }))
+        };
+      });
+      var top = per.reduce(function (a, b) { return b.best > a.best ? b : a; });
+      return { f: f, ts: ts, per: per, top: top, env: [0, 1, 2].map(function (k) { return best(per.map(function (p) { return p.r[k]; })); }) };
+    });
+
+    host.innerHTML = stats.map(function (s, fi) {
+      return '<div class="fam" data-fi="' + fi + '" style="--c:' + s.f.color + '">' +
+        '<h3>' + s.f.name + '</h3>' +
+        '<div class="big"><span class="num">0</span>%</div>' +
+        '<div class="who" style="--mc:' + M[s.top.mi].color + '"><i></i>' + M[s.top.mi].name + '</div>' +
+        '<div class="plot"></div></div>';
+    }).join('');
+
+    function svg(s, fi, w) {
+      var h = 214, L = 26, R = 10, Tp = 18, B = 24;
+      var x = function (k) { return L + 6 + k * (w - L - R - 12) / 2; };
+      var y = function (v) { return Tp + (1 - v / 100) * (h - Tp - B); };
+      var o = '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + s.f.name +
+        ': best agent ' + M[s.top.mi].name + ' reaches ' + s.top.best.toFixed(1) + '% of the neural baseline.">';
+      [0, 25, 50, 75].forEach(function (v) { o += '<line class="g" x1="' + L + '" x2="' + (w - R) + '" y1="' + y(v) + '" y2="' + y(v) + '"/>'; });
+      [0, 50, 100].forEach(function (v) { o += '<text class="yl" x="' + (L - 7) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>'; });
+      o += '<path class="area" d="M' + x(0) + ',' + y(s.env[0]) + 'L' + x(1) + ',' + y(s.env[1]) + 'L' + x(2) + ',' + y(s.env[2]) + 'L' + x(2) + ',' + y(0) + 'L' + x(0) + ',' + y(0) + 'Z"/>';
+      o += '<line class="nnl" x1="' + L + '" x2="' + (w - R) + '" y1="' + y(100) + '" y2="' + y(100) + '"/>';
+      if (fi === 0) o += '<text class="nnt" x="' + L + '" y="' + (y(100) - 7) + '">Transformer</text>';
+      s.per.slice().sort(function (a, b) { return a.best - b.best; }).forEach(function (p, i) {
+        var m = M[p.mi];
+        var d = p.r.map(function (v, k) { return (k ? 'L' : 'M') + x(k).toFixed(1) + ',' + y(v).toFixed(1); }).join('');
+        o += '<g class="ln' + (p === s.top ? ' top' : '') + '" data-mi="' + p.mi + '" style="--mc:' + m.color + ';--d:' + (fi * 120 + i * 35) + 'ms">' +
+          '<path class="hit" d="' + d + '"/><path class="st" d="' + d + '" pathLength="1"/>' +
+          '<circle cx="' + x(2).toFixed(1) + '" cy="' + y(p.r[2]).toFixed(1) + '" r="' + (p === s.top ? 3.8 : 2.6) + '"/>' +
+          '<text x="' + (x(2) - 8).toFixed(1) + '" y="' + (y(p.r[2]) - 9).toFixed(1) + '" text-anchor="end">' + m.name + ' ' + p.r[2].toFixed(0) + '%</text></g>';
+      });
+      ['Round 1', '2', '3'].forEach(function (t, k) {
+        o += '<text class="xl" x="' + x(k) + '" y="' + (h - 5) + '" text-anchor="' + (k === 0 ? 'start' : k === 2 ? 'end' : 'middle') + '"' + (k === 0 ? ' dx="-6"' : k === 2 ? ' dx="6"' : '') + '>' + t + '</text>';
+      });
+      return o + '</svg>';
+    }
+    function draw() {
+      var first = $('.fam .plot', host), w = Math.round(first.getBoundingClientRect().width);
+      if (!w || w === st.w) return;
+      st.w = w;
+      $$('.fam', host).forEach(function (el, fi) { $('.plot', el).innerHTML = svg(stats[fi], fi, w); });
+      hot(null);
+    }
+    function hot(mi) {
+      var v = mi == null ? st.pin : mi;
+      host.classList.toggle('hot', v != null);
+      $$('.ln', host).forEach(function (g) { g.classList.toggle('hot', +g.dataset.mi === v); });
+      $$('button', legend).forEach(function (b) {
+        b.classList.toggle('hot', +b.dataset.mi === v);
+        b.setAttribute('aria-pressed', String(+b.dataset.mi === st.pin));
+      });
+    }
+
+    var labs = [];
+    M.forEach(function (m) { if (labs.indexOf(m.lab) < 0) labs.push(m.lab); });
+    legend.innerHTML = labs.map(function (l) {
+      return '<span class="lg"><em>' + l + '</em>' + M.map(function (m, mi) {
+        return m.lab === l ? '<button data-mi="' + mi + '" aria-pressed="false" style="--mc:' + m.color + '"><i></i>' + m.name + '</button>' : '';
+      }).join('') + '</span>';
+    }).join('');
+
+    host.addEventListener('pointerover', function (e) { var g = e.target.closest('.ln'); if (g) hot(+g.dataset.mi); });
+    host.addEventListener('pointerout', function (e) { if (e.target.closest('.ln')) hot(null); });
+    host.addEventListener('click', function (e) {
+      var g = e.target.closest('.ln'); if (!g) return;
+      st.pin = st.pin === +g.dataset.mi ? null : +g.dataset.mi; hot(null);
+    });
+    legend.addEventListener('pointerover', function (e) { var b = e.target.closest('button'); if (b) hot(+b.dataset.mi); });
+    legend.addEventListener('pointerout', function (e) { if (e.target.closest('button')) hot(null); });
+    legend.addEventListener('focusin', function (e) { var b = e.target.closest('button'); if (b) hot(+b.dataset.mi); });
+    legend.addEventListener('focusout', function () { hot(null); });
+    legend.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      st.pin = st.pin === +b.dataset.mi ? null : +b.dataset.mi; hot(null);
+    });
+
+    draw();
+    if ('ResizeObserver' in window) new ResizeObserver(function () { requestAnimationFrame(draw); }).observe(host);
+    else window.addEventListener('resize', draw);
+    onView(host, function () {
+      host.classList.add('in');
+      $$('.fam', host).forEach(function (el, fi) {
+        setTimeout(function () { tween($('.num', el), Math.round(stats[fi].top.best), { dur: 1100 }); }, STATIC ? 0 : fi * 120);
+      });
+      if (STATIC) $$('.fam', host).forEach(function (el, fi) { $('.num', el).textContent = Math.round(stats[fi].top.best); });
+    }, 0.05);
+  })();
+
+  /* ================= figure 4: the matrix ================= */
+  (function () {
+    var host = $('#mx'), seg = $$('#mxSeg button');
+    var order = M.map(function (m, i) { return i; }).sort(function (a, b) { return M[b].share[3] - M[a].share[3]; });
+    function heat(p) {
+      var t = Math.max(0, Math.min(1, p / 100)), e = 0.06 + 0.94 * Math.pow(t, 1.35);
+      var a = [255, 255, 255], b = [60, 130, 210];
+      var c = a.map(function (x, i) { return Math.round(x + (b[i] - x) * e); });
+      return 'rgb(' + c.join(',') + ')' + ';--fg:' + (e > 0.78 ? '#fff' : 'var(--ink)');
+    }
+    var h = '<table class="mx pre"><thead><tr><th></th><th class="nnh">Transformer</th>' +
+      order.map(function (mi) { return '<th class="mh" style="--c:' + M[mi].color + '">' + M[mi].name + '</th>'; }).join('') + '</tr></thead><tbody>';
+    var r = 0;
+    F.forEach(function (f) {
+      h += '<tr class="famrow"><th colspan="' + (order.length + 2) + '" style="--c:' + f.color + '">' + f.name + '</th></tr>';
+      T.filter(function (t) { return t.fam === f.id; }).forEach(function (t) {
+        var bs = t.s.map(best), top = best(bs);
+        h += '<tr><th class="dsn" scope="row" style="--c:' + f.color + '">' + t.ds + '<small>' + t.metric + '</small></th><td class="nn">' + t.nn.toFixed(2) + '</td>';
+        order.forEach(function (mi, k) {
+          var sh = bs[mi] / t.nn * 100;
+          h += '<td class="c' + (Math.abs(bs[mi] - top) < 1e-9 ? ' topc' : '') + '" style="--r:' + r + ';--k:' + k + ';--bg:' + heat(sh) +
+            '" data-share="' + sh.toFixed(1) + '" data-score="' + bs[mi].toFixed(2) + '">' + sh.toFixed(1) + '</td>';
+        });
+        h += '</tr>'; r++;
+      });
+    });
+    h += '</tbody><tfoot><tr><th scope="row">Mean of 15</th><td class="nnm">' + NN_AVG.toFixed(2) + '</td>' +
+      order.map(function (mi) { return '<td data-share="' + M[mi].share[3].toFixed(1) + '" data-score="' + M[mi].score[3].toFixed(2) + '">' + M[mi].share[3].toFixed(1) + '</td>'; }).join('') +
+      '</tr></tfoot></table>';
+    host.innerHTML = h;
+    var table = $('table', host);
+    seg.forEach(function (b) {
+      b.addEventListener('click', function () {
+        seg.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        $$('[data-share]', table).forEach(function (td) { td.textContent = td.dataset[b.dataset.v]; });
+      });
+    });
+    $('details.all').addEventListener('toggle', function () {
+      table.classList.remove('pre');
+      setTimeout(function () { table.classList.add('done'); }, STATIC ? 0 : 1600);
+    });
+    if (window.__OPEN) $('details.all').open = true;
+  })();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "model": "Helsinki-NLP/opus-mt-en-de",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 44.377,
+    "chrf": 69.584
+  },
+  "elapsed_sec": 169.7
+}

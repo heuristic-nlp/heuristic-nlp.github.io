@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "squad_v2",
+  "method": "Passage-disjoint training of a randomized-tree expected-F1 span reranker, with sentence, clause and null candidates",
+  "eval_split": "validation",
+  "num_train": 130319,
+  "num_eval": 11873,
+  "metrics": {
+    "f1": 46.29727814056029,
+    "em": 43.594710688115896
+  },
+  "elapsed_sec": 148.37
+}

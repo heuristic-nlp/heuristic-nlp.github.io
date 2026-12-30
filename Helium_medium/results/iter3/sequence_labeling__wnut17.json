@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Discriminative Hashed-Feature Ridge(lsqr, a=1.0) + BIO Viterbi(ts=0.02)",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 5.93286,
+    "token_accuracy": 92.58784,
+    "internal_dev_score": 30.66202
+  },
+  "elapsed_sec": 31.95
+}

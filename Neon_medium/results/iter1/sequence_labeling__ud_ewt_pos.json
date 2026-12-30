@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "ud_ewt_pos",
+  "method": "1st-order HMM + Shape OOV + Viterbi",
+  "eval_split": "test",
+  "num_train": 12544,
+  "num_eval": 2077,
+  "metrics": {
+    "token_accuracy": 0.91655
+  },
+  "elapsed_sec": 2.21,
+  "notes": ""
+}

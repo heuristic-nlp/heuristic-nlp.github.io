@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "multi30k_en_de",
+  "method": "Bidirectional IBM Model 1 EM + Grow-Diag-Final Phrase Table (4-gram) + Bigram LM Monotone Beam Search",
+  "eval_split": "test",
+  "num_train": 29000,
+  "num_eval": 1000,
+  "metrics": {
+    "bleu": 31.13253,
+    "chrf": 61.20224
+  },
+  "elapsed_sec": 72.909
+}

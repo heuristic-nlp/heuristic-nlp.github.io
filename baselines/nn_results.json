@@ -1,0 +1,193 @@
+{
+  "extractive_qa/adversarial_qa": {
+    "category": "extractive_qa",
+    "dataset": "adversarial_qa",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "validation",
+    "num_train": 30000,
+    "num_eval": 3000,
+    "metrics": {
+      "em": 0.45333,
+      "f1": 0.58605
+    },
+    "elapsed_sec": 1567.2
+  },
+  "extractive_qa/squad_v1": {
+    "category": "extractive_qa",
+    "dataset": "squad_v1",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "validation",
+    "num_train": 87599,
+    "num_eval": 10570,
+    "metrics": {
+      "em": 0.8789,
+      "f1": 0.93651
+    },
+    "elapsed_sec": 4105.2
+  },
+  "extractive_qa/squad_v2": {
+    "category": "extractive_qa",
+    "dataset": "squad_v2",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "validation",
+    "num_train": 130319,
+    "num_eval": 11873,
+    "metrics": {
+      "em": 0.85025,
+      "f1": 0.87989
+    },
+    "elapsed_sec": 3739.9
+  },
+  "machine_translation/iwslt2017_en_de": {
+    "category": "machine_translation",
+    "dataset": "iwslt2017_en_de",
+    "model": "Helsinki-NLP/opus-mt-en-de",
+    "eval_split": "test",
+    "num_train": 205977,
+    "num_eval": 8079,
+    "metrics": {
+      "bleu": 34.094,
+      "chrf": 60.434
+    },
+    "elapsed_sec": 1237.4
+  },
+  "machine_translation/multi30k_en_de": {
+    "category": "machine_translation",
+    "dataset": "multi30k_en_de",
+    "model": "Helsinki-NLP/opus-mt-en-de",
+    "eval_split": "test",
+    "num_train": 29000,
+    "num_eval": 1000,
+    "metrics": {
+      "bleu": 44.377,
+      "chrf": 69.584
+    },
+    "elapsed_sec": 169.7
+  },
+  "machine_translation/opus_books_en_fr": {
+    "category": "machine_translation",
+    "dataset": "opus_books_en_fr",
+    "model": "Helsinki-NLP/opus-mt-en-fr",
+    "eval_split": "test_5pct_seed42",
+    "num_train": 114376,
+    "num_eval": 6355,
+    "metrics": {
+      "bleu": 28.656,
+      "chrf": 53.827
+    },
+    "elapsed_sec": 987.9
+  },
+  "sentence_pair/mrpc": {
+    "category": "sentence_pair",
+    "dataset": "mrpc",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 3668,
+    "num_eval": 1725,
+    "metrics": {
+      "accuracy": 0.88116,
+      "f1": 0.91251
+    },
+    "elapsed_sec": 101.9
+  },
+  "sentence_pair/snli": {
+    "category": "sentence_pair",
+    "dataset": "snli",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 549367,
+    "num_eval": 9824,
+    "metrics": {
+      "accuracy": 0.92569
+    },
+    "elapsed_sec": 2999.7
+  },
+  "sentence_pair/stsb": {
+    "category": "sentence_pair",
+    "dataset": "stsb",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "validation",
+    "num_train": 5749,
+    "num_eval": 1500,
+    "metrics": {
+      "pearson": 0.91304,
+      "spearman": 0.91345,
+      "avg_corr": 0.91325
+    },
+    "elapsed_sec": 144.1
+  },
+  "sequence_labeling/conll2003": {
+    "category": "sequence_labeling",
+    "dataset": "conll2003",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 14041,
+    "num_eval": 3453,
+    "metrics": {
+      "entity_f1": 0.92297,
+      "token_accuracy": 0.98441
+    },
+    "elapsed_sec": 189.2
+  },
+  "sequence_labeling/ud_ewt_pos": {
+    "category": "sequence_labeling",
+    "dataset": "ud_ewt_pos",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 12544,
+    "num_eval": 2077,
+    "metrics": {
+      "token_accuracy": 0.98187
+    },
+    "elapsed_sec": 190.9
+  },
+  "sequence_labeling/wnut17": {
+    "category": "sequence_labeling",
+    "dataset": "wnut17",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 3394,
+    "num_eval": 1287,
+    "metrics": {
+      "entity_f1": 0.56697,
+      "token_accuracy": 0.95452
+    },
+    "elapsed_sec": 63.0
+  },
+  "text_classification/ag_news": {
+    "category": "text_classification",
+    "dataset": "ag_news",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 120000,
+    "num_eval": 7600,
+    "metrics": {
+      "accuracy": 0.95132
+    },
+    "elapsed_sec": 1423.1
+  },
+  "text_classification/imdb": {
+    "category": "text_classification",
+    "dataset": "imdb",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "test",
+    "num_train": 25000,
+    "num_eval": 25000,
+    "metrics": {
+      "accuracy": 0.9616
+    },
+    "elapsed_sec": 2342.4
+  },
+  "text_classification/sst2": {
+    "category": "text_classification",
+    "dataset": "sst2",
+    "model": "microsoft/deberta-v3-base",
+    "eval_split": "validation",
+    "num_train": 67349,
+    "num_eval": 872,
+    "metrics": {
+      "accuracy": 0.95757
+    },
+    "elapsed_sec": 751.0
+  }
+}

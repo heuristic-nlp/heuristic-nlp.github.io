@@ -1,0 +1,16 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Concat TF-IDF + Overlap/Cosine + Ridge",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "pearson": 0.69519,
+    "spearman": 0.69714,
+    "avg_corr": 0.69617
+  },
+  "elapsed_sec": 1.65,
+  "notes": ""
+}

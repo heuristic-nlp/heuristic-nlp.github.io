@@ -1,0 +1,13 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "ag_news",
+  "method": "Binary unigram+bigram features (min_df=2) + multinomial NB; alpha=0.05 selected on 10% internal train dev (dev acc=0.9123)",
+  "eval_split": "test",
+  "num_train": 108000,
+  "num_eval": 7600,
+  "metrics": {
+    "accuracy": 0.90645
+  },
+  "elapsed_sec": 9.6
+}

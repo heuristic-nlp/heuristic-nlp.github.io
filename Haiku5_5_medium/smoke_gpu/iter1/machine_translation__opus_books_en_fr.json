@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "IBM Model 1 (4 EM iterations) lexical table + word-by-word argmax translation (monotone, no LM)",
+  "eval_split": "test",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "bleu": 0.01926,
+    "chrf": 0.22991
+  },
+  "elapsed_sec": 2.0
+}

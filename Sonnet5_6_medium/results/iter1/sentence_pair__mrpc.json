@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Ridge on word-overlap/length features",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 73.91304,
+    "f1": 81.75182
+  },
+  "elapsed_sec": 1.5
+}

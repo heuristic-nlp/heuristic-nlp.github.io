@@ -1,0 +1,13 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Unigram count features + multinomial Naive Bayes (Laplace alpha=1), fit on train only",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 0.81307
+  },
+  "elapsed_sec": 0.6
+}

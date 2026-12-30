@@ -1,0 +1,15 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "iwslt2017_en_de",
+  "method": "Bidir IBM2 + 4-Feat PhraseTable(1-5g) + Truecaser + Local-Swap Beam Decoder",
+  "eval_split": "test",
+  "num_train": 205977,
+  "num_eval": 8079,
+  "metrics": {
+    "bleu": 14.596,
+    "chrf": 47.793
+  },
+  "elapsed_sec": 413.44,
+  "notes": "dev_cfg=(0.45, 0.9, 1.0), dev_bleu=8.86"
+}

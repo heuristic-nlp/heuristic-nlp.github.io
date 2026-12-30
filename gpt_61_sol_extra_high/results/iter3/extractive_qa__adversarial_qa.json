@@ -1,0 +1,41 @@
+{
+  "iteration": 3,
+  "category": "extractive_qa",
+  "dataset": "adversarial_qa",
+  "method": "Broad vectorized 24-token span search with learned question-boundary association and batched extra-trees F1 ranking",
+  "eval_split": "validation",
+  "num_train": 30000,
+  "num_eval": 3000,
+  "metrics": {
+    "f1": 9.968824415251348,
+    "exact_match": 3.4666666666666663
+  },
+  "elapsed_sec": 551.937,
+  "internal_validation": {
+    "grid": [
+      {
+        "f1": 11.848630115037887,
+        "prior_blend": 0.0,
+        "null_threshold": -1000000000.0
+      },
+      {
+        "f1": 12.218839098707633,
+        "prior_blend": 0.02,
+        "null_threshold": -1000000000.0
+      },
+      {
+        "f1": 11.583102702312292,
+        "prior_blend": 0.06,
+        "null_threshold": -1000000000.0
+      }
+    ],
+    "chosen_prior_blend": 0.02,
+    "chosen_null_threshold": -1000000000.0,
+    "num_dev": 850,
+    "validation_balance": "natural training distribution",
+    "train_candidate_oracle_f1": 86.84187410951345,
+    "max_span_tokens": 24,
+    "inference_candidates": 384,
+    "seed": 42
+  }
+}

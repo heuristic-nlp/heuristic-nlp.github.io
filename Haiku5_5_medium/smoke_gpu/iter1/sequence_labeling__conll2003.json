@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "conll2003",
+  "method": "Bigram HMM: word/shape-suffix emission counts + tag bigram transitions, Viterbi decoding",
+  "eval_split": "test",
+  "num_train": 300,
+  "num_eval": 300,
+  "metrics": {
+    "token_accuracy": 0.84554,
+    "entity_f1": 0.36345
+  },
+  "elapsed_sec": 0.2
+}

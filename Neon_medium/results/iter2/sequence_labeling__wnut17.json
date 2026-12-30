@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Context-Window FeatureHash + Multi-output Ridge + BIO-Viterbi",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "entity_f1": 0.00369,
+    "token_accuracy": 0.92584
+  },
+  "elapsed_sec": 12.26,
+  "notes": ""
+}

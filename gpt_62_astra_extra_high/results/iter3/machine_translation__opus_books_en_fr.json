@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Phrase beam search with a target bigram LM and a high-similarity translation memory, selected by train-held-out corpus BLEU",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 16.494404144958494,
+    "chrf": 43.039675486397165
+  },
+  "elapsed_sec": 108.49
+}

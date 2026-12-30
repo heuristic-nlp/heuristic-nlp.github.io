@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Smoothed lexical, shape and neighboring-word evidence with tag-bigram Viterbi decoding",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 91.06181072069761,
+    "entity_f1": 5.810810810810811
+  },
+  "elapsed_sec": 2.96
+}

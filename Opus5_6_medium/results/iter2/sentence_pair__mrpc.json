@@ -1,0 +1,14 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Extra-trees + RBF kernel ridge on overlap/alignment/SVD similarity features",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 76.81159,
+    "f1": 83.10811
+  },
+  "elapsed_sec": 28.9
+}

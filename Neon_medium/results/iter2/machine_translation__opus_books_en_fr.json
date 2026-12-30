@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Bidir IBM1 + Phrase Table(1-4g) + Trigram LM + Beam DP Decoder",
+  "eval_split": "test_5pct_seed42",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 13.293,
+    "chrf": 41.789
+  },
+  "elapsed_sec": 314.28,
+  "notes": ""
+}

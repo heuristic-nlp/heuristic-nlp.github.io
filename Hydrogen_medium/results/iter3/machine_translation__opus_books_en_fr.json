@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "machine_translation",
+  "dataset": "opus_books_en_fr",
+  "method": "Bidirectional IBM1 (4 EM) + Grow-Diag Phrase Table + LexWeight + Local-Swap Beam Search (dev_w=(0.4, 0.2, 0.15, -0.1, 1.0))",
+  "eval_split": "test",
+  "num_train": 114376,
+  "num_eval": 6355,
+  "metrics": {
+    "bleu": 15.22448,
+    "chrf": 41.92397
+  },
+  "elapsed_sec": 456.79
+}

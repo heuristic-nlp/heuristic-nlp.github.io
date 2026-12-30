@@ -1,0 +1,18 @@
+{
+  "iteration": 1,
+  "category": "text_classification",
+  "dataset": "sst2",
+  "method": "Training-only unigram multinomial Naive Bayes",
+  "eval_split": "validation",
+  "num_train": 67349,
+  "num_eval": 872,
+  "metrics": {
+    "accuracy": 80.61926605504587
+  },
+  "elapsed_sec": 0.716,
+  "parameters": {
+    "alpha": 1.0,
+    "max_features": 180000,
+    "min_df": 2
+  }
+}

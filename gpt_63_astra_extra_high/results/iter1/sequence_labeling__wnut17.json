@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "sequence_labeling",
+  "dataset": "wnut17",
+  "method": "Lexical majority tags backed off to case, suffix and token class",
+  "eval_split": "test",
+  "num_train": 3394,
+  "num_eval": 1287,
+  "metrics": {
+    "token_accuracy": 92.27152261263572,
+    "entity_f1": 10.641200545702592
+  },
+  "elapsed_sec": 0.654
+}

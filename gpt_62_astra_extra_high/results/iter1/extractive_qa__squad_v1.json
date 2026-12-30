@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Extract the sentence with the highest IDF-weighted question overlap",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 19.05938603503049,
+    "em": 0.26490066225165565
+  },
+  "elapsed_sec": 3.95
+}

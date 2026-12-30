@@ -1,0 +1,15 @@
+{
+  "iteration": 2,
+  "category": "sentence_pair",
+  "dataset": "stsb",
+  "method": "Relation-specific lexical Bayes for NLI; randomized trees on string similarity and weighted overlap for paraphrase and STS",
+  "eval_split": "validation",
+  "num_train": 5749,
+  "num_eval": 1500,
+  "metrics": {
+    "avg_corr": 76.82510454324503,
+    "pearson": 76.8714575923895,
+    "spearman": 76.77875149410055
+  },
+  "elapsed_sec": 2.28
+}

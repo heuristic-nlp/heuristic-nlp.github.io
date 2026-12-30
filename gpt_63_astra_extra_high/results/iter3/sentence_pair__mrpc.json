@@ -1,0 +1,14 @@
+{
+  "iteration": 3,
+  "category": "sentence_pair",
+  "dataset": "mrpc",
+  "method": "Bidirectional IDF soft token alignment and normalized pair feature kernels combined with bagged similarity trees",
+  "eval_split": "test",
+  "num_train": 3668,
+  "num_eval": 1725,
+  "metrics": {
+    "accuracy": 78.08695652173913,
+    "f1": 84.55882352941177
+  },
+  "elapsed_sec": 65.018
+}

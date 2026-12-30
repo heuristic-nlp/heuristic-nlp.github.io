@@ -1,0 +1,14 @@
+{
+  "iteration": 1,
+  "category": "extractive_qa",
+  "dataset": "squad_v1",
+  "method": "Idf sentence overlap + question-type/answer-shape log-odds",
+  "eval_split": "validation",
+  "num_train": 87599,
+  "num_eval": 10570,
+  "metrics": {
+    "f1": 35.68037,
+    "em": 24.65468
+  },
+  "elapsed_sec": 30.2
+}

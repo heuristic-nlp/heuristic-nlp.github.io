@@ -1,0 +1,62 @@
+{
+  "iteration": 3,
+  "category": "text_classification",
+  "dataset": "imdb",
+  "method": "Word-trigram and character TF-IDF ridge ensemble; containment-purged internal validation for sentence fragments",
+  "eval_split": "test",
+  "num_train": 25000,
+  "num_eval": 25000,
+  "metrics": {
+    "accuracy": 91.824
+  },
+  "elapsed_sec": 210.369,
+  "fitted_examples": 25000,
+  "internal_validation": {
+    "word_grid": [
+      {
+        "accuracy": 91.97333333333333,
+        "min_words": 0,
+        "alpha": 0.25
+      },
+      {
+        "accuracy": 92.0,
+        "min_words": 0,
+        "alpha": 2.0
+      }
+    ],
+    "chosen_word": {
+      "min_words": 0,
+      "alpha": 2.0
+    },
+    "char_alpha_grid": [
+      1.0,
+      8.0
+    ],
+    "char_accuracy": [
+      0.9045333333333333,
+      0.8965333333333333
+    ],
+    "chosen_char_alpha": 1.0,
+    "char_weight_grid": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "ensemble_accuracy": [
+      0.92,
+      0.9248,
+      0.9232,
+      0.9189333333333334,
+      0.9122666666666667,
+      0.9045333333333333
+    ],
+    "chosen_char_weight": 0.2,
+    "num_internal_train": 21250,
+    "num_dev": 3750,
+    "holdout": "random training rows",
+    "seed": 42
+  }
+}
